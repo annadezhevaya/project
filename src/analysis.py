@@ -49,6 +49,15 @@ def average_by_type(records: list[dict]) -> dict:
         count[kind] = count.get(kind, 0) + 1
     return {k: round(total[k] / count[k], 2) for k in total}
 
+def average_artist_count(records: list[dict]) -> float:
+    total = 0
+    count = 0
+    for rec in records:
+        artists = rec["artist_name"].split(", ")
+        total += len(artists)
+        count += 1
+    return round(total / count, 2)
+
 records = load_data()
 
 print("Количество треков:", count_tracks(records))
@@ -75,3 +84,6 @@ types = average_by_type(records)
 
 for kind in types:
     print(kind, types[kind])
+
+print("\nСреднее количество исполнителей в треке:",
+      average_artist_count(records))
