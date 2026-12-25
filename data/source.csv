@@ -1,801 +1,641 @@
-track_id,track_name,artist_name,year,popularity,duration_ms,danceability,energy,tempo,selected_artist
-6Tb6jpTsEMuBnxYo2HuSiK,Afire Love,Ed Sheeran,2013,34,314280.0,0.552,0.637,97.97,Ed Sheeran
-1IbGB3FLPDJjBX5i3S57rA,One Night,Ed Sheeran,2014,34,206440.0,0.781,0.836,94.989,Ed Sheeran
-0NJDrEZdTbVPMKC0Zbglgn,New York,Ed Sheeran,2013,33,235960.0,0.728,0.461,86.014,Ed Sheeran
-7cCsAsOKvFdOjQHpADku4O,The City - Live at Sticky Studios; Loose Change EP,Ed Sheeran,2014,29,306320.0,0.712,0.569,105.032,Ed Sheeran
-34gCuhDGsG4bRPIf9bb02f,Thinking out Loud,Ed Sheeran,2014,83,281560.0,0.781,0.445,78.998,Ed Sheeran
-2dmOWlEHrP266Qgz6wnUrd,Take It Back,Ed Sheeran,2014,51,208400.0,0.754,0.613,113.196,Ed Sheeran
-2Z7RLfJdXXkXUmvMJxkNJo,Sofa,Ed Sheeran,2014,34,199133.0,0.646,0.65,100.05,Ed Sheeran
-1gHF0I223J5pv06SuBcmkz,The Man,Ed Sheeran,2014,51,250427.0,0.759,0.725,87.467,Ed Sheeran
-1HbcclMpw0q2WDWpdGCKdS,Tenerife Sea,Ed Sheeran,2014,67,241347.0,0.53,0.346,121.876,Ed Sheeran
-6u0oHknFYrnUd42A6rvFly,Sing,Ed Sheeran,2013,48,235382.0,0.818,0.67,119.988,Ed Sheeran
-5YS8NjfOuoFP1vi5wglycc,Homeless,Ed Sheeran,2014,34,210747.0,0.754,0.636,90.001,Ed Sheeran
-12B0Twa9kRz45Xw2PgXHJm,Afire Love,Ed Sheeran,2014,56,314280.0,0.552,0.637,97.97,Ed Sheeran
-6ATtedAXVOrH4ncjZ7ZEw4,Castle on the Hill,Ed Sheeran,2017,16,259560.0,0.45,0.835,134.972,Ed Sheeran
-4HQcJua3wHJLvBvc3gKJTr,The City - Live at the Bedford,Ed Sheeran,2014,28,307760.0,0.602,0.8,109.921,Ed Sheeran
-0Z0GZkW8QCohqGChLmWixd,Sunburn,Ed Sheeran,2014,38,266053.0,0.533,0.17,116.852,Ed Sheeran
-7oolFzHipTMg2nL7shhdz2,Eraser,Ed Sheeran,2017,58,227427.0,0.64,0.812,86.013,Ed Sheeran
-6x44NmhdsmgRzG07kzqOO6,"You Need Me, I Don't Need You",Ed Sheeran,2014,37,245040.0,0.689,0.563,129.517,Ed Sheeran
-2VmA7bm5ECiYZfw7x4Nzku,Runaway,Ed Sheeran,2014,56,205133.0,0.767,0.449,95.03,Ed Sheeran
-2c3PILT3ocB6B47pNzi9qs,Wake Me Up - Live at the Bedford,Ed Sheeran,2014,30,300680.0,0.616,0.141,107.874,Ed Sheeran
-5JTTFF4bKTIqrhRmmOgXXo,Fall,Ed Sheeran,2014,41,163273.0,0.559,0.283,82.552,Ed Sheeran
-6PCUP3dWmTjcTtXY02oFdT,Castle on the Hill,Ed Sheeran,2017,79,261154.0,0.461,0.834,135.007,Ed Sheeran
-6ThrnYkLPlKar6dUIggR6Q,Be Like You,Ed Sheeran,2014,38,218373.0,0.671,0.388,105.869,Ed Sheeran
-5puU24G3lHVsUXPAWW2ZpV,Make It Rain,Ed Sheeran,2013,48,404480.0,0.618,0.239,96.846,Ed Sheeran
-2MJ2fb4rCmdVZ9lUtUMNjF,One - Live and in Session,Ed Sheeran,2014,37,225488.0,0.464,0.33,106.04,Ed Sheeran
-6vSwxzO2Qf4BinHSXRwZJe,Tenerife Sea,Ed Sheeran,2013,54,241347.0,0.53,0.346,121.876,Ed Sheeran
-4B1EYMTYNUfwRoD9MARPgT,Small Bump - Live at Wembley Stadium,Ed Sheeran,2013,24,302992.0,0.69,0.696,125.735,Ed Sheeran
-763p5nkQytkOE7xmsFyu8y,Touch and Go,Ed Sheeran,2013,41,240987.0,0.812,0.542,110.268,Ed Sheeran
-4Ur8TgNrZyUuRBWjsQfgGe,Let It Out,Ed Sheeran,2014,35,231547.0,0.731,0.603,96.973,Ed Sheeran
-7awwmuGslmuyhnlpFipDqk,Shirtsleeves,Ed Sheeran,2014,51,190227.0,0.752,0.76,107.034,Ed Sheeran
-06mv1npEiuJd706bVUDYXD,Friends,Ed Sheeran,2014,47,190539.0,0.516,0.158,93.255,Ed Sheeran
-1lG7S133U7vKOXy0n8WeEL,Fall - Live at the Bedford,Ed Sheeran,2014,28,151173.0,0.494,0.0964,86.676,Ed Sheeran
-6gTJaPuj8DT8RjuDJyBgzP,Don't,Ed Sheeran,2013,58,219840.0,0.806,0.608,95.049,Ed Sheeran
-3THTZMkVV2onr7xM5yb6WZ,Nina,Ed Sheeran,2013,31,225533.0,0.791,0.669,92.013,Ed Sheeran
-5v4sZRuvWDcisoOk1PFv6T,Bloodstream,Ed Sheeran,2014,64,300253.0,0.66,0.316,91.207,Ed Sheeran
-1k5Fru5iZKKlgWOQCv35kQ,Everything You Are,Ed Sheeran,2014,37,238657.0,0.629,0.707,173.847,Ed Sheeran
-73TXMz1i41sGfOuDg8gH4L,Candle In The Wind - 2018 Version,Ed Sheeran,2018,59,198777.0,0.549,0.449,76.028,Ed Sheeran
-51ChrwmUPDJvedPQnIU8Ls,Dive,Ed Sheeran,2017,73,238440.0,0.761,0.386,134.943,Ed Sheeran
-3nwbntyppUfLEMorPB40HN,The A Team - Live at the Bedford,Ed Sheeran,2014,30,322933.0,0.402,0.339,83.194,Ed Sheeran
-1m84zLz4WizjR4mCDoXReg,I Don't Care - Acoustic,Ed Sheeran,2019,63,238220.0,0.706,0.349,94.058,Ed Sheeran
-0ewWskuCnqrTFvMUqtAQwF,Homeless - Live at the Bedford,Ed Sheeran,2014,27,225013.0,0.601,0.879,99.377,Ed Sheeran
-0afhq8XCExXpqazXczTSve,Galway Girl,Ed Sheeran,2017,79,170827.0,0.624,0.876,99.943,Ed Sheeran
-2GGOQWJo7FGEQojc7baekK,"You Need Me, I Don't Need You - Live at the Bedford",Ed Sheeran,2014,30,590333.0,0.506,0.911,105.475,Ed Sheeran
-4VuS959DSpr82t3qBqCrWG,Supermarket Flowers,Ed Sheeran,2017,75,221107.0,0.589,0.242,89.749,Ed Sheeran
-24ha18yq0t7XnZ9EgJ7HYb,So,Ed Sheeran,2014,40,268760.0,0.521,0.133,140.077,Ed Sheeran
-5TvFfDlVoUWZvfqrhTJzD7,One,Ed Sheeran,2014,60,252760.0,0.464,0.321,93.528,Ed Sheeran
-3ICdPHubhqTJ4Lm9NEb2W3,She,Ed Sheeran,2014,43,244653.0,0.573,0.344,157.783,Ed Sheeran
-1fu5IQSRgPxJL2OTP7FVLW,I See Fire,Ed Sheeran,2013,72,300747.0,0.633,0.0519,76.034,Ed Sheeran
-0N5zjRnf8AreOm95iSBXF4,Even My Dad Does Sometimes,Ed Sheeran,2014,52,228533.0,0.58,0.318,129.757,Ed Sheeran
-3cvGbWQhQ73AZjz1XOoOFA,"You Need Me, I Don't Need You - Live and in Session",Ed Sheeran,2014,35,583657.0,0.5,0.847,109.525,Ed Sheeran
-6SznMYPQJHzr3IwsAHLId2,Bibia Be Ye Ye,Ed Sheeran,2017,61,176747.0,0.738,0.677,127.067,Ed Sheeran
-4vIKzWqtn44umal5jXq4wE,1000 Nights (feat. Meek Mill & A Boogie Wit da Hoodie),"Ed Sheeran, Meek Mill, A Boogie Wit da Hoodie",2019,50,212307.0,0.778,0.589,98.001,Ed Sheeran
-1KqvRRQd3lfM0pAlkGPrgD,Shape of You (feat. Nyla & Kranium) - Major Lazer Remix,"Ed Sheeran, Nyla, Kranium, Major Lazer",2017,50,192000.0,0.682,0.812,104.891,Ed Sheeran
-3P07N06D2JAAkESIpiOvT4,End Game,"Taylor Swift, Ed Sheeran, Future",2020,17,244827.0,0.649,0.589,159.073,Ed Sheeran
-19TOAlTFq0NDHvUPQR0tkr,South of the Border (feat. Camila Cabello & Cardi B) - Cheat Codes Remix,"Ed Sheeran, Cardi B, Camila Cabello, Cheat Codes",2019,59,195924.0,0.845,0.766,114.054,Ed Sheeran
-4whBXdLvNueDBttTAVTEjW,Everything Has Changed (feat. Ed Sheeran) (Taylor's Version),"Taylor Swift, Ed Sheeran",2022,32,245423.0,0.503,0.617,79.921,Ed Sheeran
-2guxAIvmXj6G87k7ibUNOJ,Everything Has Changed - Remix,"Taylor Swift, Ed Sheeran",2021,0,246752.0,0.679,0.605,80.008,Ed Sheeran
-7aUgMirBR4cSrAOKIIdrFa,Perfect,"Ed Sheeran, Andrew Rotondo",2018,0,264491.0,0.505,0.147,95.031,Ed Sheeran
-5Va44ERiHtC2tfBD53OApA,Nothing On You (feat. Paulo Londra & Dave),"Ed Sheeran, Paulo Londra, Dave",2019,47,200733.0,0.747,0.649,88.011,Ed Sheeran
-5T03itPFOPGGkvVPvPiyla,Put It All on Me (feat. Ella Mai),"Ed Sheeran, Ella Mai",2019,61,197093.0,0.627,0.594,101.007,Ed Sheeran
-3FHXUqaUer9o231Je1zxIN,I Don't Want Your Money (feat. H.E.R.),"Ed Sheeran, H.E.R.",2019,51,204507.0,0.468,0.63,91.419,Ed Sheeran
-543bCW2ruMPmxUBWirQ3MR,Cross Me (feat. Chance the Rapper & PnB Rock),"Ed Sheeran, Chance the Rapper, PnB Rock",2019,58,206187.0,0.746,0.787,95.005,Ed Sheeran
-1qRo8un6A1mO18O1S22DwO,Lego House - Goldie Remix,"Ed Sheeran, Goldie",2013,5,273560.0,0.375,0.729,80.363,Ed Sheeran
-69xcWjYE6YYA638ThAHA6M,I Don't Want Your Money (feat. H.E.R.),"Ed Sheeran, H.E.R.",2019,23,204507.0,0.469,0.631,91.418,Ed Sheeran
-0dQ5jI1SGoAX2QT6N95tad,Firefly - Bravado Dubstep Remix,"Ed Sheeran, Bravado",2014,28,269187.0,0.629,0.663,139.982,Ed Sheeran
-0Tdh0VTkzmPGeAQIXHYhVJ,Antisocial (with Travis Scott),"Ed Sheeran, Travis Scott",2019,41,161747.0,0.715,0.823,151.956,Ed Sheeran
-5hNGxdPZJ4tLLkbIHHVYJp,I Don't Want Your Money (feat. H.E.R.),"Ed Sheeran, H.E.R.",2019,23,204507.0,0.469,0.631,91.418,Ed Sheeran
-2A17f6I4fh6GqYX0J8noGr,Galway Girl - Martin Jensen Remix,"Ed Sheeran, Martin Jensen",2017,50,196044.0,0.726,0.748,100.055,Ed Sheeran
-7fvUMiyapMsRRxr07cU8Ef,Beautiful People (feat. Khalid) - Jack Wins Remix,"Ed Sheeran, Khalid, Jack Wins",2019,42,163049.0,0.675,0.919,124.982,Ed Sheeran
-7hsXDbHfhcm9hDpK7DJyhi,Bloodstream - Arty Remix,"Ed Sheeran, Rudimental, ARTY",2015,23,395468.0,0.601,0.609,127.987,Ed Sheeran
-6dSgNLxLDgTaPQlB15yOOK,You (feat. Wiley),"Ed Sheeran, Wiley",2014,28,201587.0,0.799,0.532,100.032,Ed Sheeran
-1Bdptrvb7nQkq8kCw3siE9,Feels (feat. Young Thug & J Hus),"Ed Sheeran, Young Thug, J Hus",2019,49,150787.0,0.665,0.68,91.667,Ed Sheeran
-7hvO2qCwJVZxiyoA7c9i5d,BLOW (with Chris Stapleton & Bruno Mars),"Ed Sheeran, Chris Stapleton, Bruno Mars",2019,56,209120.0,0.631,0.796,92.47,Ed Sheeran
-2SK04gQYClGFLqNGklgJpN,Castle on the Hill - Seeb Remix,"Ed Sheeran, Seeb",2017,35,230972.0,0.374,0.784,165.919,Ed Sheeran
-464nY32JUuLZupD7oFLxB1,Small Bump - Acoustic Cover,"Ed Sheeran, Dale Burbeck",2019,0,191866.0,0.783,0.303,119.818,Ed Sheeran
-5cth8vxCckeYgE10nX58re,Lately (feat. Devlin),"Ed Sheeran, Devlin",2014,28,271333.0,0.718,0.82,90.013,Ed Sheeran
-71BgDMZ6FbL5AKcERaxJ6n,South of the Border (feat. Camila Cabello & Cardi B),"Ed Sheeran, Camila Cabello, Cardi B",2019,34,204467.0,0.857,0.621,97.986,Ed Sheeran
-1dVWoeam7D1Zg6hB57pBE7,Shape of You - NOTD Remix,"Ed Sheeran, NOTD",2017,41,190098.0,0.777,0.675,96.008,Ed Sheeran
-3MUKlVjVJBvPf4flrDq8KB,Radio (feat. JME),"Ed Sheeran, Jme",2014,28,222653.0,0.693,0.833,99.901,Ed Sheeran
-3ERZA2UXA1cD5WAELjSpa6,Take Me Back to London (feat. Stormzy),"Ed Sheeran, Stormzy",2019,35,189733.0,0.885,0.762,138.059,Ed Sheeran
-1uuUnsWpJwqBh5GRQ8uxla,Happier - Tiësto's AFTR:HRS Remix,"Ed Sheeran, Tiësto",2018,40,216000.0,0.684,0.823,117.993,Ed Sheeran
-2R0FW1n6cOkQDJhAkQENsf,Perfect,"Ed Sheeran, The Piano Guys",2017,46,310799.0,0.538,0.215,179.199,Ed Sheeran
-5d05WZ5D9jdLPccenjnet1,Let Her Go (feat. Ed Sheeran) - Anniversary Edition Acoustic,"Passenger, Ed Sheeran",2023,37,255933.0,0.554,0.338,142.848,Ed Sheeran
-0nYJELp9QvW9aFUvEMJDwC,Don't - Don Diablo Remix,"Ed Sheeran, Don Diablo",2015,3,249737.0,0.69,0.948,125.99,Ed Sheeran
-5J8JQbFMEMT5qae9wkdUTE,Bloodstream,"Ed Sheeran, Rudimental",2015,46,308877.0,0.482,0.59,89.354,Ed Sheeran
-1nHKI4L5pWrN5CUvW07nHP,Let Her Go (feat. Ed Sheeran) - Anniversary Edition,"Passenger, Ed Sheeran",2023,67,256987.0,0.483,0.486,71.195,Ed Sheeran
-7qEUFOVcxRI19tbT68JcYK,Everything Has Changed (feat. Ed Sheeran) (Taylor's Version),"Taylor Swift, Ed Sheeran",2021,73,245427.0,0.498,0.61,79.918,Ed Sheeran
-2IOVILkGdrP7FTFAlGIY0T,Merry Christmas,"Ed Sheeran, Elton John",2017,19,208547.0,0.591,0.936,114.01,Ed Sheeran
-5uQQcvcXoCwKPK5sYvarzO,Everything Has Changed (feat. Ed Sheeran) (Taylor's Version),"Taylor Swift, Ed Sheeran",2021,43,245427.0,0.498,0.61,79.918,Ed Sheeran
-49WNdS1zw5NjaqMNEARcWO,Don't - Rick Ross Remix,"Ed Sheeran, Rick Ross",2014,41,257216.0,0.8,0.63,95.046,Ed Sheeran
-6J7PIkhtHwmFjPLq0SyuPj,Dark Times,"The Weeknd, Ed Sheeran",2015,62,260640.0,0.501,0.403,132.608,Ed Sheeran
-5d1rmWWF1725tnYjq6rMDB,Way To Break My Heart (feat. Skrillex),"Ed Sheeran, Skrillex",2019,51,190293.0,0.726,0.731,170.125,Ed Sheeran
-4wuCQX7JvAZLlrcmH4AeZF,Cross Me (feat. Chance the Rapper & PnB Rock),"Ed Sheeran, Chance the Rapper, PnB Rock",2019,59,206187.0,0.746,0.787,95.005,Ed Sheeran
-286vr1cnStpOAzfS8eRIBI,Perfect Duet - Acoustic Cover,"Ed Sheeran, Daniel Philo",2019,3,234631.0,0.648,0.188,63.269,Ed Sheeran
-2wKQuZsC47Hw83kkXvP0Hm,Small Bump - Acoustic Cover,"Ed Sheeran, Sam Lunar",2019,0,202500.0,0.692,0.137,120.063,Ed Sheeran
-0dNt7lZks5TVxiGaCIY1yZ,Drown Me Out (feat. Ghetts) - + Ghetts,"Ed Sheeran, Ghetts",2014,26,261440.0,0.511,0.91,140.147,Ed Sheeran
-6Kzzkq9sFHm51RwhHswCVc,South of the Border (feat. Camila Cabello) - Acoustic,"Ed Sheeran, Camila Cabello",2019,47,194885.0,0.735,0.686,93.918,Ed Sheeran
-0TNouIVlNVAU1N2xDPVvbY,Castle on the Hill - Throttle Remix,"Ed Sheeran, Throttle",2017,45,220880.0,0.585,0.86,137.993,Ed Sheeran
-2qRN7PWiHRLprw4FpDeI9N,Nothing On You (feat. Paulo Londra & Dave),"Ed Sheeran, Paulo Londra, Dave",2019,55,200733.0,0.747,0.649,88.011,Ed Sheeran
-3U0oiHpXqrIS3AsOvkaS08,BLOW (with Chris Stapleton & Bruno Mars),"Ed Sheeran, Chris Stapleton, Bruno Mars",2019,27,209120.0,0.631,0.796,92.469,Ed Sheeran
-70eFcWOvlMObDhURTqT4Fv,Beautiful People (feat. Khalid),"Ed Sheeran, Khalid",2019,73,197867.0,0.64,0.647,92.979,Ed Sheeran
-0YrMTMLpLq1UIkWgghNM6c,Treacherous (Taylor's Version),Taylor Swift,2021,44,242720.0,0.645,0.593,109.984,Taylor Swift
-1qrpoAMXodY6895hGKoUpA,You Belong With Me (Taylor's Version),Taylor Swift,2021,84,231124.0,0.632,0.773,130.033,Taylor Swift
-554GSNfuQ6fsxF1yQtNbpk,mirrorball,Taylor Swift,2020,29,208978.0,0.553,0.413,110.093,Taylor Swift
-7ubs2iuuZMksjw0YRP0REr,Love Story (Taylor's Version),Taylor Swift,2022,2,235767.0,0.626,0.79,119.082,Taylor Swift
-6J834IBcZJMH38ksrgAqwF,Paris,Taylor Swift,2022,61,196259.0,0.696,0.485,110.962,Taylor Swift
-2o2sgVJIgFXk8GQjWTgI6U,long story short,Taylor Swift,2020,66,215920.0,0.546,0.73,157.895,Taylor Swift
-1rfrnXfwIBIrpcbyWwhKpV,cardigan,Taylor Swift,2021,3,239560.0,0.612,0.58,130.045,Taylor Swift
-5mMgL4CJe7cV6STAhmNh2s,Christmas Tree Farm,Taylor Swift,2022,6,223840.0,0.606,0.677,134.021,Taylor Swift
-4UwqOWDpdeIDVQDuKT6iza,You Are In Love (Taylor's Version),Taylor Swift,2023,73,267389.0,0.537,0.495,84.948,Taylor Swift
-3Vpk1hfMAQme8VJ0SNRSkd,Style (Taylor's Version),Taylor Swift,2023,68,231000.0,0.511,0.822,94.868,Taylor Swift
-5h6xYc4D2siksX9NlF69PP,Lover,Taylor Swift,2022,0,221307.0,0.359,0.543,68.505,Taylor Swift
-42tHzFEs8hlmrfdORIRPu3,Fearless,Taylor Swift,2020,3,242973.0,0.603,0.718,100.163,Taylor Swift
-1BwXCMe8F4goPwResZJPHb,right where you left me - bonus track,Taylor Swift,2021,45,245027.0,0.581,0.619,137.915,Taylor Swift
-2NIBaWXdjaTDmytjjwbEfP,Eyes Open (Taylor's Version),Taylor Swift,2021,65,243264.0,0.566,0.773,137.048,Taylor Swift
-1AqPh4lgiWPEkBAzvuasGJ,dorothea,Taylor Swift,2021,32,225880.0,0.605,0.488,119.966,Taylor Swift
-2CYVETnhM9aytqrazYYwrK,Mr. Perfectly Fine (Taylor's Version) (From The Vault),Taylor Swift,2021,74,277592.0,0.66,0.817,135.942,Taylor Swift
-6VIffYpGsFfQfvqLaGcZ8D,cardigan,Taylor Swift,2020,4,236507.0,0.613,0.568,130.061,Taylor Swift
-50yNTF0Od55qnHLxYsA5Pw,Shake It Off (Taylor's Version),Taylor Swift,2023,65,219209.0,0.636,0.808,160.058,Taylor Swift
-4ofQDRlhJX7YBIxc1U3Bqv,cardigan,Taylor Swift,2023,7,239560.0,0.612,0.58,130.045,Taylor Swift
-2MQIdzToIUl40rUA2XOvvA,august,Taylor Swift,2022,8,261920.0,0.387,0.634,89.567,Taylor Swift
-6WBCNeNUAei1K6i80w1124,Anti-Hero,Taylor Swift,2023,8,200690.0,0.633,0.648,96.888,Taylor Swift
-5G3d0ExrSHcw9WFXnbFSx9,cardigan,Taylor Swift,2022,13,239560.0,0.612,0.58,130.045,Taylor Swift
-3oZDeae10q842sijf5qe4V,Anti-Hero,Taylor Swift,2022,26,200690.0,0.642,0.643,96.966,Taylor Swift
-5F7hpFKLmWgMHGxQuwssuv,willow - moonlit witch version,Taylor Swift,2020,39,208867.0,0.339,0.644,79.08,Taylor Swift
-3WRr1TGp0glkYj7hL4unH5,You Belong With Me (Taylor's Version),Taylor Swift,2022,2,231124.0,0.632,0.773,130.033,Taylor Swift
-3CeCwYWvdfXbZLXFhBrbnf,Love Story (Taylor's Version),Taylor Swift,2021,82,235767.0,0.626,0.79,119.082,Taylor Swift
-1wDJjHA7nKqwwHqqHErQ2Q,Lover,Taylor Swift,2021,0,221307.0,0.359,0.543,68.505,Taylor Swift
-1ARwzIOdV8aEh7tllTDwm0,cardigan,Taylor Swift,2021,0,239560.0,0.612,0.58,130.045,Taylor Swift
-4ZspJzYIxOztSc9hZmcLzH,Shake It Off,Taylor Swift,2021,12,219200.0,0.648,0.8,160.068,Taylor Swift
-4QKVPHuf9eiZxjzmOzGGnb,Bigger Than The Whole Sky,Taylor Swift,2023,38,218503.0,0.423,0.219,165.937,Taylor Swift
-0lKUBmEyQfzsQHozyeXzES,Clean (Taylor's Version),Taylor Swift,2023,65,271000.0,0.772,0.391,103.955,Taylor Swift
-6cpa32VdG5US2mYGNBbF9I,'tis the damn season,Taylor Swift,2021,37,229840.0,0.575,0.435,145.91,Taylor Swift
-0O9i6jhscByEJs1ipy5hu4,peace,Taylor Swift,2020,48,234000.0,0.644,0.284,150.072,Taylor Swift
-7nEyOmOVKDt9V8oJc3YddB,Tim McGraw,Taylor Swift,2021,5,234547.0,0.473,0.49,75.645,Taylor Swift
-0v4z1tuZvn6LGknom9Qx7d,Babe (Taylor's Version) (From The Vault),Taylor Swift,2021,71,224240.0,0.584,0.743,167.844,Taylor Swift
-1HS7P1v50YmX12LCEmlF0F,Mr. Perfectly Fine (Taylor's Version) (From The Vault),Taylor Swift,2021,34,277592.0,0.66,0.817,135.942,Taylor Swift
-5Z9e5v9FmnBosZaazl2SqG,Our Song,Taylor Swift,2021,20,203440.0,0.545,0.663,178.016,Taylor Swift
-1NAY6YaMDuOe4lyhQZlzVU,willow,Taylor Swift,2022,0,214707.0,0.392,0.579,80.961,Taylor Swift
-6zSedOPpVaqwnGEaOTnQND,epiphany,Taylor Swift,2020,17,289749.0,0.175,0.267,94.203,Taylor Swift
-5ye5Lvcg44VPvPgNXGF6PY,cowboy like me,Taylor Swift,2021,33,275040.0,0.604,0.517,127.967,Taylor Swift
-3nkknRqE4h0Gu8v9CBmWUV,long story short,Taylor Swift,2021,31,215920.0,0.547,0.733,157.889,Taylor Swift
-5M2w3kN2H7zWkEQRR7ohw2,willow,Taylor Swift,2021,0,214707.0,0.392,0.579,80.961,Taylor Swift
-0XpLIGCtHEEt7ZePgaY65p,Our Song,Taylor Swift,2021,25,203440.0,0.545,0.663,178.016,Taylor Swift
-3QF5RsWzK1lCvf2o2cY65P,Dear Reader,Taylor Swift,2022,68,225194.0,0.562,0.388,107.747,Taylor Swift
-3NuNEOsWJKBBgL1Aaamm4L,Change (Taylor's Version),Taylor Swift,2021,30,279360.0,0.499,0.815,95.999,Taylor Swift
-4ATw4ily20MtSRcM1bRtix,Forever Winter (Taylor's Version) (From The Vault),Taylor Swift,2022,32,263536.0,0.611,0.539,116.058,Taylor Swift
-4kh0kMfmAgrdyUW67H07bM,Love Story (Taylor's Version),Taylor Swift,2022,1,235767.0,0.626,0.79,119.082,Taylor Swift
-2Eeur20xVqfUoM3Q7EFPFt,the last great american dynasty,Taylor Swift,2020,76,230999.0,0.686,0.662,147.922,Taylor Swift
-4uuEGH5SVuzkkSFjo2DEiY,Don't You (Taylor's Version) (From The Vault),Taylor Swift,2021,67,208609.0,0.563,0.473,101.934,Taylor Swift
-04xrhDrQ2WOW8GLwu7kbc0,mad woman - the long pond studio sessions,Taylor Swift,2020,54,238333.0,0.663,0.465,141.834,Taylor Swift
-6Qe6tGzW3ooE65GzfcNp8U,Anti-Hero (feat. Bleachers),"Taylor Swift, Bleachers",2022,26,228397.0,0.631,0.821,96.919,Taylor Swift
-6qAcApH8obo8eqatCKUHd9,Bad Blood (feat. Kendrick Lamar) (Taylor's Version),"Taylor Swift, Kendrick Lamar",2023,74,199773.0,0.602,0.648,170.091,Taylor Swift
-1WVtja0Mr9SeouWG393jQ8,"no body, no crime (feat. HAIM)","Taylor Swift, HAIM",2021,35,215627.0,0.546,0.613,79.015,Taylor Swift
-7mz1Dj0C0sa8tG3ykgtLpD,Anti-Hero (feat. Bleachers),"Taylor Swift, Bleachers",2022,30,228397.0,0.625,0.815,96.967,Taylor Swift
-4zmKGsrXjLmljb5fTaBTot,Snow On The Beach (feat. More Lana Del Rey),"Taylor Swift, Lana Del Rey",2023,78,229943.0,0.664,0.401,109.846,Taylor Swift
-7HC7R2D8WjXVcUHJyEGjRs,Breathe (feat. Colbie Caillat) (Taylor's Version),"Taylor Swift, Colbie Caillat",2021,67,263377.0,0.506,0.626,148.035,Taylor Swift
-2awNGIJHodfLZSClB3PYhz,coney island (feat. The National),"Taylor Swift, The National",2021,68,275320.0,0.537,0.537,107.895,Taylor Swift
-6C0H8ts9M6deezz0yYR6LK,Anti-Hero - ILLENIUM Remix,"Taylor Swift, ILLENIUM",2022,56,267960.0,0.6,0.722,96.957,Taylor Swift
-3A6QF5UMok0qq7gLKAmT9g,Snow On The Beach (feat. Lana Del Rey),"Taylor Swift, Lana Del Rey",2022,47,256124.0,0.65,0.325,109.947,Taylor Swift
-7eResoqEJJAVTkQYSqvO3P,That's When (feat. Keith Urban) (Taylor's Version) (From The Vault),"Taylor Swift, Keith Urban",2021,68,189496.0,0.588,0.608,90.201,Taylor Swift
-2oWpe2L8ypC080BxpDVuTY,Anti-Hero - Kungs Remix,"Taylor Swift, Kungs",2022,62,194612.0,0.721,0.919,115.997,Taylor Swift
-4ABYxlb92WBIjHu7TIKmml,Castles Crumbling (feat. Hayley Williams) (Taylor's Version) (From The Vault),"Taylor Swift, Hayley Williams",2023,71,306062.0,0.576,0.57,147.803,Taylor Swift
-1wtOxkiel43cVs0Yux5Q4h,Snow On The Beach (feat. Lana Del Rey),"Taylor Swift, Lana Del Rey",2022,73,256124.0,0.663,0.319,109.957,Taylor Swift
-4IQkfUsrwXol38VV3U7t7T,Run (feat. Ed Sheeran) (Taylor's Version) (From The Vault),"Taylor Swift, Ed Sheeran",2021,68,240227.0,0.61,0.488,125.039,Taylor Swift
-01K4zKU104LyJ8gMb7227B,Nothing New (feat. Phoebe Bridgers) (Taylor's Version) (From The Vault),"Taylor Swift, Phoebe Bridgers",2021,75,258813.0,0.606,0.377,101.96,Taylor Swift
-2Ta5c5Z6DvM8GX0U1polSo,willow - dancing witch version (Elvira remix),"Taylor Swift, ELVIRA",2020,40,184819.0,0.43,0.566,84.032,Taylor Swift
-4i6cwNY6oIUU2XZxPIw82Y,Karma (feat. Ice Spice),"Taylor Swift, Ice Spice",2023,70,201493.0,0.615,0.616,89.977,Taylor Swift
-24UHC441veMxqS3LYBNnJ5,exile (feat. Bon Iver),"Taylor Swift, Bon Iver",2020,26,285634.0,0.298,0.38,75.602,Taylor Swift
-6Q237Ts37YGYRIi5Vy5lVX,Safe & Sound (feat. Joy Williams and John Paul White) (Taylor's Version),"Taylor Swift, Joy Williams, John Paul White",2021,40,239668.0,0.406,0.322,144.641,Taylor Swift
-1MFRapRpkXLhgMplU0CM76,exile,"Taylor Swift, Bon Iver",2020,55,285640.0,0.31,0.374,75.938,Taylor Swift
-5pcjystBtalYeqaiXCcgEY,You All Over Me (feat. Maren Morris) (Taylor's Version) (From The Vault),"Taylor Swift, Maren Morris",2021,61,220839.0,0.589,0.496,142.731,Taylor Swift
-2xcSebC7QuQcd9WDHCcJGp,Delicate - Seeb Remix,"Taylor Swift, Seeb",2021,1,173266.0,0.679,0.821,105.983,Taylor Swift
-6NriykdkRrjQMZo1sfVYUo,"no body, no crime (feat. HAIM)","Taylor Swift, HAIM",2020,63,215627.0,0.547,0.613,79.011,Taylor Swift
-5XSm3THGdoV402U2JT0KuJ,Love Story - Digital Dog Remix,"Taylor Swift, Digital Dog",2021,6,358573.0,0.728,0.639,128.017,Taylor Swift
-2EcjZ55drzQUQaDnZPSHvX,Snow On The Beach (feat. More Lana Del Rey),"Taylor Swift, Lana Del Rey",2023,51,229943.0,0.665,0.385,109.875,Taylor Swift
-1r8BCTfJuKqKJhzB6o1NJh,The Last Time,"Taylor Swift, Gary Lightbody",2020,9,299013.0,0.51,0.445,93.999,Taylor Swift
-3TByueS9ydlgwfYbiWBdIC,exile,"Taylor Swift, Bon Iver",2020,34,285640.0,0.31,0.374,75.938,Taylor Swift
-6h951XqNwHqb9vkYmnXyNy,evermore (feat. Bon Iver),"Taylor Swift, Bon Iver",2021,31,304107.0,0.39,0.27,125.177,Taylor Swift
-5036yFLEPBGtJLTKKmHJBG,Run (feat. Ed Sheeran) (Taylor's Version) (From The Vault),"Taylor Swift, Ed Sheeran",2021,40,240227.0,0.61,0.488,125.039,Taylor Swift
-4tyX1rw9X309WkEdh2As4B,coney island (feat. The National),"Taylor Swift, The National",2020,59,275320.0,0.529,0.536,107.873,Taylor Swift
-6Wlq9rqkxrqj5Kls4Kw14H,evermore (feat. Bon Iver),"Taylor Swift, Bon Iver",2021,68,304107.0,0.39,0.27,125.177,Taylor Swift
-37jfioVu3Bd2Du9bteXNDU,Cruel Summer - LP Giobbi Remix,"Taylor Swift, LP Giobbi",2023,39,192900.0,0.723,0.72,123.024,Taylor Swift
-4e3ZNTAV6PCrdYMUrUlMpQ,Electric Touch (feat. Fall Out Boy) (Taylor's Version) (From The Vault),"Taylor Swift, Fall Out Boy",2023,72,266467.0,0.547,0.855,131.073,Taylor Swift
-0AaV4MJrgmLV3XhoiWXjjb,evermore (feat. Bon Iver),"Taylor Swift, Bon Iver",2020,65,304107.0,0.395,0.27,120.94,Taylor Swift
-6uwfVkaOM1mcMkFmSn35ix,"no body, no crime (feat. HAIM)","Taylor Swift, HAIM",2021,68,215627.0,0.546,0.613,79.015,Taylor Swift
-3RaT22zZsxVYxxKR7TAaYF,"no body, no crime (feat. HAIM)","Taylor Swift, HAIM",2020,69,215627.0,0.546,0.613,79.015,Taylor Swift
-2zyQext0Pw8Jx2HH1OtyQD,Safe & Sound - from The Hunger Games Soundtrack,"Taylor Swift, The Civil Wars",2021,14,242280.0,0.473,0.305,144.314,Taylor Swift
-2NnrAdjE9cPdMklonMBuAv,willow - dancing witch version (Elvira remix),"Taylor Swift, ELVIRA",2020,60,184819.0,0.429,0.567,83.922,Taylor Swift
-0ZZ0yFmuQ1zRQxJtncnlbN,You All Over Me (feat. Maren Morris) (Taylor's Version) (From The Vault),"Taylor Swift, Maren Morris",2021,31,220839.0,0.599,0.494,142.893,Taylor Swift
-4pvb0WLRcMtbPGmtejJJ6y,exile (feat. Bon Iver),"Taylor Swift, Bon Iver",2020,81,285634.0,0.298,0.38,75.602,Taylor Swift
-4CHpVfAhuxNJ3ibExe6kxO,You All Over Me (feat. Maren Morris) (Taylor's Version) (From The Vault),"Taylor Swift, Maren Morris",2021,64,220839.0,0.599,0.494,142.893,Taylor Swift
-2eybKKDV7Naq9DhiUJpJSP,The Last Time (feat. Gary Lightbody of Snow Patrol) (Taylor's Version),"Taylor Swift, Gary Lightbody",2021,41,299080.0,0.502,0.534,94.05,Taylor Swift
-4XiypEn8iKbeP1TbTqdfk5,Anti-Hero - Roosevelt Remix,"Taylor Swift, Roosevelt",2022,46,299203.0,0.716,0.737,110.99,Taylor Swift
-0ISHfeb30gj4CSWUZYuesj,Cruel Summer - LP Giobbi Remix - Extended Version,"Taylor Swift, LP Giobbi",2023,42,253545.0,0.796,0.742,123.01,Taylor Swift
-4VGRQJiI54WNLSiWmQnElN,Safe & Sound (feat. Joy Williams and John Paul White) (Taylor's Version),"Taylor Swift, Joy Williams, John Paul White",2021,23,239668.0,0.422,0.31,144.78,Taylor Swift
-5KxZfCXXmVvKhPo8hQz2pS,Lavender Haze - Felix Jaehn Remix,"Taylor Swift, Felix Jaehn",2023,49,171562.0,0.777,0.717,119.995,Taylor Swift
-2PnWf3DoX5Ha3UL8VdpVrs,Lavender Haze - Snakehips Remix,"Taylor Swift, Snakehips",2023,45,187511.0,0.697,0.796,109.937,Taylor Swift
-3zRe2Yz0GZgy3Cr5W8SRLo,Snow On The Beach (feat. Lana Del Rey),"Taylor Swift, Lana Del Rey",2022,40,256124.0,0.651,0.322,109.949,Taylor Swift
-0Dr8ZERSBTOlvMlJOESQmI,Everything Has Changed - Remix,"Taylor Swift, Ed Sheeran",2020,5,246752.0,0.679,0.605,80.008,Taylor Swift
-3ZSVo0zPNwAphbs6i4u8HX,...Ready For It? - BloodPop® Remix,"Taylor Swift, BloodPop®",2021,2,189509.0,0.581,0.835,160.097,Taylor Swift
-6SJbe5dxOdk8NQ3cB5kr3m,Snowchild,The Weeknd,2020,26,247187.0,0.704,0.552,148.044,The Weeknd
-1JEwF5VaDmRGFKQtqVf8iW,Save Your Tears,The Weeknd,2022,6,215627.0,0.685,0.816,118.065,The Weeknd
-1NlK2NtpuUazpziLhnJwEV,Phantom Regret by Jim,The Weeknd,2022,54,179580.0,0.394,0.519,110.113,The Weeknd
-5ZicFGBDAi9J2YCVesboUp,Professional,The Weeknd,2013,55,368720.0,0.405,0.619,120.092,The Weeknd
-6ghgm9fkFsC8gK6LrLMTnZ,Die For You,The Weeknd,2022,2,260256.0,0.602,0.528,133.851,The Weeknd
-1sUa5vAPKoycqbM8Q36Vmc,Call Out My Name,The Weeknd,2022,0,228373.0,0.468,0.608,134.096,The Weeknd
-31ue6kAOfrqVrdoPdfkq40,Adaptation,The Weeknd,2013,47,283933.0,0.642,0.792,114.96,The Weeknd
-6Mr36sUkcgJxOUUdni4kfK,Call Out My Name,The Weeknd,2022,19,228373.0,0.468,0.608,134.096,The Weeknd
-7InPnpLOaNPH3lAzPsOSSI,Adaptation,The Weeknd,2013,3,283933.0,0.642,0.792,114.96,The Weeknd
-4sppN8SrNShUme9oJueg8D,Take My Breath,The Weeknd,2022,7,216240.0,0.755,0.739,121.005,The Weeknd
-2Q2QXuae8X0AYbJZMbw0ZY,Often,The Weeknd,2021,26,249109.0,0.367,0.569,133.774,The Weeknd
-6YckHetPOkzxtXXaYx0Gt1,Save Your Tears,The Weeknd,2024,59,215627.0,0.681,0.824,118.066,The Weeknd
-2K9Ovn1o2bTGqbsABGC6m3,Too Late,The Weeknd,2020,66,239973.0,0.638,0.863,120.077,The Weeknd
-3WR4eCURaZHVq7a4ekZrYm,Devil May Cry - From “The Hunger Games: Catching Fire” Soundtrack,The Weeknd,2013,13,323760.0,0.507,0.53,97.991,The Weeknd
-4aBtYE5r4Zt0PYL4f8E7hX,Heartless,The Weeknd,2024,5,198267.0,0.538,0.751,169.985,The Weeknd
-4GsBTGDB5LnjWSd1KBPxxc,Save Your Tears,The Weeknd,2022,1,215627.0,0.685,0.816,118.065,The Weeknd
-5AG3LHmg3FyVbRESspoPAD,Save Your Tears,The Weeknd,2020,58,215627.0,0.68,0.826,118.051,The Weeknd
-6E7NGmRIRsMffme88ejhuU,Take My Breath,The Weeknd,2022,25,339023.0,0.698,0.769,121.02,The Weeknd
-5JQ5Acrgv1VrO9UtMUN052,Heaven Or Las Vegas,The Weeknd,2011,49,353732.0,0.53,0.699,125.055,The Weeknd
-1GcOetf76PBN6tdDmJOKbP,Out of Time,The Weeknd,2022,2,214191.0,0.629,0.763,93.023,The Weeknd
-2ql6cjmPqxZILNMXaM3u46,After Hours,The Weeknd,2021,19,361025.0,0.657,0.573,108.983,The Weeknd
-2XvkaX3uhlusPH4CUkf47R,Love In The Sky,The Weeknd,2013,3,267920.0,0.635,0.734,115.048,The Weeknd
-0fcDGikWzmTShzNTWs1SIv,Scared To Live,The Weeknd,2020,21,191299.0,0.48,0.493,87.343,The Weeknd
-3ktb03wUWLGWllnpNLhEBn,Real Life,The Weeknd,2015,26,223347.0,0.58,0.653,90.726,The Weeknd
-0BtbyPxZeaDqSNM7Vazp0R,Where You Belong - SOHN Remix (From Fifty Shades Of Grey Remixed),The Weeknd,2015,30,239600.0,0.615,0.525,120.008,The Weeknd
-71wzVT1X4S2LTvsnyrWyPt,The Fall,The Weeknd,2012,43,345251.0,0.461,0.782,75.028,The Weeknd
-6ik2cvgRPHdZplCwOdQk5r,Out of Time,The Weeknd,2022,1,214191.0,0.629,0.763,93.023,The Weeknd
-2cdSh2bMoXZ97vu2zrljRU,Repeat After Me (Interlude),The Weeknd,2020,23,195813.0,0.315,0.616,94.987,The Weeknd
-2UQRDrw1k2sAAXV04CFeOa,Blinding Lights,The Weeknd,2022,2,201573.0,0.512,0.796,171.014,The Weeknd
-02w1rM6spvEcbFxd63xCl2,Less Than Zero,The Weeknd,2022,51,211814.0,0.535,0.791,142.981,The Weeknd
-0kXG39GnyM0YtG3ct38P6u,Call Out My Name,The Weeknd,2024,58,228382.0,0.415,0.611,134.005,The Weeknd
-7oqO7W9UnJsNR38KFalV1I,Blinding Lights,The Weeknd,2022,0,201573.0,0.512,0.796,171.014,The Weeknd
-0b1PmkpimInUATRkFnuvZV,Don't Break My Heart,The Weeknd,2024,2,205469.0,0.767,0.618,121.959,The Weeknd
-2cA9RA2kuwsR7OBQ2LIEIe,Montreal,The Weeknd,2012,48,250506.0,0.531,0.764,183.979,The Weeknd
-0iZ7MgaUedNHqlqg9PMqsY,Don't Break My Heart,The Weeknd,2022,31,205469.0,0.767,0.618,121.959,The Weeknd
-0HhSydjvwLiBjnVQCG5SjK,Heartless,The Weeknd,2020,51,198267.0,0.537,0.752,169.97,The Weeknd
-3i6fXTfdy4eFgMVtYWT4Ff,Heartless,The Weeknd,2020,27,198267.0,0.617,0.756,85.008,The Weeknd
-6D3XrPrsF6IUzWiEILNLkq,Until I Bleed Out,The Weeknd,2020,40,192364.0,0.249,0.37,125.209,The Weeknd
-2mGu8gkCT2TuVKORXYM6ei,Scared To Live,The Weeknd,2022,0,191307.0,0.488,0.498,87.419,The Weeknd
-3D7izPzeEcz7lBhcCZJccl,Belong To The World,The Weeknd,2013,51,307173.0,0.501,0.858,121.018,The Weeknd
-5e5h9GeNY6janbVi34tn9e,Gone,The Weeknd,2012,45,486426.0,0.482,0.467,114.074,The Weeknd
-2QkrTZRSAW2RO6jjJ4NQUK,Blinding Lights,The Weeknd,2022,0,201573.0,0.512,0.796,171.014,The Weeknd
-1V25QcowVNNgbuXNy2ZM8b,Call Out My Name,The Weeknd,2024,9,228373.0,0.468,0.608,134.096,The Weeknd
-6pG3yiKNsX03ZFTFWdOasv,Next,The Weeknd,2011,54,361688.0,0.674,0.671,112.051,The Weeknd
-6tjsbysvZh8Pq8DZA5ldrn,The Knowing,The Weeknd,2011,57,342829.0,0.454,0.668,85.994,The Weeknd
-5XXPBP7Y5efnNitAWxWn80,Is There Someone Else?,The Weeknd,2024,55,199111.0,0.702,0.581,134.961,The Weeknd
-2p8IUWQDrpjuFltbdgLOag,After Hours,The Weeknd,2020,83,361027.0,0.664,0.572,108.959,The Weeknd
-4eQO9RHTjYT1O9DTuZLj9v,Blinding Lights,The Weeknd,2020,48,200046.0,0.518,0.727,170.962,The Weeknd
-2B88kyD8JVMOHXdja0mFvx,Wicked Games,The Weeknd,2021,45,325234.0,0.658,0.575,114.081,The Weeknd
-10PX4ty6iuUYaqt1zacjhV,A Tale By Quincy,The Weeknd,2022,12,96214.0,0.447,0.512,67.291,The Weeknd
-1gZADNt16Oh23jWyMYRk4p,Prisoner,"The Weeknd, Lana Del Rey",2015,66,274960.0,0.551,0.405,135.017,The Weeknd
-6WzRpISELf3YglGAh7TXcG,Popular (with Playboi Carti & Madonna) - From The Idol Vol. 1 (Music from the HBO Original Series),"The Weeknd, Playboi Carti, Madonna",2023,84,215467.0,0.854,0.674,99.022,The Weeknd
-5ONnknPrFf58QVxCBRcofB,Starry Eyes - MIKE DEAN Remix,"The Weeknd, MIKE DEAN",2022,41,198222.0,0.318,0.475,99.951,The Weeknd
-6TQ1dhTX8ejT67QnoaliHv,Starboy,"The Weeknd, Daft Punk",2022,5,230461.0,0.676,0.588,186.012,The Weeknd
-3GxhUDZrrNDoQMiN20HHYz,One Of The Girls,"The Weeknd, JENNIE, Lily-Rose Depp",2024,6,244685.0,0.264,0.64,84.828,The Weeknd
-3ZePGAbZTqIkZzk09FNB2N,I Feel It Coming,"The Weeknd, Daft Punk",2021,24,269177.0,0.774,0.814,92.976,The Weeknd
-6XeAGrGIUTuguiu9xPccfA,Starboy,"The Weeknd, Daft Punk",2022,0,230461.0,0.676,0.588,186.012,The Weeknd
-5T0ZsRG7hVgXeffepN8Kmk,Starry Eyes - MIKE DEAN Remix,"The Weeknd, MIKE DEAN",2022,42,198222.0,0.318,0.475,99.981,The Weeknd
-0UnTaVkntyh3vqvLEvbpQx,In Your Eyes (with Doja Cat) - Remix,"The Weeknd, Doja Cat",2020,63,237912.0,0.679,0.731,99.984,The Weeknd
-53TrXsF9ga0CKkxgL9VEHh,"Here We Go… Again (feat. Tyler, the Creator)","The Weeknd, Tyler, The Creator",2022,18,209778.0,0.469,0.623,134.943,The Weeknd
-4u5bJa4QNdAlJnMzhj4ruC,Heartless - Remix,"The Weeknd, Lil Uzi Vert",2024,5,200127.0,0.545,0.774,170.027,The Weeknd
-4skxzJuVj1IPgdcvkImxY3,I Was Never There,"The Weeknd, Gesaffelstein",2022,10,241067.0,0.323,0.737,112.923,The Weeknd
-0u0ZeojkQMJoJCRZNb3bVv,Save Your Tears - OPN Remix,"The Weeknd, Oneohtrix Point Never",2020,8,220803.0,0.68,0.842,118.015,The Weeknd
-0ZmYUl0qAuhtmcoRjj7yOq,I Was Never There,"The Weeknd, Gesaffelstein",2022,1,241067.0,0.323,0.737,112.923,The Weeknd
-3DCi8Ohp4BBRmy0xWhRba9,Pray For Me,"The Weeknd, Kendrick Lamar",2021,42,211421.0,0.735,0.679,100.603,The Weeknd
-7dnKHN8wAnBhdcI6BVGyET,I Was Never There,"The Weeknd, Gesaffelstein",2022,1,241067.0,0.323,0.737,112.923,The Weeknd
-2fTe41iso7GyCLuRu3UmJh,Popular (Slowed) (with Playboi Carti & Madonna),"The Weeknd, Madonna, Playboi Carti, xxtristanxo",2024,58,258418.0,0.785,0.605,83.145,The Weeknd
-6DHAIwn3liQfCJ7hW2maQh,"Elastic Heart - From ""The Hunger Games: Catching Fire"" Soundtrack","Sia, The Weeknd, Diplo",2013,19,257933.0,0.416,0.775,130.03,The Weeknd
-7zPAUAEVhXmtqzZPG3DPug,Popular - From The Idol Vol. 1 (Music from the HBO Original Series),"The Weeknd, Playboi Carti, Madonna",2023,19,215467.0,0.844,0.677,98.995,The Weeknd
-0xfwhxRT3eMWdPHRMpQStk,Popular - From The Idol Vol. 1 (Music from the HBO Original Series),"The Weeknd, Playboi Carti, Madonna",2023,6,215467.0,0.854,0.674,99.022,The Weeknd
-25xPgdQgk7DlRubmOaWuhw,Starboy,"The Weeknd, Daft Punk",2022,0,230461.0,0.676,0.588,186.012,The Weeknd
-7zc8Vx3lloSnp3XlODu2cP,Starboy,"The Weeknd, Daft Punk",2024,1,230461.0,0.676,0.588,186.012,The Weeknd
-1dMYXa80RxTbif52FgSsNo,I Was Never There,"The Weeknd, Gesaffelstein",2022,6,241067.0,0.323,0.737,112.923,The Weeknd
-4CCjPgOtEdNfPJHPj71zFf,"Here We Go… Again (feat. Tyler, the Creator)","The Weeknd, Tyler, The Creator",2022,29,209778.0,0.439,0.615,134.409,The Weeknd
-3TyzQWDAxOTpBlcapiTmMN,Prisoner,"The Weeknd, Lana Del Rey",2022,5,274960.0,0.551,0.405,135.017,The Weeknd
-1Jz0fAhw41suiAVekjAoLi,Dawn FM - OPN Remix,"The Weeknd, Oneohtrix Point Never",2022,41,183827.0,0.337,0.719,184.537,The Weeknd
-3IIrjqKclPmhyD3BmPxnoX,In Your eyes (Remix),"The Weeknd, Doja Cat",2020,23,236880.0,0.675,0.726,100.002,The Weeknd
-1bLtyw0nNZDvIF4MpHqLOW,Prisoner,"The Weeknd, Lana Del Rey",2015,29,274960.0,0.55,0.404,135.016,The Weeknd
-2JHG14oKGHQN0jPdyWHcxg,"Elastic Heart - From ""The Hunger Games: Catching Fire"" Soundtrack","Sia, The Weeknd, Diplo",2013,41,257933.0,0.416,0.775,130.034,The Weeknd
-3ZVu0pxOtzRqbEaaWn8Ytf,Losers,"The Weeknd, Labrinth",2015,28,281173.0,0.661,0.483,90.994,The Weeknd
-74NdKdjnMdwQnzXpTlDZgp,Christmas Blues,"The Weeknd, Sabrina Claudio",2022,0,205159.0,0.651,0.415,125.013,The Weeknd
-6YEtT4q4RjbOt62d8lRb8z,Popular - From The Idol Vol. 1 (Music from the HBO Original Series),"The Weeknd, Playboi Carti, Madonna",2023,1,215467.0,0.844,0.677,98.995,The Weeknd
-0iFICb5BCukHhSmIchPz2Q,Popular - From The Idol Vol. 1 (Music from the HBO Original Series),"The Weeknd, Playboi Carti, Madonna",2023,0,215467.0,0.854,0.674,99.022,The Weeknd
-3Sb4JO7yiXsov63kSM0Mwh,Popular - From The Idol Vol. 1 (Music from the HBO Original Series),"The Weeknd, Playboi Carti, Madonna",2023,2,215467.0,0.854,0.674,99.022,The Weeknd
-6GYEkS4jkqDPviscWf4CQq,I Was Never There,"The Weeknd, Gesaffelstein",2022,0,241067.0,0.323,0.737,112.923,The Weeknd
-7EJTEQPHiIzSc1snS3hSDL,Popular (Instrumental) (with Playboi Carti & Madonna),"The Weeknd, Madonna, Playboi Carti",2024,30,215467.0,0.789,0.607,99.009,The Weeknd
-6UuYTYq5f6KtIG7JA6aKFY,Christmas Blues,"The Weeknd, Sabrina Claudio",2022,0,205159.0,0.651,0.415,125.013,The Weeknd
-4GqCeu6o6NEc8fqUgC8lKR,Starboy,"The Weeknd, Daft Punk",2022,0,230461.0,0.676,0.588,186.012,The Weeknd
-7JeJgs1cCrhRFEOH3Ybm8v,Popular - From The Idol Vol. 1 (Music from the HBO Original Series),"The Weeknd, Playboi Carti, Madonna",2023,6,215467.0,0.854,0.674,99.022,The Weeknd
-0ULJoyt2pTsFkDpapKqDof,Christmas Blues,"The Weeknd, Sabrina Claudio",2022,0,205159.0,0.651,0.415,125.013,The Weeknd
-4t3CoqMVstgIv9r2d2rds7,Popular - From The Idol Vol. 1 (Music from the HBO Original Series),"The Weeknd, Playboi Carti, Madonna",2023,19,215467.0,0.854,0.674,99.022,The Weeknd
-4EDijkJdHBZZ0GwJ12iTAj,Stargirl Interlude,"The Weeknd, Lana Del Rey",2016,77,111640.0,0.638,0.474,179.771,The Weeknd
-6SNUuxeg0NWXSEkFirAkAM,The Hills - RL Grime Remix,"The Weeknd, RL Grime",2015,50,271067.0,0.572,0.897,139.996,The Weeknd
-0AFr9KDY9iNGznaEkCU3uI,Christmas Blues,"The Weeknd, Sabrina Claudio",2022,0,205159.0,0.651,0.415,125.013,The Weeknd
-0pivfuXAFfDV6Df7if13jh,Popular - From The Idol Vol. 1 (Music from the HBO Original Series),"The Weeknd, Playboi Carti, Madonna",2023,3,215467.0,0.854,0.674,99.022,The Weeknd
-5ck9P3yEwc8w2Z1oE0CRlz,Popular (A Cappella) (with Playboi Carti & Madonna),"The Weeknd, Madonna, Playboi Carti",2024,48,215467.0,0.622,0.318,99.014,The Weeknd
-22SXyL6pUjwIvGWvgGjLov,Can't Feel My Face - Martin Garrix Remix,"The Weeknd, Martin Garrix",2015,52,252933.0,0.608,0.722,128.009,The Weeknd
-1SySkCqhEG6Z68o2n07Bsr,In Your Eyes (feat. Kenny G) - Remix,"The Weeknd, Kenny G",2020,49,256551.0,0.606,0.786,99.969,The Weeknd
-3FSdXvqyomu6Lakhn7JSAO,I Was Never There,"The Weeknd, Gesaffelstein",2018,42,241067.0,0.324,0.738,113.425,The Weeknd
-3duh1DJwxHBreO8WJKklfx,I Feel It Coming,"The Weeknd, Daft Punk",2022,1,269187.0,0.773,0.82,92.996,The Weeknd
-6RtzmszGXs32TRhv5zTKNM,Same Ol' Mistakes,Rihanna,2016,64,397093.0,0.44,0.803,151.777,Rihanna
-35ovElsgyAtQwYPYnZJECg,Lift Me Up - From Black Panther: Wakanda Forever - Music From and Inspired By,Rihanna,2022,73,196520.0,0.247,0.299,177.115,Rihanna
-5VmkzMD9SUgWOGWKG7GVcg,Diamonds,Rihanna,2012,37,225147.0,0.564,0.71,91.972,Rihanna
-0lSsYcjh7pXJObtDFzVhCP,Half Of Me,Rihanna,2013,5,192853.0,0.421,0.575,147.449,Rihanna
-2aeKVjuLPaZWOLzFELylB5,What Now,Rihanna,2012,17,243093.0,0.402,0.696,180.158,Rihanna
-5CegsKtrwkX9HKb2YU5FOm,Roc Me Out,Rihanna,2011,41,209267.0,0.565,0.826,174.058,Rihanna
-02XiNVMTOEcQmcQKYQwbKk,Disturbia - Jody den Broeder Remix,Rihanna,2009,8,297613.0,0.854,0.856,129.024,Rihanna
-5JRFsK0rLo80jpqjDmq4ak,Te Amo,Rihanna,2009,32,208427.0,0.567,0.707,171.919,Rihanna
-3jYW03V9XeM2w7LJ0EXQDC,Cockiness (Love It),Rihanna,2011,49,178027.0,0.673,0.773,124.999,Rihanna
-6Ah7CcwL21Cexxop9C1i08,Fool In Love,Rihanna,2012,10,255853.0,0.44,0.685,111.835,Rihanna
-447L0mQf0Lmq3qiGz35Hno,Mad House,Rihanna,2009,10,94480.0,0.306,0.59,70.159,Rihanna
-5oO3drDxtziYU2H1X23ZIp,Love On The Brain,Rihanna,2016,86,224000.0,0.509,0.637,172.006,Rihanna
-7eDYNlBwRMeFOZHOZ95dZ1,"Yeah, I Said It",Rihanna,2016,66,133080.0,0.509,0.38,127.88,Rihanna
-6cJoyuvyTeNrxhEhlNBmUv,Drunk On Love,Rihanna,2012,41,212187.0,0.655,0.873,100.391,Rihanna
-2SlLKFpeeI2uxQUFEdXzr8,No Love Allowed,Rihanna,2012,35,249133.0,0.583,0.482,90.483,Rihanna
-2m9EZH9i7bltC7eHp4y0yq,Kiss It Better,Rihanna,2016,30,253080.0,0.616,0.804,95.023,Rihanna
-46aZJc0z1HHHSFxaIRxYSP,Breakin' Dishes,Rihanna,2008,78,200573.0,0.801,0.674,125.009,Rihanna
-38pnXasgMgBuWz1NfYn0gb,We All Want Love,Rihanna,2012,6,237013.0,0.53,0.575,147.964,Rihanna
-0gzpfUezy3wdktjC2SD1FY,G4L,Rihanna,2009,39,239800.0,0.36,0.721,137.783,Rihanna
-7FUcx0tY9P4RjQ0T6EyNgS,Take A Bow,Rihanna,2008,28,229667.0,0.43,0.53,74.11,Rihanna
-0llmtI6cBL8SomPTzAjtZ4,The Last Song,Rihanna,2009,37,256173.0,0.294,0.595,130.857,Rihanna
-4KW3pEgOpXAzJLih3cAfK7,Get It Over With,Rihanna,2013,2,211893.0,0.419,0.465,79.75,Rihanna
-0bG8t2jr848lNbtT84iQux,Phresh Out The Runway,Rihanna,2013,13,222413.0,0.689,0.868,154.123,Rihanna
-6PsCn7ylW1DW5cgIYTtEP5,Wait Your Turn,Rihanna,2009,14,226560.0,0.556,0.711,139.851,Rihanna
-6sCvvleqKbeyOkQDieBYgp,Lift Me Up - From Black Panther: Wakanda Forever - Music From and Inspired By,Rihanna,2022,67,196520.0,0.247,0.299,177.115,Rihanna
-7Ar4RGXyC9txrAWqGih972,Kiss It Better - R3hab Remix,Rihanna,2016,27,184173.0,0.737,0.723,101.987,Rihanna
-2U7aH6NvhyP7CmOdO3bk45,Get It Over With,Rihanna,2012,13,211880.0,0.303,0.479,76.668,Rihanna
-71WnpBWzi4bhjcqy6bKdj9,Never Ending,Rihanna,2016,11,202507.0,0.53,0.391,82.215,Rihanna
-18zQTt3ifDv6iLni2YuXMg,Born Again,Rihanna,2022,53,213333.0,0.465,0.26,116.642,Rihanna
-2jrsywnNPJiJRIP2u21hmD,Russian Roulette,Rihanna,2009,28,227573.0,0.39,0.473,77.277,Rihanna
-0vLxMyI85TR1aPDyz647rF,Bitch Better Have My Money,Rihanna,2015,49,219306.0,0.782,0.712,102.986,Rihanna
-0us10L6gwsv9k6y1uuaeXl,Love Without Tragedy / Mother Mary,Rihanna,2012,15,418880.0,0.542,0.66,127.892,Rihanna
-3HQcsqRjRdruUjkbDSgmVF,Woo,Rihanna,2016,75,235587.0,0.42,0.466,115.004,Rihanna
-5WQQIDU3HRaMyPkob8mpFb,Where Have You Been,Rihanna,2011,76,242680.0,0.719,0.847,127.963,Rihanna
-1h7LbYPMtS2L74f8GbK4Cc,Get It Over With,Rihanna,2012,10,211880.0,0.303,0.479,76.668,Rihanna
-7yIgJcn1aSgtFB13Razxvf,Where Have You Been,Rihanna,2012,31,242680.0,0.719,0.847,127.963,Rihanna
-3UhPDEuztObrsz7KOgkWi0,Cheers (Drink To That),Rihanna,2010,35,261747.0,0.576,0.911,79.981,Rihanna
-0UKansKiAmbQ3ivZH1THS2,Disturbia - Craig C and Nique's Tribal Mayhem Mix,Rihanna,2008,7,501867.0,0.708,0.748,133.413,Rihanna
-5lw2QIfJRUZ0VdtnZKCREi,No Love Allowed,Rihanna,2013,14,249133.0,0.571,0.481,90.997,Rihanna
-7tcxXaD8pklUOIUIrwVUhx,Take A Bow - Tony Moran & Warren Riggs,Rihanna,2009,20,242267.0,0.566,0.935,130.03,Rihanna
-76d2uYjE6NkCak2wyCAw5d,Cockiness (Love It),Rihanna,2012,46,178027.0,0.673,0.774,124.999,Rihanna
-4MMOt2JI6OjKL9RPT97krd,Cold Case Love,Rihanna,2009,42,364520.0,0.437,0.443,90.135,Rihanna
-3goSVuTt3fDYDP6kRnFwuL,Take A Bow,Rihanna,2008,76,229413.0,0.697,0.467,82.082,Rihanna
-2vM2JR64vP3rqf4ySpAEEL,Disturbia - Craig C's Master Vocal Mix,Rihanna,2008,7,557853.0,0.616,0.938,127.986,Rihanna
-3JmvdozLe9TNpLGeCCghD2,Half Of Me,Rihanna,2013,2,192853.0,0.391,0.574,147.435,Rihanna
-5LJz7kmFhLqB53tmVWxig5,Goodnight Gotham,Rihanna,2016,52,88493.0,0.418,0.672,82.134,Rihanna
-1pKEXuXVJ9PCJj2BNrG4kX,Lemme Get That,Rihanna,2008,45,221027.0,0.704,0.894,175.842,Rihanna
-477aE6KFSka7QOZDrZ9NVe,Love Without Tragedy / Mother Mary,Rihanna,2013,2,418867.0,0.542,0.66,127.891,Rihanna
-6CFwU1ZQU5FB7CloXDgf5y,Diamonds - Jacob Plant Dubstep Remix,Rihanna,2012,31,238707.0,0.552,0.701,91.892,Rihanna
-108JIOg7UWGM3b8js8Sdxu,Needed Me - Cosmic Dawn Club Mix,Rihanna,2016,21,249253.0,0.65,0.77,125.005,Rihanna
-0Fa44LgIeMrbxKWCXtZwjr,Nobody's Business,"Rihanna, Chris Brown",2013,32,216293.0,0.741,0.6,109.233,Rihanna
-6P1pkjx7cMDKBU1TP7CqHY,Say It - Soul Seekerz,"Rihanna, Soulseekerz",2009,17,260387.0,0.651,0.932,127.999,Rihanna
-1WPbVQ8n9PEAMWFuoDgKEd,Stupid In Love - Chew Fu Small Room Fix,"Rihanna, Chew Fu",2010,0,332747.0,0.868,0.652,117.98,Rihanna
-19f9jLCf7yDO9fsmuKGRMo,Where Have You Been - Papercha$er Remix,"Rihanna, Papercha$Er",2012,25,395520.0,0.756,0.75,128.007,Rihanna
-7juOmXaECeVQGfj3YxDRDc,Russian Roulette - Chew Fu Black Russian Fix,"Rihanna, Chew Fu",2010,2,355827.0,0.669,0.747,130.039,Rihanna
-312ZtYASueDd15k02gINNW,Pose - Salva Remix,"Rihanna, Salva",2017,5,203827.0,0.614,0.847,145.986,Rihanna
-766Q5rFzNxUxiyPBPu4SZm,Hard (feat. Jeezy) - Jody den Broeder Clean Remix,"Rihanna, Jeezy",2013,5,199693.0,0.751,0.917,125.006,Rihanna
-3gravVdjNKl1eeY2783LUq,Only Girl (In The World) - CCW Dub,"Rihanna, Cajjmere Wray",2010,2,447200.0,0.711,0.9,126.013,Rihanna
-26skMj4xCbyPSdWaprabb0,We Found Love - R3hab's XS Dub,"Rihanna, Calvin Harris, R3HAB",2011,11,327053.0,0.702,0.659,128.009,Rihanna
-4lwclDelIroqwpVDAB1KV8,Consideration,"Rihanna, SZA",2016,22,161067.0,0.886,0.588,145.012,Rihanna
-16DOpNAr7bGZlMJvjVf5Ra,Nobody's Business,"Rihanna, Chris Brown",2013,14,216293.0,0.741,0.6,109.233,Rihanna
-3VGO7NyrWzTJaXqpN6IDbW,Desperado - Fairlane Remix,"Rihanna, Fairlane",2017,26,209587.0,0.555,0.751,94.487,Rihanna
-51jq5iHkkTH1lZtq7DnJyJ,S&M - Dave Aude Radio,"Rihanna, Dave Audé",2011,27,229253.0,0.686,0.848,128.983,Rihanna
-3y0UUvCgf98PKdg9tmOcsO,Where Have You Been - Hector Fonseca Dub,"Rihanna, Hector Fonseca",2012,11,398307.0,0.79,0.794,128.008,Rihanna
-2PEIfc4Hqvg9IwLPxAerhW,Numb,"Rihanna, Eminem",2013,11,205067.0,0.717,0.697,129.042,Rihanna
-63OshgWbxCtI1WHb5C0Txd,Work - R3hab Remix,"Rihanna, Drake, R3HAB",2016,46,219400.0,0.706,0.804,100.052,Rihanna
-7l1O88FcT2ARfD3Vhs6bAm,Sex With Me - Addal Remix,"Rihanna, Addal",2017,11,190067.0,0.809,0.577,119.997,Rihanna
-48RrDBpOSSl1aLVCalGl5C,The Monster,"Eminem, Rihanna",2013,80,250189.0,0.781,0.853,110.049,Rihanna
-7e6fREoSkN6HDut0IpEeKj,Right Now - Sick Individuals Dub,"Rihanna, David Guetta, Sick Individuals",2013,8,317880.0,0.576,0.988,128.004,Rihanna
-7uzX7sXPumEF2JEcK6TklG,Diamonds,"Rihanna, Gregor Salto, Tzvetin Todorov",2013,2,269453.0,0.706,0.614,104.984,Rihanna
-47VUhHHpyJhYrPQXikNamL,Hard - Chew Fu Granite Fix,"Rihanna, Jeezy, Chew Fu",2010,3,328747.0,0.756,0.828,130.004,Rihanna
-1arQ2XVy3AcHe8GZaiadGN,You Da One - Gregor Salto Amsterdam Edit,"Rihanna, Gregor Salto",2011,9,176253.0,0.759,0.952,127.014,Rihanna
-27yYluvFGZbQGTyU0CyIMI,Love on the Brain - Acoustic Cover,"Rihanna, Paul States",2019,0,188959.0,0.508,0.249,174.016,Rihanna
-1pYKzfOlpHWtVUiEIu4Vn7,What's My Name?,"Rihanna, Drake",2010,53,263173.0,0.695,0.782,99.992,Rihanna
-1cKBP2P4Ru73oAus04Rxxf,G4L - Chew Fu Guns In The Air Fix,"Rihanna, Chew Fu",2010,2,325973.0,0.667,0.75,129.016,Rihanna
-2OfxOkAVGNeMgfoph2BvJI,Pose - Far East Movement Remix,"Rihanna, Far East Movement",2017,2,200960.0,0.669,0.954,146.01,Rihanna
-3nXljZFHOuvlgqPzclKDyH,Consideration - Stafford Brothers Remix,"Rihanna, SZA, Stafford Brothers",2017,18,203573.0,0.707,0.867,125.009,Rihanna
-3x5yaXyJJd1QQGBhX87Imh,Right Now - Ralphi Rosario Dub,"Rihanna, David Guetta, Ralphi Rosario",2013,9,453200.0,0.675,0.879,129.997,Rihanna
-300u3cHkFvI7SQyouWkIfQ,We Found Love - Cahill Edit,"Rihanna, Calvin Harris, Cahill",2011,35,216920.0,0.537,0.951,127.991,Rihanna
-4jOr9RdyQPV9uOWJxpwO5g,Photographs - Chew Fu 35mm Fix,"Rihanna, will.i.am, Chew Fu",2010,20,359613.0,0.738,0.606,127.986,Rihanna
-2yIuxJvRVnKrFOafuugHje,Right Now,"Rihanna, David Guetta",2012,20,181627.0,0.668,0.64,130.004,Rihanna
-73a0etz8TVhjViZLH2qctQ,Consideration - Will Clarke Remix,"Rihanna, SZA, Will Clarke",2017,20,224293.0,0.775,0.605,126.002,Rihanna
-6t90Z9XkdsHD8xMxro6KRP,Consideration,"Rihanna, SZA",2016,73,161067.0,0.883,0.584,144.975,Rihanna
-3aGuK4aUjTpAVJU4MDpUC9,Only Girl (In The World) - CCW Radio Mix,"Rihanna, Cajjmere Wray",2010,13,222800.0,0.727,0.86,125.973,Rihanna
-0xPBtwxfqIFQG2QTZjoKkH,We Found Love - Cahill Dub,"Rihanna, Calvin Harris, Cahill",2011,14,358240.0,0.732,0.879,127.987,Rihanna
-1QFIthmSdUpFEnNQgPbsXI,What Now - R3hab Edit,"Rihanna, R3HAB",2013,25,204387.0,0.527,0.959,127.878,Rihanna
-5rXDTihGQ3TkYE3pmraAmH,ROCKSTAR 101,"Rihanna, Slash",2009,49,238893.0,0.343,0.65,170.697,Rihanna
-3pUzi6jElXjjuu0Tqeg8iM,Only Girl (In The World) - The Bimbo Jones Club,"Rihanna, Marc Jackson Burrows, Lee Dagger",2010,13,437440.0,0.694,0.95,127.892,Rihanna
-0lqjeOKyWb4s9nvDlF68Ov,Diamonds,"Rihanna, Dave Audé, Kemal Golden",2013,0,303533.0,0.722,0.629,99.996,Rihanna
-05IyqbGd19RBeCNFMfnGQe,Numb,"Rihanna, Eminem",2012,26,205067.0,0.717,0.697,129.042,Rihanna
-4aPRuTsiG7B4owTTF8Dm3U,Love The Way You Lie (Part II) - Pt. 2,"Rihanna, Eminem",2010,58,296227.0,0.486,0.839,165.948,Rihanna
-26UV1pNLNLbe0NRA2bUffH,Sex With Me - Addal Remix,"Rihanna, Addal",2017,31,190053.0,0.814,0.579,120.024,Rihanna
-3eiljiHHlpZKkfj2uQTunn,We Found Love - Chuckie Extended Remix,"Rihanna, Calvin Harris, Chuckie, Fabian Lenssen",2011,37,357227.0,0.64,0.781,128.993,Rihanna
-2R4wFHAcO1yYAaqHQIAB2r,Right Now - Justin Prime Instrumental,"Rihanna, David Guetta, Justin Prime",2013,8,300560.0,0.75,0.867,130.0,Rihanna
-6A3jho0DmzfAtSDsiZdfFd,Pose - Eva Shaw Remix,"Rihanna, Eva Shaw",2017,9,131227.0,0.712,0.774,149.936,Rihanna
-7r8qHDebpPx8KcVRWX61RB,California King Bed - DJ Chus & Abel Ramos Club,"Rihanna, Chus L. Esteban, Abel Ramos",2011,7,367787.0,0.798,0.488,124.998,Rihanna
-5rvSPYxUGL3Bu8BWtLj5Yw,Stay,"Rihanna, Mikky Ekko",2012,52,240707.0,0.621,0.31,111.893,Rihanna
-1gqrHlva1UviyDTl1Bobsj,Nobody's Business,"Rihanna, Chris Brown",2012,30,216293.0,0.741,0.6,109.233,Rihanna
-1AoKQqqkNTpmWqW8HKs8oL,Stay,"Rihanna, Mikky Ekko",2012,44,240707.0,0.621,0.31,111.893,Rihanna
-2JW9OfqzIrJDJGx0kVEC6n,Good Girl Gone Bad - Soul Seekerz,"Rihanna, Soulseekerz",2009,20,208213.0,0.589,0.919,127.997,Rihanna
-0fWiBdVFTGjTQHa5nAlwqi,Long Time,Shakira,2009,31,176133.0,0.778,0.727,94.98,Shakira
-6ICckSBTxWzYxLKJUa8rJg,She Wolf - Live Version,Shakira,2011,30,258813.0,0.608,0.926,124.952,Shakira
-2tbrMdNNhhTFMKIkRd66GJ,Addicted to You,Shakira,2022,9,146240.0,0.895,0.838,125.995,Shakira
-4Qev3Ry0icPS1knC4vQD2A,Las De La Intuición - Live Version,Shakira,2011,31,175893.0,0.647,0.874,129.993,Shakira
-45PF1Y3RcW5MK0jxWvhc4D,Don't Wait Up,Shakira,2021,53,204044.0,0.916,0.552,118.981,Shakira
-1HR4j4MPhXLoHcVr2IJmLX,Gypsy - Live Version,Shakira,2011,29,329893.0,0.618,0.718,93.963,Shakira
-3RKACFlA87RZMDWwRKjLKn,Loca/Rabiosa Medley - El Dorado World Tour Live,Shakira,2019,32,206800.0,0.437,0.962,132.98,Shakira
-1CGn6PCvMZDeruZZg13BoR,Spotlight,Shakira,2014,31,203267.0,0.442,0.872,167.096,Shakira
-0RoXTnhkLvbUR4dSsY3O0f,Timor,Shakira,2005,32,212440.0,0.769,0.788,116.961,Shakira
-2U0CzxcfARq5kt7jfRv0Do,Underneath Your Clothes,Shakira,2007,1,224253.0,0.634,0.596,165.5,Shakira
-2qcLLzq1deFSABxoqWFGdi,Acróstico - Milan + Sasha,Shakira,2024,60,171674.0,0.734,0.446,143.836,Shakira
-6fNOLHy8VxBsKxy1D41EVz,"Suerte (Whenever, Wherever)",Shakira,2002,45,194200.0,0.766,0.837,108.976,Shakira
-73ZUaFZdd5aii31xpyk3Az,Objection (Tango) - Afro-Punk Version,Shakira,2021,30,233760.0,0.587,0.8,179.529,Shakira
-5yj2hQwhiWt7woYJqen5ZJ,"Whenever, Wherever",Shakira,2022,13,196160.0,0.794,0.832,107.657,Shakira
-6OhiIRwV1A70nITSbOLp3f,Tú,Shakira,2024,1,214133.0,0.566,0.332,139.805,Shakira
-7oJpI879KcC1TTbiS2RjfX,Why Wait - Live Version,Shakira,2011,28,169133.0,0.647,0.883,129.992,Shakira
-7ikBuouzgk31Z03FQBD5TN,Años Luz,Shakira,2009,32,221400.0,0.864,0.553,129.948,Shakira
-2mL5iXm6eMJIsbiWhqXrMc,Antologia - El Dorado World Tour Live,Shakira,2019,36,243000.0,0.484,0.797,99.956,Shakira
-1lCzTOCamrWDIkzwZLWyCq,Underneath Your Clothes - El Dorado World Tour Live,Shakira,2019,28,188867.0,0.529,0.87,88.003,Shakira
-53omHAZC5Onf7gLzSOOtMP,Ojos Así,Shakira,2002,41,237533.0,0.715,0.957,126.999,Shakira
-1woVd3TIb6ZfbhzY8MkzBR,"Whenever, Wherever",Shakira,2024,1,196160.0,0.793,0.832,107.658,Shakira
-4vzl9xsG44RVn184zuA7jH,Addicted to You,Shakira,2023,4,146240.0,0.895,0.838,125.995,Shakira
-0zpjG9KjXTWNGJZaBhi5ZI,Fool,Shakira,2001,36,230333.0,0.64,0.675,100.993,Shakira
-2lnzGkdtDj5mtlcOW2yRtG,"Whenever, Wherever",Shakira,2001,77,196160.0,0.794,0.832,107.657,Shakira
-5tdWyz9U3pbmenWJfG1bDj,Si Te Vas,Shakira,2002,42,210533.0,0.675,0.914,107.832,Shakira
-4DRFIoachXrW8YV7Yje0yz,Waka Waka (Esto Es Africa) - K-Mix,Shakira,2010,55,184120.0,0.712,0.852,127.006,Shakira
-6aQ8d5AUuU9cuwr6lfGYEE,Tú - En Vivo,Shakira,2000,38,322800.0,0.383,0.457,131.902,Shakira
-6XgI9sWq2tOOKnga8c1fba,Can't Remember to Forget You - El Dorado World Tour Live,Shakira,2019,28,228933.0,0.569,0.683,138.202,Shakira
-3FESsHW8mAuiIsYpK6aJ6u,Gypsy,Shakira,2009,49,198827.0,0.764,0.763,92.727,Shakira
-4e34Hdz7ixh9T5INlAa38z,Inevitable - El Dorado World Tour Live,Shakira,2019,30,213760.0,0.426,0.826,91.972,Shakira
-5YLtMey9oPxdo0wecwyv21,She Wolf - El Dorado World Tour Live,Shakira,2019,33,340880.0,0.609,0.957,122.049,Shakira
-1Lf2mLdXCsYLx7Y9kulysP,Underneath Your Clothes,Shakira,2017,10,219667.0,0.631,0.587,165.52,Shakira
-1w4a3Sy3d1ptWxIlE6S5bY,Te Dejo Madrid,Shakira,2021,30,187333.0,0.735,0.643,131.018,Shakira
-6QAr8cDN1WdkfMm07b5lnf,Good Stuff,Shakira,2009,31,197173.0,0.866,0.583,99.982,Shakira
-1OHnLYLEH7wjomwXgtK6uA,She Wolf,Shakira,2023,7,188867.0,0.865,0.69,121.983,Shakira
-5z2BEa0LHhiOlqEWitESMn,Men in This Town,Shakira,2009,36,214160.0,0.768,0.77,128.05,Shakira
-64yHecu6WlGHMveIJGHCsE,"Whenever, Wherever",Shakira,2024,1,196160.0,0.793,0.832,107.658,Shakira
-1W9uiTSzmEZ5xa9Ke1BjvV,Underneath Your Clothes,Shakira,2007,0,224547.0,0.63,0.473,165.529,Shakira
-3FeclOAkmIFucOCAeTRbn8,The One Thing,Shakira,2014,30,192013.0,0.543,0.864,168.598,Shakira
-0Hb4KV0zjIuW4J3ZckBsOH,Nunca Me Acuerdo de Olvidarte,Shakira,2014,30,206467.0,0.714,0.828,137.984,Shakira
-6MFVCPU3QN3YqMjJz4mtFe,When a Woman,Shakira,2017,39,198107.0,0.661,0.775,90.48,Shakira
-5TvUop8tXqww19j26dPjAE,Addicted to You,Shakira,2023,3,146240.0,0.895,0.838,125.995,Shakira
-2dU5Pe6RuoQcZY0eNe8cHG,She Wolf - Instrumental,Shakira,2009,32,187320.0,0.768,0.667,121.998,Shakira
-5u4QS9JQtNetXX6DfQ6TGF,La Pared - Versión Acústica,Shakira,2005,41,159067.0,0.642,0.171,126.178,Shakira
-6LsYSp8cjEysnQwzQy9Pbf,That Way,Shakira,2014,26,188627.0,0.652,0.221,130.026,Shakira
-5zpqAIU4LMWv8qDaymJiAF,Octavo Día - En Vivo,Shakira,2000,38,363400.0,0.431,0.671,81.036,Shakira
-4xN0zPac07gcoqPYbKjTKm,"Back In Black - Live in Rotterdam, Netherlands - April 2003",Shakira,2004,23,323907.0,0.21,0.897,91.012,Shakira
-6IkZCUzTNVdBpIixdippHA,Costume Makes the Clown,Shakira,2005,32,192133.0,0.539,0.645,162.01,Shakira
-6MQzpmuhmsxG389shOCDQs,"Whenever, Wherever - Live in Rotterdam, Netherlands - April 2003",Shakira,2004,26,472573.0,0.61,0.787,108.322,Shakira
-6seaOg1sVQWV02OFbjlXJt,"Poem to a Horse - Live in Rotterdam, Netherlands - April 2003",Shakira,2004,25,433427.0,0.354,0.891,94.01,Shakira
-1tFX3VhgNSVAMpSN2wGuqh,TQG,"KAROL G, Shakira",2023,0,198360.0,0.839,0.65,90.015,Shakira
-1AIpPeP8CuPf5ZpxwUCbdF,TQG,"KAROL G, Shakira",2023,0,198360.0,0.839,0.65,90.015,Shakira
-6ZH9wwJKQgE8dGAC1xSp6g,TQG,"KAROL G, Shakira",2023,1,198360.0,0.839,0.65,90.015,Shakira
-5tlNdrzWnSjZdaxCeioS0t,TQG,"KAROL G, Shakira",2023,0,198360.0,0.839,0.65,90.015,Shakira
-0qZo6iX96LaeTJYWa1gS6D,Hips Don't Lie (feat. Wyclef Jean),"Shakira, Wyclef Jean",2023,1,218093.0,0.779,0.825,100.017,Shakira
-2ugvCtWk0CHsGTD4AORShE,Blanca Mujer (feat. Shakira),"Draco Rosa, Shakira",2013,34,242573.0,0.316,0.312,81.68,Shakira
-7Kcjtnzm5NM7abCLAwr8dE,Beautiful Liar - Remix,"Beyoncé, Shakira, Visitante",2007,14,180520.0,0.747,0.76,91.98,Shakira
-0Gx4VrHzS7pZOEAGrmXXBH,La Bicicleta,"Carlos Vives, Shakira",2017,74,229510.0,0.745,0.944,179.991,Shakira
-7GCbT9hhXFRoMmmZYO9Lwz,"Y, ¿Si Fuera Ella? - + Es +","Pablo Alborán, David Bisbal, Antonio Carmona, Jesse & Joy, Juanes, Malú, Vanesa Martín, India Martinez, Antonio Orozco, Niña Pastori, Laura Pausini, Abel Pintos, Rozalén, Shakira, Tommy Torres, Manuel Carrasco, Pablo López",2024,0,250000.0,0.459,0.536,75.999,Shakira
-3ey6S6QNomvEbmiamOUCUx,Hips Don't Lie (feat. Wyclef Jean),"Shakira, Wyclef Jean",2022,2,218093.0,0.778,0.824,100.024,Shakira
-1ZlHr9FYHT7YTbXCoxPq5C,Waka Waka (This Time for Africa) [The Official 2010 FIFA World Cup (TM) Song] (feat. Freshlyground),"Shakira, Freshlyground",2023,57,201773.0,0.697,0.91,127.031,Shakira
-1SJrhOfPXOTVoqJ1o8APC3,Waka Waka (This Time for Africa) [The Official 2010 FIFA World Cup (TM) Song] (feat. Freshlyground),"Shakira, Freshlyground",2022,4,202627.0,0.759,0.873,126.962,Shakira
-6mSo1KPIatpyVONLCO7jij,Mi verdad (feat. Shakira),"Maná, Shakira",2024,0,272576.0,0.857,0.561,99.989,Shakira
-7yxJtsZod6uFQCdpa9CquF,Gracias a la vida,"Alejandro Sanz, Beto Cuevas, Fher de Maná, Juan Luis Guerra, Juanes, Laura Pausini, Michael Bublé, Miguel Bosé, Shakira",2024,24,275497.0,0.504,0.551,106.96,Shakira
-3az4yF4Rq9uYXYH3FPDV08,Cut Me Deep (feat. MAGIC!),"Shakira, MAGIC!",2014,32,195800.0,0.422,0.875,171.887,Shakira
-2eGRCm99I0wR1parrPolD6,Hips Don't Lie (feat. Wyclef Jean),"Shakira, Wyclef Jean",2024,7,218093.0,0.779,0.825,100.017,Shakira
-2KoaVG1VrAJkpXYLvvpuAk,TQG,"KAROL G, Shakira",2023,3,198360.0,0.839,0.65,90.015,Shakira
-6pYFJJU3u8AVghqwU2gfOn,"Y, ¿Si Fuera Ella? - + Es +","Pablo Alborán, David Bisbal, Antonio Carmona, Jesse & Joy, Juanes, Malú, Vanesa Martín, India Martinez, Antonio Orozco, Niña Pastori, Laura Pausini, Abel Pintos, Rozalén, Shakira, Tommy Torres, Manuel Carrasco, Pablo López",2023,0,250000.0,0.459,0.536,75.999,Shakira
-6bQcqYnfJOYgxjAdqAxHHO,Hips Don't Lie (feat. Wyclef Jean),"Shakira, Wyclef Jean",2024,0,218093.0,0.779,0.825,100.017,Shakira
-1cvU2frgp7K7H6qLAiI27Q,Hips Don't Lie (feat. Wyclef Jean),"Shakira, Wyclef Jean",2014,9,218093.0,0.778,0.824,100.024,Shakira
-1a3bllOptdSfYb2eaoWiGc,TQG,"KAROL G, Shakira",2023,3,198360.0,0.839,0.65,90.015,Shakira
-0Cu6XXW4f836hyLZzEGktT,Mi verdad (feat. Shakira),"Maná, Shakira",2024,0,272576.0,0.857,0.561,99.989,Shakira
-5TqGq0uGngOhEtmdIU0Qtp,TQG,"KAROL G, Shakira",2023,6,198360.0,0.839,0.65,90.015,Shakira
-1OzVfXGURTF0JflmZ1fO7X,Illegal (feat. Carlos Santana),"Shakira, Carlos Santana",2007,0,233693.0,0.67,0.412,147.956,Shakira
-340447FMufHTn5oOVmM8NV,Gracias a la vida,"Alejandro Sanz, Beto Cuevas, Fher de Maná, Juan Luis Guerra 4.40, Juanes, Laura Pausini, Michael Bublé, Miguel Bosé, Shakira",2023,0,275497.0,0.504,0.551,106.96,Shakira
-2Shnvz50Lr7CEtqqIbxqeT,TQG,"KAROL G, Shakira",2023,0,198360.0,0.839,0.65,90.015,Shakira
-20cCaoGRjnfadvvBxJsNPg,TQG,"KAROL G, Shakira",2023,1,198360.0,0.839,0.65,90.015,Shakira
-7HAjyNXNA9WxCv349SvfeA,"Te lo agradezco, pero no (feat. Shakira)","Alejandro Sanz, Shakira",2020,3,273373.0,0.76,0.689,149.988,Shakira
-0YLGLI7wniVjD7007AZBWg,Hips Don't Lie (feat. Wyclef Jean),"Shakira, Wyclef Jean",2024,5,218093.0,0.779,0.825,100.017,Shakira
-6UwBdW2wlO9ikUD3LU8GF3,La Tortura (feat. Alejandro Sanz) - Alternate Version,"Shakira, Alejandro Sanz",2005,47,213440.0,0.784,0.763,100.008,Shakira
-5N3pkjVjs8XUt7jhPHswkD,Hips Don't Lie (feat. Wyclef Jean),"Shakira, Wyclef Jean",2024,1,218093.0,0.779,0.825,100.017,Shakira
-46HdsiK0uR26B2dY9QPzda,Deja vu,"Prince Royce, Shakira",2017,69,196480.0,0.732,0.801,123.981,Shakira
-5c8vdQdRggwDspd3MNgjZX,Spy (feat. Wyclef Jean),"Shakira, Wyclef Jean",2009,32,207133.0,0.858,0.765,113.977,Shakira
-727DZ6qsujnLdNNLooqqZT,Tutu - Remix,"Camilo, Shakira, Pedro Capó",2020,52,165821.0,0.728,0.802,77.01,Shakira
-4HMJ7QfHumQFkgClS0B8vU,Hay Amores,"Antonio Pinto, Shakira",2008,35,209053.0,0.648,0.114,99.934,Shakira
-2Sk7RnSVAQGcTovlJQ5FD1,Loca (feat. Dizzee Rascal) - Freemasons Radio Edit,"Shakira, Dizzee Rascal, Freemasons",2010,33,181400.0,0.785,0.943,125.044,Shakira
-0DWdj2oZMBFSzRsi2Cvfzf,TQG,"KAROL G, Shakira",2023,83,197933.0,0.587,0.647,90.123,Shakira
-0tIUGwv3wh0mvD6ZyTpS9e,TQG,"KAROL G, Shakira",2023,1,198360.0,0.839,0.65,90.015,Shakira
-7adPcAxR0uk4E28qLMiL1U,Waka Waka (This Time for Africa) [The Official 2010 FIFA World Cup (TM) Song] (feat. Freshlyground),"Shakira, Freshlyground",2022,1,202480.0,0.524,0.884,126.943,Shakira
-1pmtpVxMUneTqSS0JHd7sI,"Y, ¿Si Fuera Ella? - + Es +","Pablo Alborán, David Bisbal, Antonio Carmona, Jesse & Joy, Juanes, Malú, Vanesa Martín, India Martinez, Antonio Orozco, Niña Pastori, Laura Pausini, Abel Pintos, Rozalén, Shakira, Tommy Torres, Manuel Carrasco, Pablo López",2023,0,250000.0,0.459,0.536,75.999,Shakira
-1GL59ECaARDtGYRcFPAz2o,Dançando,"Ivete Sangalo, Shakira",2012,15,228187.0,0.84,0.818,114.039,Shakira
-4lJoO6M0FfzW1pRS9K5jsy,Hips Don't Lie (feat. Wyclef Jean),"Shakira, Wyclef Jean",2022,9,218093.0,0.778,0.824,100.024,Shakira
-1rfHpJJnZOTxusEfBOMTaF,"Y, ¿Si Fuera Ella? - + Es +","Pablo Alborán, David Bisbal, Antonio Carmona, Jesse & Joy, Juanes, Malú, Vanesa Martín, India Martinez, Antonio Orozco, Niña Pastori, Laura Pausini, Abel Pintos, Rozalén, Shakira, Tommy Torres, Manuel Carrasco, Pablo López",2021,0,250000.0,0.459,0.536,75.999,Shakira
-4w7PMpZcBL9zPUaAtb1tNm,"Whenever, Wherever","Shakira, Tim Mitchell",2015,6,198280.0,0.776,0.837,107.641,Shakira
-3JNqJPbbS1KhVzStLyxw1h,Get It Started (feat. Shakira),"Pitbull, Shakira",2012,36,245747.0,0.706,0.807,128.999,Shakira
-2bXpbCy5HVxWrUdZpwRLZr,TQG,"KAROL G, Shakira",2023,1,198360.0,0.839,0.65,90.015,Shakira
-67g3Wn5bMFDV4qGICl4u6J,"Te lo agradezco, pero no (feat. Shakira)","Alejandro Sanz, Shakira",2011,53,277453.0,0.762,0.699,149.919,Shakira
-6YSLQMHee8yqR5JSwENNSi,Waka Waka (This Time for Africa) [The Official 2010 FIFA World Cup (TM) Song] (feat. Freshlyground),"Shakira, Freshlyground",2022,3,202627.0,0.759,0.873,126.962,Shakira
-2P5cIXejqLpHDQeCHAbbBG,Beautiful Liar,"Beyoncé, Shakira",2007,50,201520.0,0.763,0.756,92.004,Shakira
-3K3mgxxzWSVuFIKYs9tqjZ,Try Everything (From “Zootopia”) - Acoustic Cover,"Shakira, Norman Coolin",2019,6,209172.0,0.617,0.273,104.984,Shakira
-5UV5CzqWFmNc08BSGEhNsG,Mistletoe,Justin Bieber,2019,0,183067.0,0.623,0.668,161.948,Justin Bieber
-4ffkBfKp8CElmmdAamaQzg,Sorry,Justin Bieber,2022,1,200787.0,0.679,0.748,100.035,Justin Bieber
-13bcpR4ttNdpF4vw4KJuww,Somebody To Love,Justin Bieber,2020,1,221747.0,0.712,0.881,129.913,Justin Bieber
-3bLbHvEaFGsaPh1QqU4ojx,What Do You Mean?,Justin Bieber,2022,4,207547.0,0.847,0.568,125.019,Justin Bieber
-5AgsDLaR50nwwb6UUrQ5pD,Yummy,Justin Bieber,2021,7,208520.0,0.677,0.506,145.843,Justin Bieber
-1vgPBxY0RhHFJhMy6ZEkHi,Hold On,Justin Bieber,2021,0,170813.0,0.658,0.634,139.98,Justin Bieber
-2Rvk5H0ebkbQYvvYEA0Dpb,We're In This Together,Justin Bieber,2021,34,181640.0,0.706,0.644,149.452,Justin Bieber
-0OTcLjMIrcHnjCQ2ER6BkC,What Do You Mean?,Justin Bieber,2019,5,208543.0,0.832,0.631,125.038,Justin Bieber
-6TOivZsskTt2JQr1inIBCM,Love Yourself,Justin Bieber,2017,30,233747.0,0.584,0.374,93.727,Justin Bieber
-3yWV0t0MJKdtq630Ihe6Hq,Come Around Me,Justin Bieber,2020,5,200773.0,0.648,0.681,157.944,Justin Bieber
-00WFtixgejJxr169VZVKJr,Ghost,Justin Bieber,2022,4,153190.0,0.604,0.741,153.947,Justin Bieber
-4kP50JQmyFrl9pLSmnFPZr,All In It,Justin Bieber,2015,49,231413.0,0.498,0.701,97.166,Justin Bieber
-7LkegkCQ86lYGP6KOJbBLJ,What Do You Mean? - Acoustic,Justin Bieber,2020,11,203800.0,0.772,0.358,124.926,Justin Bieber
-4ulonsljOcau3egeXM6Fn7,Yummy,Justin Bieber,2021,10,208520.0,0.677,0.506,145.843,Justin Bieber
-6C6M4rL9ThNJCYI95wAXrT,Yummy,Justin Bieber,2020,1,208520.0,0.677,0.506,145.843,Justin Bieber
-6Zztw1ERHqXAngHE8PfO6N,Christmas Eve,Justin Bieber,2011,35,223613.0,0.409,0.57,128.657,Justin Bieber
-6lfJ2hr7rycJ8Ch7Q4KZJ2,Life Is Worth Living,Justin Bieber,2020,6,234787.0,0.558,0.296,76.04,Justin Bieber
-6iuY1F0IgJAfLk2Vqv2X5V,Love Yourself,Justin Bieber,2022,2,232627.0,0.759,0.401,100.126,Justin Bieber
-64BYUPbRNoVjSAKPFmwSMI,What Do You Mean?,Justin Bieber,2020,20,208543.0,0.832,0.631,125.038,Justin Bieber
-1xNOBaPbPDFo168LnuJibu,Mistletoe,Justin Bieber,2022,0,183067.0,0.623,0.668,161.948,Justin Bieber
-3QpFvNGLlpLCdNyr3gmQid,2 Much,Justin Bieber,2021,23,152796.0,0.6,0.443,119.805,Justin Bieber
-3wTEP6IVp58ZIJovSPYJMd,Love Yourself,Justin Bieber,2019,8,232627.0,0.759,0.401,100.126,Justin Bieber
-0aPZbnkMoWJaJ5CNVLCj8S,That Should Be Me,Justin Bieber,2010,74,232720.0,0.552,0.603,139.907,Justin Bieber
-625CHFi0GXMXmOzYhCHQH2,All That Matters - Single Version,Justin Bieber,2021,1,191061.0,0.696,0.51,129.732,Justin Bieber
-37Zr3jy1TMBZP3iNX6cNbw,Anyone,Justin Bieber,2021,0,190779.0,0.686,0.538,115.884,Justin Bieber
-5d1wi60VuyqZ6Q9ayGAw3b,Purpose,Justin Bieber,2022,0,210173.0,0.481,0.285,130.021,Justin Bieber
-2xb7aVa1QiargshanG0Jbj,Anyone,Justin Bieber,2021,5,190779.0,0.686,0.538,115.884,Justin Bieber
-624PDQQ8M4qRp3MnkfrHiV,Love Yourself,Justin Bieber,2020,9,232627.0,0.759,0.401,100.126,Justin Bieber
-7xapw9Oy21WpfEcib2ErSA,Mistletoe,Justin Bieber,2011,60,182947.0,0.658,0.56,161.993,Justin Bieber
-19pDGIQMBBBzteNjmzzjDN,Rockin' Around The Christmas Tree,Justin Bieber,2020,29,132732.0,0.472,0.643,151.783,Justin Bieber
-6ahRqRXINOZC9f2mX50gZH,Love Yourself,Justin Bieber,2021,2,232627.0,0.759,0.401,100.126,Justin Bieber
-2qlxBIBMR9xfQ5CmiKNq8L,Mistletoe,Justin Bieber,2019,2,183067.0,0.623,0.668,161.948,Justin Bieber
-4b26XhhodKLnQAJC5yUp8H,Love Yourself,Justin Bieber,2020,7,232627.0,0.759,0.401,100.126,Justin Bieber
-2txtPAZ3UH1mYdqAojvtbz,Love Yourself,Justin Bieber,2020,10,232627.0,0.759,0.401,100.126,Justin Bieber
-63IUlu35xTK1bpJ2Nxjetv,Sorry,Justin Bieber,2019,4,200787.0,0.679,0.748,100.035,Justin Bieber
-3mVZMDBFT5EjUut8wcRFHx,Ghost,Justin Bieber,2021,43,153190.0,0.601,0.741,153.96,Justin Bieber
-35wOifvruCwCJaYblqIflV,Fall - Live,Justin Bieber,2013,43,220973.0,0.465,0.366,100.93,Justin Bieber
-3judHfNzx3Oy751CvELVDw,Love Yourself,Justin Bieber,2021,8,232627.0,0.759,0.401,100.126,Justin Bieber
-6ImYcmDP7WamwVBbZeHUTy,Believe,Justin Bieber,2012,47,222213.0,0.519,0.854,159.805,Justin Bieber
-2o9LAypwGH4ctV0i9boo6d,Come Around Me,Justin Bieber,2020,63,200773.0,0.648,0.681,157.944,Justin Bieber
-4zWtvP77tVglACMZr2XZrN,Somebody To Love,Justin Bieber,2022,0,221747.0,0.712,0.881,129.913,Justin Bieber
-1AZjxcVtII3Zipt4qY4kwX,Stuck In The Moment - Acoustic Version,Justin Bieber,2010,29,198760.0,0.711,0.599,89.926,Justin Bieber
-1wPFGtvWDUQtAR4B4Yrt9j,Love Yourself,Justin Bieber,2022,2,232627.0,0.759,0.401,100.126,Justin Bieber
-3rI2GqIGF8GZFslJSz6vKs,Fall - Live,Justin Bieber,2022,0,220973.0,0.465,0.366,100.93,Justin Bieber
-3ZsOYk34IQMrH4B1PBdofL,Boyfriend - Acoustic Version,Justin Bieber,2013,48,187680.0,0.752,0.292,89.831,Justin Bieber
-66dkBWokwXvVlcNntDpbRP,Hold On,Justin Bieber,2022,1,170813.0,0.658,0.634,139.98,Justin Bieber
-6rVEg3KsFMNm9FTKqltCqN,Hold On,Justin Bieber,2022,0,170813.0,0.658,0.634,139.98,Justin Bieber
-1l1amK15ONoL15SQEJYqa2,Yummy,Justin Bieber,2021,1,208520.0,0.677,0.506,145.843,Justin Bieber
-5YewuCbmKnfitt4yVXjLhs,Company,Justin Bieber,2020,7,208413.0,0.58,0.79,95.001,Justin Bieber
-57Ru7OBAfdKwTMEkcUXDIv,Boyfriend,Justin Bieber,2019,3,173360.0,0.716,0.547,96.977,Justin Bieber
-2Xqm0jHnkvjzrkkVRInzUB,I Don't Care (with Justin Bieber) - Chronixx & Koffee Remix,"Ed Sheeran, Justin Bieber, Chronixx, Koffee",2019,34,218373.0,0.759,0.688,101.902,Justin Bieber
-3XjPs01eZZ0hk4ZDTpfwqc,As Long As You Love Me,"Justin Bieber, Big Sean",2019,1,229867.0,0.559,0.862,139.784,Justin Bieber
-55fDrXeNJ6SUXLgVxqkrd5,Baby,"Justin Bieber, Ludacris",2022,1,216613.0,0.731,0.842,65.027,Justin Bieber
-7DG2aBUQYFSwKmrmhHml3h,Friends,"Justin Bieber, BloodPop®",2019,0,189467.0,0.743,0.735,104.979,Justin Bieber
-010basloOyV7QxUPzYx7IC,"Peaches (Remix) feat. Ludacris, Usher & Snoop Dogg","Justin Bieber, USHER, Snoop Dogg, Ludacris",2021,26,229473.0,0.589,0.683,89.694,Justin Bieber
-2ZlCGeK30BLRNSPC832pNZ,Forever (feat. Post Malone & Clever),"Justin Bieber, Post Malone, Clever",2020,64,219933.0,0.824,0.483,139.98,Justin Bieber
-2R2fF50UU19DCTY6Qh387j,Baby,"Justin Bieber, Ludacris",2022,0,216613.0,0.731,0.842,65.027,Justin Bieber
-1s6guMyWS3LLJcHSsi1I4S,Baby,"Justin Bieber, Ludacris",2019,3,216613.0,0.731,0.842,65.027,Justin Bieber
-3ppFZ3cYXbi0T8tUJDNx7Q,Unstable (feat. The Kid LAROI),"Justin Bieber, The Kid LAROI",2021,40,158324.0,0.495,0.333,99.757,Justin Bieber
-6kZdArFGdNKSjH37SHcqaP,Baby,"Justin Bieber, Ludacris",2022,0,216613.0,0.731,0.842,65.027,Justin Bieber
-5DsPhUiZKY8OFRtfT9vlJS,Holy,"Justin Bieber, Chance the Rapper",2022,0,212093.0,0.673,0.704,86.919,Justin Bieber
-5KTkqTz1cjlePwsiDP1Snx,Baby,"Justin Bieber, Ludacris",2021,2,216613.0,0.731,0.842,65.027,Justin Bieber
-5hApcZTVcU6GKEC1QSZT6J,Intentions,"Justin Bieber, Quavo",2021,10,212869.0,0.813,0.554,148.011,Justin Bieber
-2jinSXJWxArhVj9Rmm4vsC,Intentions,"Justin Bieber, Quavo",2021,1,212869.0,0.813,0.554,148.011,Justin Bieber
-4A1LuZh73YEX3yzDlo9jLQ,Boyfriend - Joe Gauthreaux Dark Dub,"Justin Bieber, Joe Gauthreaux",2012,10,466400.0,0.761,0.84,126.001,Justin Bieber
-41VcuwWFjkeIEnmawx34ob,Baby,"Justin Bieber, Ludacris",2019,9,216613.0,0.731,0.842,65.027,Justin Bieber
-5ukgMag6fuda4u70ZiGxRq,Baby,"Justin Bieber, Ludacris",2020,9,216613.0,0.731,0.842,65.027,Justin Bieber
-1tzkJMX3gNjnpcHdLD0pM3,Overboard,"Justin Bieber, Jessica Jarrell",2010,59,251187.0,0.479,0.788,173.963,Justin Bieber
-4gOyBYkBV3GWtNzBU2f82N,Baby,"Justin Bieber, Ludacris",2020,7,216613.0,0.731,0.842,65.027,Justin Bieber
-4Gnsq4AYt6V8epUHpYWUF3,Intentions,"Justin Bieber, Quavo",2022,0,212869.0,0.813,0.554,148.011,Justin Bieber
-6mKmRnA0r9bWSJtiucEW43,Holy,"Justin Bieber, Chance the Rapper",2022,2,212093.0,0.673,0.704,86.919,Justin Bieber
-7y1yc9EQCkz9RoP1xXxBO2,Baby,"Justin Bieber, Ludacris",2019,7,216613.0,0.731,0.842,65.027,Justin Bieber
-6mYuJMXVDEnfWZv2sJQLAc,Baby,"Justin Bieber, Ludacris",2022,0,216613.0,0.731,0.842,65.027,Justin Bieber
-6T4GDcuwQo9LNTQdar7k9b,The Christmas Song (Chestnuts Roasting On An Open Fire),"Justin Bieber, USHER",2019,0,216427.0,0.533,0.426,103.267,Justin Bieber
-1fM1CYLCTM25deUoVddi9f,Boyfriend - Oliver Twizt Instrumental,"Justin Bieber, Oliver Twizt",2012,10,267587.0,0.692,0.935,109.994,Justin Bieber
-5hVQOZAsixWS1cOTrkZCoE,Drummer Boy,"Justin Bieber, Busta Rhymes",2011,15,225333.0,0.752,0.85,122.991,Justin Bieber
-116IS04a18L5lKQADerNeb,Honest (feat. Don Toliver),"Justin Bieber, Don Toliver",2022,37,193322.0,0.816,0.643,150.02,Justin Bieber
-2PHXW8T83q8RMpQwQ3OquH,Lonely,"Justin Bieber, benny blanco",2021,13,149190.0,0.619,0.241,79.461,Justin Bieber
-4iHnpQ9tSj0hvvZprBCtN1,Baby,"Justin Bieber, Ludacris",2021,47,216613.0,0.731,0.842,65.027,Justin Bieber
-5oOwrzVOUXoqUUMwWH0U71,Wish You Would (feat. Quavo),"Justin Bieber, Quavo",2021,41,241392.0,0.628,0.702,139.968,Justin Bieber
-5VwwpU7KsLhgfbMEecedhJ,Get Me (feat. Kehlani),"Justin Bieber, Kehlani",2020,55,185427.0,0.833,0.507,109.345,Justin Bieber
-5PkVnzegdGVy32L4o67vgE,Intentions,"Justin Bieber, Quavo",2020,1,212869.0,0.813,0.554,148.011,Justin Bieber
-2qXOdSF2Ua0WUoUU61SNWD,Friends,"Justin Bieber, BloodPop®",2020,0,189467.0,0.743,0.735,104.979,Justin Bieber
-15EqNqWr6D9SYT9I59jKjQ,Friends,"Justin Bieber, BloodPop®",2020,6,189467.0,0.743,0.735,104.979,Justin Bieber
-749oBHYjH7GAYS4pvT9NWU,Intentions,"Justin Bieber, Quavo",2020,3,212869.0,0.813,0.554,148.011,Justin Bieber
-6Xgq7MvZiet0hVi3KaDSgJ,Holy (feat. Chance The Rapper),"Justin Bieber, Chance the Rapper",2021,65,212093.0,0.67,0.693,87.017,Justin Bieber
-24raQZYoQcSRsgwumr8uMR,Intentions,"Justin Bieber, Quavo",2021,5,212869.0,0.813,0.554,148.011,Justin Bieber
-5u1n1kITHCxxp8twBcZxWy,Holy (feat. Chance The Rapper),"Justin Bieber, Chance the Rapper",2020,68,212093.0,0.673,0.704,86.919,Justin Bieber
-2bFnK8KFC9O8b0K2jzRhzq,Intentions,"Justin Bieber, Quavo",2021,0,212869.0,0.813,0.554,148.011,Justin Bieber
-21jiqJSoWk48Ykxbyb2K0v,Baby,"Justin Bieber, Ludacris",2021,0,216613.0,0.731,0.842,65.027,Justin Bieber
-6zGPytJiZmFuyVq7RTNO9G,Get Me,"Justin Bieber, Kehlani",2020,43,185419.0,0.824,0.503,109.397,Justin Bieber
-1oYy8N3vyLNF7HbJ5JYKv8,As Long As You Love Me - Ferry Corsten Club Dub,"Justin Bieber, Ferry Corsten",2012,12,300733.0,0.614,0.77,130.009,Justin Bieber
-1VYj8u5I4L5Xl21zQiQMx7,I Don't Care (with Justin Bieber) - Jonas Blue Remix,"Ed Sheeran, Justin Bieber, Jonas Blue",2019,51,192681.0,0.708,0.872,124.026,Justin Bieber
-0NLaJkNWZARgae0ojQOOvi,Up,"Justin Bieber, Chris Brown",2011,42,235627.0,0.633,0.708,62.997,Justin Bieber
-0YZlMMVPfuWE8vHxerLy2s,Holy,"Justin Bieber, Chance the Rapper",2022,0,212093.0,0.673,0.704,86.919,Justin Bieber
-27hP4HbyklO2Puv0e1Am8T,Drummer Boy,"Justin Bieber, Busta Rhymes",2011,27,225333.0,0.752,0.85,122.991,Justin Bieber
-4J7n7xeSnRuYPnh57tVPcg,Baby,"Justin Bieber, Ludacris",2022,0,216613.0,0.731,0.842,65.027,Justin Bieber
-5LCYKalqH1orRBHfnD74qI,Intentions,"Justin Bieber, Quavo",2021,1,212869.0,0.813,0.554,148.011,Justin Bieber
-7MG1AUD71HgjSq9O3dBoHO,Die For You (feat. Dominic Fike),"Justin Bieber, Dominic Fike",2021,12,198426.0,0.729,0.632,135.027,Justin Bieber
-6epn3r7S14KUqlReYr77hA,Baby,"Justin Bieber, Ludacris",2010,82,214240.0,0.728,0.859,65.043,Justin Bieber
-0q9q1huo8moQAVTAmVmOAn,She Will Be Loved,Maroon 5,2023,0,257987.0,0.7,0.719,102.049,Maroon 5
-551CFjspS36ncHXGLRoYUu,One More Night,Maroon 5,2023,0,219867.0,0.718,0.821,93.003,Maroon 5
-4c9KkyIZnDnB73nyvawdRw,She Will Be Loved - Radio Mix,Maroon 5,2023,0,257827.0,0.699,0.71,102.06,Maroon 5
-7HATl3VBnpTZVpmyQSrk04,Lost,Maroon 5,2023,4,172598.0,0.766,0.706,142.989,Maroon 5
-6X5Gcn44dNkNz5mGk3gXHB,Sugar,Maroon 5,2023,5,234827.0,0.748,0.76,120.05,Maroon 5
-27CHdq1WfXl0DN7hKTRvLS,She Will Be Loved,Maroon 5,2023,5,257987.0,0.7,0.719,102.049,Maroon 5
-4QPh37tiuq9tw80UVDLwei,One More Night,Maroon 5,2023,2,219867.0,0.718,0.821,93.003,Maroon 5
-5XIhR1iqi3dPVGCA59p0wF,Sunday Morning,Maroon 5,2023,0,243080.0,0.443,0.772,87.825,Maroon 5
-4WUGmc9oklZYW22DnATBCQ,Sugar,Maroon 5,2023,5,234000.0,0.729,0.786,120.068,Maroon 5
-2idIU5vV7T0HO6mspNy0jC,Love Somebody,Maroon 5,2022,2,229827.0,0.675,0.791,120.015,Maroon 5
-1Uq7VuHdV4Ghez3N9oZ0EX,This Love,Maroon 5,2023,0,205747.0,0.712,0.868,95.041,Maroon 5
-7qBGwXSFDg9QjDrha5Z12y,Memories,Maroon 5,2023,1,189486.0,0.775,0.327,91.05,Maroon 5
-06pBDCf7qJyK6udWACA5J7,This Love,Maroon 5,2023,0,205747.0,0.712,0.868,95.041,Maroon 5
-18rfGPZK3NExOeh3dVAC5t,Memories,Maroon 5,2022,0,189486.0,0.775,0.327,91.05,Maroon 5
-4k88vCvP8d6TnaQ5Modhev,This Love,Maroon 5,2023,0,205747.0,0.712,0.868,95.041,Maroon 5
-2Mo6USRauRFOp0DWVsPq8v,She Will Be Loved,Maroon 5,2022,5,257987.0,0.7,0.719,102.049,Maroon 5
-1oBDWHD05flEbc1z8G8gGY,Animals,Maroon 5,2023,12,230160.0,0.458,0.738,189.97,Maroon 5
-5ps9jz4Uqr6dSwJVUNayU7,Memories,Maroon 5,2023,2,189486.0,0.775,0.327,91.05,Maroon 5
-5C4hc9LBOcGXQebLPtVRzA,Wait,Maroon 5,2023,3,190640.0,0.657,0.593,126.115,Maroon 5
-0d0AfSxFPueGwQLbBXiVwa,She Will Be Loved - Radio Mix,Maroon 5,2023,13,257827.0,0.699,0.71,102.06,Maroon 5
-6Kx9WnKG3UQQk4arnYtJZ4,She Will Be Loved - Radio Mix,Maroon 5,2023,1,257827.0,0.699,0.71,102.06,Maroon 5
-2nlAJDw7IL57q5kmDVS2yG,Animals,Maroon 5,2023,1,230160.0,0.458,0.738,189.97,Maroon 5
-1FP6qlTAxatQVT2RwIgeEh,This Love,Maroon 5,2022,0,205747.0,0.712,0.868,95.041,Maroon 5
-56iYKguJtWGQCHCTr00Jw7,Sweetest Goodbye,Maroon 5,2023,32,270733.0,0.567,0.819,164.022,Maroon 5
-1LLeosX0Ct7bkhFwcK9uLy,Sugar,Maroon 5,2023,0,234000.0,0.729,0.786,120.068,Maroon 5
-5vxG5QXI5NhCA1mH9HzPoG,Lost,Maroon 5,2022,2,172598.0,0.766,0.706,142.989,Maroon 5
-6OUv2TTEhicUElSt0BWcXH,Crazy Little Thing Called Love - Acoustic Version,Maroon 5,2023,19,193787.0,0.516,0.753,151.702,Maroon 5
-6molGxJWwVX5F6zujt8b2a,Sunday Morning,Maroon 5,2023,2,243080.0,0.443,0.772,87.825,Maroon 5
-3h2Vf8YkyXO6hF8AmzpAgJ,Animals,Maroon 5,2022,0,230160.0,0.458,0.738,189.97,Maroon 5
-4tkGxd31xqpY25XKk0Ay3c,Sugar,Maroon 5,2023,0,234000.0,0.729,0.786,120.068,Maroon 5
-74Wtq8Fljw849MFC3sRsgB,Won't Go Home Without You,Maroon 5,2023,2,231173.0,0.738,0.617,110.022,Maroon 5
-5g5sYwR93aJ6mIMX70zd8r,Harder To Breathe,Maroon 5,2023,10,173693.0,0.661,0.907,149.928,Maroon 5
-4lS2Pj1adBN6kCBef2pFxd,One More Night,Maroon 5,2023,0,219867.0,0.718,0.821,93.003,Maroon 5
-6DDJ80UeDrkJJUeBxivf5Y,This Love,Maroon 5,2023,2,205747.0,0.712,0.868,95.041,Maroon 5
-4xzIlCZHclhMFlJuDTIz9E,Payphone,Maroon 5,2022,48,222707.0,0.699,0.801,110.014,Maroon 5
-1ZzxTsJcf0ukLeeVSLF2wS,Animals,Maroon 5,2022,1,230160.0,0.458,0.738,189.97,Maroon 5
-5JE4XeeWzM54sW28EGwovb,This Love,Maroon 5,2022,0,205747.0,0.712,0.868,95.041,Maroon 5
-4zKNYK3U8Z6kVItnCmv0my,Sugar,Maroon 5,2023,2,234000.0,0.729,0.786,120.068,Maroon 5
-2zXpGUj3PfxkasV7S5WUhH,Animals,Maroon 5,2023,4,230160.0,0.458,0.738,189.97,Maroon 5
-2lujiN5TYIKbWm5m5wBAgU,Sugar,Maroon 5,2023,0,234000.0,0.729,0.786,120.068,Maroon 5
-7LLrZXfHhJJiKbvJv0n7bS,Maps,Maroon 5,2022,1,190147.0,0.738,0.709,120.018,Maroon 5
-3HPCT3sa9ArLbcnSoMsNXD,This Love,Maroon 5,2023,0,205747.0,0.712,0.868,95.041,Maroon 5
-5qIOndLgkraU6sjvuq4b77,Sugar,Maroon 5,2022,0,234000.0,0.729,0.786,120.068,Maroon 5
-5PWSND20DDJRXYe9oDHyUP,She Will Be Loved - Radio Mix,Maroon 5,2022,24,257827.0,0.699,0.71,102.06,Maroon 5
-7FpWDLhSH3Z8nwPgkYR2ve,She Will Be Loved,Maroon 5,2023,1,257987.0,0.7,0.719,102.049,Maroon 5
-2dq6Mp3emqHloE7eytGylN,Sugar,Maroon 5,2022,0,234000.0,0.729,0.786,120.068,Maroon 5
-3HMhLUIcuPqEiLv1pCjE4N,Animals,Maroon 5,2023,6,230160.0,0.458,0.738,189.97,Maroon 5
-4sicAnCbJtrJ533g4P2eFt,Sugar,Maroon 5,2022,0,234000.0,0.729,0.786,120.068,Maroon 5
-0rOOtTC2GjnWs7tHr94Qh7,She Will Be Loved - Acoustic,Maroon 5,2022,0,276787.0,0.618,0.504,98.119,Maroon 5
-3OpWHfVJQVUwKpXuldhZbZ,Girls Like You,Maroon 5,2023,4,215230.0,0.604,0.462,60.26,Maroon 5
-2DW7RY3Jdu1t1FI7WYXY7y,Girls Like You - Cardi B Version,"Maroon 5, Cardi B",2023,4,235680.0,0.609,0.529,60.349,Maroon 5
-2g3F3T8zXeiDHUGP3L2mxg,"Moves Like Jagger - Studio Recording From ""The Voice"" Performance","Maroon 5, Christina Aguilera",2023,1,202859.0,0.708,0.784,128.015,Maroon 5
-3JbrhiEWfIchD2qypUtF74,Payphone,"Maroon 5, Wiz Khalifa",2023,0,232320.0,0.737,0.765,110.013,Maroon 5
-37sWVbeUMdOSK0V5LyGHWZ,"Moves Like Jagger - Studio Recording From ""The Voice"" Performance","Maroon 5, Christina Aguilera",2023,0,202859.0,0.708,0.784,128.015,Maroon 5
-59OD7cNkrul6XMyrmJScgf,Girls Like You - Cardi B Version,"Maroon 5, Cardi B",2022,0,235680.0,0.609,0.529,60.349,Maroon 5
-0pIDpLNaXiHAOPFDHm4d9F,Payphone,"Maroon 5, Wiz Khalifa",2023,2,232320.0,0.737,0.765,110.013,Maroon 5
-1KTU1oTApLtZvuppTrczM7,Beautiful Mistakes,"Maroon 5, Megan Thee Stallion",2023,4,227395.0,0.713,0.676,99.048,Maroon 5
-1UOAW2Swu9QP7rA1rycKU7,Payphone,"Maroon 5, Wiz Khalifa",2023,1,232320.0,0.737,0.765,110.013,Maroon 5
-2BmXSQWAy0Vjne29CODHAt,"Moves Like Jagger - Studio Recording From ""The Voice"" Performance","Maroon 5, Christina Aguilera",2022,0,202859.0,0.708,0.784,128.015,Maroon 5
-3YcvErUC1l8N6ivSXyuyOS,Payphone,"Maroon 5, Wiz Khalifa",2023,1,232320.0,0.737,0.765,110.013,Maroon 5
-6lCc4Gmui8VnL9YAXXdsHo,Moves Like Jagger - Radio Edit,"Maroon 5, Christina Aguilera",2022,0,201387.0,0.718,0.737,128.034,Maroon 5
-1ZVYjIWSIMehAF0DPXWkmw,Payphone,"Maroon 5, Wiz Khalifa",2023,0,232320.0,0.737,0.765,110.013,Maroon 5
-6moQFP6Y9qPo9D4uFAaK7J,Beautiful Mistakes,"Maroon 5, Megan Thee Stallion",2023,1,227395.0,0.713,0.676,99.048,Maroon 5
-205wgWnfQsExiRSjScyjeu,Payphone,"Maroon 5, Wiz Khalifa",2023,0,232320.0,0.737,0.765,110.013,Maroon 5
-0gZp07o6Kwbg0XciG6ZduI,Girls Like You - Cardi B Version,"Maroon 5, Cardi B",2023,0,235680.0,0.609,0.529,60.349,Maroon 5
-3sEztM44jftfpz5RX3Ag23,Payphone,"Maroon 5, Wiz Khalifa",2023,0,232320.0,0.737,0.765,110.013,Maroon 5
-3lE1Q1MqYPL3Tv0hICYdqf,"Moves Like Jagger - Studio Recording From ""The Voice"" Performance","Maroon 5, Christina Aguilera",2023,2,202859.0,0.708,0.784,128.015,Maroon 5
-3IcULRfW4bwO9EOSWtKKsh,Beautiful Mistakes,"Maroon 5, Megan Thee Stallion",2023,0,227395.0,0.713,0.676,99.048,Maroon 5
-5ATXgsoJlyE36HmcPvjAc5,"Moves Like Jagger - Studio Recording From ""The Voice"" Performance","Maroon 5, Christina Aguilera",2022,0,202859.0,0.708,0.784,128.015,Maroon 5
-4NCLnmPR6Esh9C8Qi8xQ3p,"Moves Like Jagger - Studio Recording From ""The Voice"" Performance","Maroon 5, Christina Aguilera",2023,0,202859.0,0.708,0.784,128.015,Maroon 5
-0eBe1ejUvK9zoppoPygOLB,What Lovers Do,"Maroon 5, SZA",2023,1,199853.0,0.797,0.605,110.024,Maroon 5
-1zOKO8AjBvvZ4exDAbkVeI,Beautiful Mistakes,"Maroon 5, Megan Thee Stallion",2023,0,227395.0,0.713,0.676,99.048,Maroon 5
-3xC7gIo8HJbc7DGO0ifaUW,Cold,"Maroon 5, Future",2022,2,234320.0,0.699,0.729,99.81,Maroon 5
-3c8EOHCaiUjcqqppFNLQ31,"Moves Like Jagger - Studio Recording From ""The Voice"" Performance","Maroon 5, Christina Aguilera",2022,5,202859.0,0.708,0.784,128.015,Maroon 5
-7GFvE3KO8xXC368wbZrreT,What Lovers Do,"Maroon 5, SZA",2023,0,199853.0,0.797,0.605,110.024,Maroon 5
-5aexfSHHqWQGGvbM5ACUGw,Payphone - Cutmore Remix,"Maroon 5, Wiz Khalifa",2023,1,191853.0,0.56,0.911,128.066,Maroon 5
-6lVVROnkmYkZL80lrnooiF,What Lovers Do,"Maroon 5, SZA",2022,0,199853.0,0.797,0.605,110.024,Maroon 5
-0EjVrtqNM1zXWci7kjg2QC,Beautiful Mistakes,"Maroon 5, Megan Thee Stallion",2023,0,227395.0,0.713,0.676,99.048,Maroon 5
-7CwUGA15FmUF4pPmR1tK2i,"Moves Like Jagger - Studio Recording From ""The Voice"" Performance","Maroon 5, Christina Aguilera",2023,0,202859.0,0.708,0.784,128.015,Maroon 5
-5URNCNCa9FGZeaez2zZFpr,Girls Like You - Cardi B Version,"Maroon 5, Cardi B",2023,0,235680.0,0.609,0.529,60.349,Maroon 5
-3VqvsCKqDb0PcfigWo8KVf,What Lovers Do - A-Trak Remix,"Maroon 5, A-Trak, SZA",2023,1,214333.0,0.754,0.696,109.947,Maroon 5
-4X30xSs3wUyJEMvUtIfbUD,Moves Like Jagger - Radio Edit,"Maroon 5, Christina Aguilera",2023,1,201387.0,0.718,0.737,128.034,Maroon 5
-02sFhrMQhOGvLcun4bbIvx,Payphone - Cutmore Remix,"Maroon 5, Wiz Khalifa",2023,2,191853.0,0.56,0.911,128.066,Maroon 5
-3QQbdXI9cpGYkHAhySK1Yj,Cold,"Maroon 5, Future",2023,9,234320.0,0.699,0.729,99.81,Maroon 5
-2pjyNMsHC02Eh6wzjzbkHm,Beautiful Mistakes,"Maroon 5, Megan Thee Stallion",2023,24,227395.0,0.713,0.676,99.048,Maroon 5
-79uIdKRooVQe3FVdXZhdrr,Girls Like You - Cardi B Version,"Maroon 5, Cardi B",2022,0,235680.0,0.609,0.529,60.349,Maroon 5
-3wvU65vg95dGLlNwPEqch0,What Lovers Do,"Maroon 5, SZA",2023,0,199853.0,0.797,0.605,110.024,Maroon 5
-59EMojreOURp7xBgGUKxtO,Payphone,"Maroon 5, Wiz Khalifa",2022,0,232320.0,0.737,0.765,110.013,Maroon 5
-78WM7mc0PmSX0CF46nPu3b,Payphone,"Maroon 5, Wiz Khalifa",2022,10,232320.0,0.737,0.765,110.013,Maroon 5
-6ymZ7dkb6XBZCDUZdecBf3,Beautiful Mistakes,"Maroon 5, Megan Thee Stallion",2022,1,227395.0,0.713,0.676,99.048,Maroon 5
-5Apx7sT09Hq9BDzXWPt8uK,"Moves Like Jagger - Studio Recording From ""The Voice"" Performance","Maroon 5, Christina Aguilera",2023,1,202859.0,0.708,0.784,128.015,Maroon 5
-7rYYovpvRReffpaLeWpGlQ,"Moves Like Jagger - Studio Recording From ""The Voice"" Performance","Maroon 5, Christina Aguilera",2023,3,202859.0,0.708,0.784,128.015,Maroon 5
-5iBEp1bVRy267ryXJ0vq6q,Moves Like Jagger - Soul Seekerz Radio Edit,"Maroon 5, Christina Aguilera",2023,10,205027.0,0.632,0.954,127.963,Maroon 5
-214Cp4t8EMwUHth3WdLg3s,What Lovers Do,"Maroon 5, SZA",2023,0,199853.0,0.797,0.605,110.024,Maroon 5
-4eu5nwiEYz0QqFBr0P7z53,Beautiful Mistakes,"Maroon 5, Megan Thee Stallion",2023,0,227395.0,0.713,0.676,99.048,Maroon 5
-42EYMcH4ggzlrpgLXNaV9n,Payphone,"Maroon 5, Wiz Khalifa",2023,0,232320.0,0.737,0.765,110.013,Maroon 5
-4ecTeWGiyeB29guGI5d41k,Beautiful Mistakes,"Maroon 5, Megan Thee Stallion",2023,0,227395.0,0.713,0.676,99.048,Maroon 5
-0OHoDaaxJkM2HaeM67E9fD,Beautiful Mistakes,"Maroon 5, Megan Thee Stallion",2023,1,227395.0,0.713,0.676,99.048,Maroon 5
-3LaVYNcs4syMRnG8V652Xb,Girls Like You - Cardi B Version,"Maroon 5, Cardi B",2023,1,235680.0,0.609,0.529,60.349,Maroon 5
-6Y3I6tG2IYmfmLThwdZynp,Girls Like You - Cardi B Version,"Maroon 5, Cardi B",2023,0,235680.0,0.609,0.529,60.349,Maroon 5
-62jn77jV5KLHdfRxtg18z8,Broken Biscuit,Sia,2005,13,294960.0,0.43,0.372,134.958,Sia
-71zzFfUCqSBXWW7NeuKOGw,Blow It All Away,Sia,2003,17,280413.0,0.426,0.444,145.316,Sia
-3kikZxz3Sg6lwG72ZLssIL,Confetti,Sia,2016,47,246173.0,0.408,0.711,80.389,Sia
-6TM0GNXyZEhyc2fhJ06us6,Buttons - Jimmy Vallance Remix,Sia,2013,0,300853.0,0.436,0.581,134.016,Sia
-1R6KTuQOjIucAVrYjiP1mF,Salted Wound - Oliver Kraus and Brian West Remix (From Fifty Shades Of Grey Remixed),Sia,2015,26,319600.0,0.352,0.575,170.082,Sia
-7r66gMjXH5euA5unHhIJyL,Where I Belong,Sia,2005,15,284933.0,0.627,0.72,96.532,Sia
-4Lxhln08hUJiBKvs3BkM5y,Elastic Heart - Kid Arkade Extended Mix,Sia,2015,17,323813.0,0.778,0.869,127.99,Sia
-1CGFyZ5fSRo0DhIJOLdHVM,One Million Bullets,Sia,2016,44,252067.0,0.365,0.717,171.827,Sia
-5TG35p7Ns9LJYa7Wkfcujf,Insidiously,Sia,2003,13,530253.0,0.438,0.676,91.215,Sia
-4hyF67s9CyMTgf30sdv6ko,I Go To Sleep - Live,Sia,2007,24,197091.0,0.345,0.47,137.855,Sia
-0Ek3vXpRJi1ZAB6FZgxkmF,Sunday,Sia,2004,28,254093.0,0.467,0.699,171.126,Sia
-3cgPG0D0NcWcqFngPwYX2h,Hostage,Sia,2015,34,176000.0,0.639,0.711,143.899,Sia
-5DET60fn3RK36r6qc934tb,Jesus Wept,Sia,2016,38,329373.0,0.282,0.283,112.366,Sia
-4tr2T0FIHxaWYkIUcaFMfG,You Have Been Loved,Sia,2008,33,263267.0,0.277,0.375,135.795,Sia
-5yQ2UhHXIFpfFVrGfzGmHg,The Bully,Sia,2004,20,229093.0,0.534,0.479,164.495,Sia
-7lCM2FlRCvaXYraqy1xAR3,Day Too Soon - Rhapsody Originals,Sia,2008,3,259533.0,0.3,0.324,102.233,Sia
-0n7ZNGcU456wML6UcQjwXf,Fear,Sia,2003,18,311360.0,0.656,0.706,94.558,Sia
-5kd7pA2ND84BjHFUh87r5b,Moon,Sia,2004,21,299160.0,0.586,0.386,172.054,Sia
-3vOaZY6jN94VrI6vzm7IIl,Breathe me,Sia,2010,20,271613.0,0.55,0.627,120.011,Sia
-1D9QqNCGwgKJVVct8fcBpx,Alive - Live from The Village,Sia,2016,37,264173.0,0.278,0.338,183.415,Sia
-4HvoBnvMiTBkfoK2Rne2kb,Rewrite,Sia,2005,15,285933.0,0.621,0.388,152.035,Sia
-1c3gkpi5zf7gMeslGRGsO9,Distractions - Live,Sia,2007,22,303533.0,0.288,0.332,92.142,Sia
-0MxvLntGSIgq2WA2aFPix8,Reaper,Sia,2016,30,218493.0,0.567,0.773,82.947,Sia
-2CfNBLuqXzbrY3omMaKDvp,You've Changed,Sia,2010,22,191187.0,0.671,0.825,119.996,Sia
-3Wmti6IwvJ2aKeTm9YrZO7,Space Between,Sia,2016,40,287773.0,0.238,0.501,101.479,Sia
-2uyz3B4EeHp5WomDIWBt2Q,Buttons - CSS Remix,Sia,2008,7,206320.0,0.755,0.814,114.986,Sia
-1vv2owN12FAwGDwHcsnphg,Clap Your Hands,Sia,2010,47,238467.0,0.699,0.87,120.033,Sia
-48Cf7df74BjUz9rWJXXwXb,Butterflies,Sia,2004,23,202960.0,0.549,0.432,120.862,Sia
-6n11eN29spLUGutXsVpqIS,Never Gonna Leave Me,Sia,2010,19,213640.0,0.581,0.856,164.939,Sia
-36oi8wCHpjvFJKePIRj9Uo,Oh Father,Sia,2010,24,269667.0,0.722,0.544,122.002,Sia
-6nccJl3TIjpoNInkaJ5SIP,The Girl You Lost to Cocaine - StoneBridge Remix,Sia,2008,8,469173.0,0.744,0.752,128.003,Sia
-2NIq6qD7oM7SRT0C7kobr5,The Church Of What's Happening Now,Sia,2005,15,267333.0,0.535,0.511,113.975,Sia
-3rQ0mHb3F9cMo86DLZphUE,Burn the Pages,Sia,2015,35,195147.0,0.507,0.811,180.081,Sia
-2Bo0hh0yoQReC4reJav5DT,Breathe Me,Sia,2004,57,272067.0,0.553,0.621,120.051,Sia
-0j9dAoWkMsrnJr0hzUc4FM,Drink to Get Drunk,Sia,2003,21,281333.0,0.6,0.718,90.178,Sia
-4OLVK3kktkdLPp8dDgoCtb,Angel By The Wings,Sia,2016,63,319200.0,0.234,0.529,207.821,Sia
-0Aa8l5u2F86qQ6rfa06cM1,Space Between - Live from The Village,Sia,2016,30,336080.0,0.278,0.269,139.41,Sia
-4lVHqLgj5UEVmP1dXwPyHu,Alive - Cahill Club Mix,Sia,2015,42,258160.0,0.602,0.823,122.992,Sia
-0QCbVxKRIxhUQ6cd039Fw3,Don't Bring Me Down - Live,Sia,2007,22,276467.0,0.229,0.499,151.379,Sia
-3Hhndo1Sxoe3Wle5qZsffN,The Girl You Lost to Cocaine - Sander van Doorn Remix,Sia,2008,7,424013.0,0.873,0.632,127.961,Sia
-21MIfQxzau3lmiPtnwQzJX,Cares At The Door,Sia,2008,23,231107.0,0.754,0.577,103.012,Sia
-5ocP1cIe1dOc9A0q1MDNl2,Bird Set Free,Sia,2015,38,252813.0,0.442,0.804,150.145,Sia
-0cUYHAciIIom2n04j9p5qj,Straight for the Knife,Sia,2015,34,211213.0,0.444,0.497,124.382,Sia
-6IqromROlzPntuL90DRCa3,Natale's Song,Sia,2005,14,152333.0,0.651,0.439,91.007,Sia
-0LDQ4Ya8KagSshxt5OU7Sc,The Girl I Lost On Cocaine - SVD Remix,Sia,2008,19,357360.0,0.825,0.64,130.255,Sia
-0Ha4WnjeGxmsnzTnlEvjvZ,Chandelier - Piano Version,Sia,2015,54,241693.0,0.411,0.227,79.875,Sia
-28tAKYXzxMaKaWsodljZ7O,The Girl You Lost to Cocaine,Sia,2009,18,173827.0,0.503,0.688,116.224,Sia
-1qsw4CHZCaF7TcPPLGg07O,Pictures,Sia,2007,22,217733.0,0.532,0.623,147.934,Sia
-0DlYaIWUfA5FIufvEioJK1,Buttons - Markus Schulz Coldharbour Remix,Sia,2008,3,415613.0,0.703,0.879,130.017,Sia
-7nct9NFXhJIS2SRZTDN0fz,Buttons,Sia,2009,17,206440.0,0.675,0.745,116.367,Sia
-1pCKZnmDl07Q7FIynpuIs5,Taken for Granted - Soul Brother Remix,"Sia, Soul Brother",2003,8,322307.0,0.706,0.906,129.017,Sia
-2z4aGGKinLX6sqMLgEz5Et,Timeout,"Sia, Sayse",2007,0,203093.0,0.817,0.426,104.062,Sia
-1YJb3CJWx8sVcpkzdU1hMT,Chandelier - Dev Hynes Remix,"Sia, Devonté Hynes",2014,17,223707.0,0.344,0.506,173.776,Sia
-5BqsXFGRnkPQnpY0863GCV,Falke,"Sia, Sayse",2007,0,193200.0,0.793,0.778,180.056,Sia
-6owPYVYrCbL3ZyB5KTLzQz,Chandelier - Plastic Plates Remix,"Sia, Felix Bloxsom",2014,25,267187.0,0.726,0.797,98.022,Sia
-1DgxaJjcFWFtF4qLzikCwF,Cheap Thrills - Sted-E & Hybrid Heights Remix,"Sia, Edward Alcivar (Sted-E), Carlos Rosillo (Hybrid Heights)",2016,15,335440.0,0.838,0.714,118.993,Sia
-6H6DXhHpTjcH60LTzCLtLQ,Judge Me - Siksense Remix,"Sia, SikSense",2003,8,335453.0,0.749,0.819,138.845,Sia
-2g6V8u3EoMA1TAPHtwrRHc,Big Girls Cry - Bleachers Remix,"Sia, Bleachers",2015,24,244920.0,0.607,0.662,162.018,Sia
-59iNA6gwthoTJ6IgpBGGHW,Cheap Thrills Remix (feat. Nicky Jam),"Sia, Nicky Jam",2016,45,212160.0,0.534,0.749,179.975,Sia
-3FTbf7oUm52AJwNOCEcEAu,Big Girls Cry - Bleachers Remix,"Sia, Bleachers",2015,8,245387.0,0.607,0.662,162.018,Sia
-46oIfXJku1yI8L1THhv3Wv,Elastic Heart - Clams Casino Remix,"Sia, Clams Casino",2015,29,319067.0,0.584,0.498,129.937,Sia
-1s6jiCaKd4V6dWMyXh6x6g,Cheap Thrills - Le Youth Remix,"Sia, Sean Paul",2016,8,213747.0,0.755,0.826,120.001,Sia
-6TLj8uQYEF5UQ5rGWcn1Sm,Taken for Granted - Desert Eagle Discs Mix,"Sia, Desert Eagle",2003,11,258800.0,0.839,0.725,99.998,Sia
-6gKDaiQCFtVHYaGX6PiBW6,Numb - Leila Remix,"Sia, Leila",2008,2,322587.0,0.561,0.8,136.062,Sia
-7ivABTpeNoRN2ZL9ruPksW,The Greatest (feat. Kendrick Lamar) - KDA Remix,"Sia, Kendrick Lamar, KDA",2016,28,221093.0,0.882,0.775,122.025,Sia
-1qh3Bq0KLVJSJ9oebNgqVS,Get Me - Groove Chronicles Mix,"Sia, groove chronicles",2000,23,317920.0,0.877,0.753,134.726,Sia
-3XTqub7e2gR4U0MUpEXdn7,Alive - AFSHeeN Remix,"Sia, AFSHEEN, Josh Cumbee, Andrew Gould",2015,18,196360.0,0.4,0.808,179.885,Sia
-1A8DpCIimQB9bOunU43ezj,"Cheap Thrills - John ""J-C"" Carr Remix","Sia, John ""J-C"" Carr",2016,23,316027.0,0.747,0.838,128.002,Sia
-6LUOMjoORvAkdhBYvESO46,Move Your Body - Alan Walker Remix,"Sia, Alan Walker",2016,65,217907.0,0.636,0.789,128.028,Sia
-0ItxugWa6EcNHDKptDdmnP,Rewrite - Justus Kohncke Remix,"Sia, Justus Köhncke",2008,2,448893.0,0.776,0.494,124.002,Sia
-6b3b7lILUJqXcp6w9wNQSm,Cheap Thrills (feat. Sean Paul),"Sia, Sean Paul",2016,66,224813.0,0.592,0.8,89.972,Sia
-6JXJNfQuJu3WqMkJNHqMeD,Keine Angst,"Sia, Sayse",2007,0,241013.0,0.749,0.836,84.003,Sia
-4GZzpAzdKLnl55kRdKElhN,Big Girls Cry - Odesza Remix,"Sia, ODESZA",2015,35,261627.0,0.527,0.762,90.019,Sia
-4MM3Y2NA3hFPPmEfPjHAaT,Big Girls Cry - Odesza Remix,"Sia, ODESZA",2015,25,261760.0,0.527,0.762,90.019,Sia
-2U2p9a7sFbCZMNdOmZzaZU,"Elastic Heart - From ""The Hunger Games: Catching Fire"" Soundtrack","Sia, The Weeknd, Diplo",2013,11,257933.0,0.416,0.775,130.03,Sia
-0tx3s6PavJz6ieHKnznbU5,Rotes Gold,"Sia, Sayse",2007,0,205373.0,0.808,0.716,96.026,Sia
-38s1nimRRmfis2xKIQT7V2,Taken for Granted - Groove Chronicles Remix,"Sia, groove chronicles",2003,9,319480.0,0.794,0.572,134.944,Sia
-6TpjsMnh7PrMMtAFmoYEgX,"Elastic Heart - From ""The Hunger Games: Catching Fire"" Soundtrack","Sia, The Weeknd, Diplo",2013,2,257933.0,0.416,0.775,130.03,Sia
-3VyxvhpCUNVTvPO2B46lsa,Satisfied (feat. Miguel & Queen Latifah),"Sia, Miguel, Queen Latifah",2016,41,318387.0,0.582,0.549,123.664,Sia
-1EMrEhzIJIABusoL5cTBBx,Alive - Maya Jane Coles Remix,"Sia, Maya Jane Coles",2015,21,307933.0,0.687,0.807,110.004,Sia
-0bNXS0vHYE3CojZdX56HyM,Alive - Plastic Plates Remix,"Sia, Plastic Plates",2015,18,298600.0,0.798,0.592,105.026,Sia
-43nCsZO5kXQQViaxi6Fw19,Cheap Thrills (feat. Sean Paul) - Le Youth Remix,"Sia, Sean Paul, Le Youth",2016,35,219333.0,0.753,0.862,119.992,Sia
-4nGR7A2VtPqkS3FrlwuwTC,Kapitel 1,"Sia, Sayse",2007,0,260800.0,0.797,0.832,88.023,Sia
-3wQnlBbQkE01Ld7shV1ndh,Clap Your Hands - Radio Mix Edit,"Sia, Richard Stannard, Ash Howes",2010,14,218573.0,0.612,0.816,120.047,Sia
-22yTrQldM6Pu8CONxbFVpS,Chandelier - Plastic Plates Remix,"Sia, Felix Bloxsom, Plastic Plates",2015,30,263387.0,0.606,0.795,196.018,Sia
-0PxXQz4Im41YdDi0J3kPCv,Little Man - Exemen Works,"Sia, Wookie, Exemen",2003,44,303800.0,0.791,0.616,130.028,Sia
-6x0ex5urwhqB3AYLREVRUd,"Elastic Heart - From ""The Hunger Games: Catching Fire"" Soundtrack","Sia, The Weeknd, Diplo",2013,55,257987.0,0.419,0.764,130.121,Sia
-3nLx8KLKw48msOA579XF8u,Where I Belong - Red Astaire Remix,"Sia, Freddie Cruger",2008,7,371800.0,0.778,0.677,110.012,Sia
-6lbtppJnmaRiocGb5O4HPh,Clap Your Hands - Fred Falke Mix,"Sia, Fred Falke",2010,14,428867.0,0.567,0.865,126.085,Sia
-03Wp0Vq5ui2VZlcvThOzJF,Elastic Heart - Clams Casino Remix,"Sia, Clams Casino",2015,13,317267.0,0.572,0.505,129.943,Sia
-5a0rAlkZXGXaWhGxCwughT,Elastic Heart - Blood Diamonds Remix,"Sia, Blood Diamonds",2015,28,307427.0,0.73,0.513,129.966,Sia
-2a6RDGQV9AcYMXglNctWef,Taken for Granted - Restless Soul Remix,"Sia, Retsless Soul",2003,8,422120.0,0.823,0.551,124.997,Sia
-4Mvqwp46km7OPexLCAFWsT,Numb - Paradise Soul Remix Pt 1,"Sia, Paradise Soul",2008,7,595640.0,0.478,0.605,128.008,Sia
-5wvIBKQoG5wRCiyINcQ4lI,Farbsplitter,"Sia, Sayse",2007,0,177947.0,0.86,0.76,93.969,Sia
-0dICQY3rdXPhlg07zmxYpP,Rewrite - Adem Remix,"Sia, Adem",2008,2,388147.0,0.508,0.332,75.968,Sia
-7LegxZsttKN0XilE3Gb37P,Ein Grauer Tag,"Sia, Sayse",2007,0,256120.0,0.811,0.958,120.03,Sia
-5YcAC1PmHhPnwjTdpYgds0,Schwarzer Regen,"Sia, Sayse",2007,0,257533.0,0.675,0.788,96.094,Sia
-3ekBL4JNTCkgi3jOguPVkx,Chandelier - Cutmore Club Remix,"Sia, Richard Cutmore",2014,23,308427.0,0.662,0.681,119.988,Sia
-2uoG6ZdIDadU1fbdRnXrJs,Numb - Tom Middleton Cosmos Mix,"Sia, Tom Middleton",2008,4,497413.0,0.763,0.871,125.982,Sia
-44UjG5iuUhTZl8B1BlQrpB,Breathe Me - Mylo remix,"Sia, Mylo MacInnes",2004,26,386053.0,0.694,0.612,120.016,Sia
+track_id,track_name,artist_name,main_artist,year,popularity,duration_ms,danceability,energy,valence,tempo,language
+1fu5IQSRgPxJL2OTP7FVLW,I See Fire,Ed Sheeran,Ed Sheeran,2013,72,300747.0,0.633,0.0519,0.204,76.034,English
+1qRo8un6A1mO18O1S22DwO,Lego House - Goldie Remix,"Ed Sheeran, Goldie",Ed Sheeran,2013,5,273560.0,0.375,0.729,0.163,80.363,English
+0NJDrEZdTbVPMKC0Zbglgn,New York,Ed Sheeran,Ed Sheeran,2013,33,235960.0,0.728,0.461,0.474,86.014,English
+74sKqdbIzz8Q5k1uFGQIW7,Parting Glass - Live at Wembley Stadium,Ed Sheeran,Ed Sheeran,2013,31,195968.0,0.389,0.369,0.541,102.625,English
+4B1EYMTYNUfwRoD9MARPgT,Small Bump - Live at Wembley Stadium,Ed Sheeran,Ed Sheeran,2013,24,302992.0,0.69,0.696,0.237,125.735,English
+12B0Twa9kRz45Xw2PgXHJm,Afire Love,Ed Sheeran,Ed Sheeran,2014,56,314280.0,0.552,0.637,0.333,97.97,English
+3SZLtkoHoECHHuOnNkNCuS,All of the Stars,Ed Sheeran,Ed Sheeran,2014,64,234987.0,0.436,0.562,0.24,150.066,English
+4AkzT3wKLjlk0HDpZ5Bqvl,Be My Husband - Live from Glastonbury,Ed Sheeran,Ed Sheeran,2014,26,470310.0,0.483,0.81,0.564,113.123,English
+4THoSHxiabL1rd59iVWu2T,Cold Coffee,Ed Sheeran,Ed Sheeran,2014,49,254227.0,0.544,0.529,0.403,92.936,English
+1huvTbEYtgltjQRXzrNKGi,Don't,Ed Sheeran,Ed Sheeran,2014,72,219840.0,0.806,0.608,0.849,95.049,English
+2B7YyjVl7dmgvnOhdZefqV,Don't - Don Diablo Remix,"Ed Sheeran, Don Diablo",Ed Sheeran,2014,39,249737.0,0.69,0.948,0.378,125.99,English
+49WNdS1zw5NjaqMNEARcWO,Don't - Rick Ross Remix,"Ed Sheeran, Rick Ross",Ed Sheeran,2014,41,257216.0,0.8,0.63,0.822,95.046,English
+0dNt7lZks5TVxiGaCIY1yZ,Drown Me Out (feat. Ghetts) - + Ghetts,"Ed Sheeran, Ghetts",Ed Sheeran,2014,26,261440.0,0.511,0.91,0.426,140.147,English
+1k5Fru5iZKKlgWOQCv35kQ,Everything You Are,Ed Sheeran,Ed Sheeran,2014,37,238657.0,0.629,0.707,0.369,173.847,English
+1lG7S133U7vKOXy0n8WeEL,Fall - Live at the Bedford,Ed Sheeran,Ed Sheeran,2014,28,151173.0,0.494,0.0964,0.393,86.676,English
+4I7VRMbaqi6GdSkaSxe1he,Fire Alarms,Ed Sheeran,Ed Sheeran,2014,36,144013.0,0.602,0.286,0.379,102.009,English
+1O5u4AShfndSLCnVqlV0h2,Goodbye to You (feat. Dot Rotten),"Ed Sheeran, Zeph Ellis",Ed Sheeran,2014,27,330200.0,0.64,0.664,0.275,140.007,English
+0ewWskuCnqrTFvMUqtAQwF,Homeless - Live at the Bedford,Ed Sheeran,Ed Sheeran,2014,27,225013.0,0.601,0.879,0.713,99.377,English
+3pA38Vfw2Q3T1LSL5wcPk7,I See Fire - Live and in Session,Ed Sheeran,Ed Sheeran,2014,42,285931.0,0.381,0.33,0.484,166.512,English
+5cth8vxCckeYgE10nX58re,Lately (feat. Devlin),"Ed Sheeran, Devlin",Ed Sheeran,2014,28,271333.0,0.718,0.82,0.329,90.013,English
+4SVST4FR6Gj74UJCzCiOSX,"Nightmares (feat. Random Impulse, Sway & Wretch 32)","Ed Sheeran, Random Impulse, Sway, Wretch 32",Ed Sheeran,2014,27,243000.0,0.855,0.678,0.429,120.012,English
+3GKSfF6c3Rv3a1knSjxnXa,Nina,Ed Sheeran,Ed Sheeran,2014,55,225533.0,0.791,0.669,0.809,92.013,English
+5TvFfDlVoUWZvfqrhTJzD7,One,Ed Sheeran,Ed Sheeran,2014,60,252760.0,0.464,0.321,0.306,93.528,English
+3MUKlVjVJBvPf4flrDq8KB,Radio (feat. JME),"Ed Sheeran, Jme",Ed Sheeran,2014,28,222653.0,0.693,0.833,0.759,99.901,English
+3ICdPHubhqTJ4Lm9NEb2W3,She,Ed Sheeran,Ed Sheeran,2014,43,244653.0,0.573,0.344,0.377,157.783,English
+6K8qKeWo5MsFED7wCR6Kop,Sing,Ed Sheeran,Ed Sheeran,2014,69,235382.0,0.818,0.67,0.939,119.988,English
+24ha18yq0t7XnZ9EgJ7HYb,So,Ed Sheeran,Ed Sheeran,2014,40,268760.0,0.521,0.133,0.391,140.077,English
+0Z0GZkW8QCohqGChLmWixd,Sunburn,Ed Sheeran,Ed Sheeran,2014,38,266053.0,0.533,0.17,0.33,116.852,English
+1HbcclMpw0q2WDWpdGCKdS,Tenerife Sea,Ed Sheeran,Ed Sheeran,2014,67,241347.0,0.53,0.346,0.359,121.876,English
+3nwbntyppUfLEMorPB40HN,The A Team - Live at the Bedford,Ed Sheeran,Ed Sheeran,2014,30,322933.0,0.402,0.339,0.496,83.194,English
+4oCmusomhJaDXUF9OttwQ5,The City,Ed Sheeran,Ed Sheeran,2014,34,266280.0,0.689,0.369,0.701,102.565,English
+7cCsAsOKvFdOjQHpADku4O,The City - Live at Sticky Studios; Loose Change EP,Ed Sheeran,Ed Sheeran,2014,29,306320.0,0.712,0.569,0.837,105.032,English
+1gHF0I223J5pv06SuBcmkz,The Man,Ed Sheeran,Ed Sheeran,2014,51,250427.0,0.759,0.725,0.619,87.467,English
+34gCuhDGsG4bRPIf9bb02f,Thinking out Loud,Ed Sheeran,Ed Sheeran,2014,83,281560.0,0.781,0.445,0.591,78.998,English
+0xaPq2EZ9pQ9vLuxy6MCHH,Where We Land,Ed Sheeran,Ed Sheeran,2014,38,183000.0,0.68,0.248,0.275,119.944,English
+6dSgNLxLDgTaPQlB15yOOK,You (feat. Wiley),"Ed Sheeran, Wiley",Ed Sheeran,2014,28,201587.0,0.799,0.532,0.189,100.032,English
+3cvGbWQhQ73AZjz1XOoOFA,"You Need Me, I Don't Need You - Live and in Session",Ed Sheeran,Ed Sheeran,2014,35,583657.0,0.5,0.847,0.848,109.525,English
+2GGOQWJo7FGEQojc7baekK,"You Need Me, I Don't Need You - Live at the Bedford",Ed Sheeran,Ed Sheeran,2014,30,590333.0,0.506,0.911,0.781,105.475,English
+7hsXDbHfhcm9hDpK7DJyhi,Bloodstream - Arty Remix,"Ed Sheeran, Rudimental, ARTY",Ed Sheeran,2015,23,395468.0,0.601,0.609,0.392,127.987,English
+6naNuYkWqvmeTp8ifqGa7n,"I See Fire - From ""The Hobbit: The Desolation of Smaug""","Ed Sheeran, The City of Prague Philharmonic Orchestra, Evan Jolly",Ed Sheeran,2015,21,218733.0,0.24,0.157,0.0392,89.503,English
+6PCUP3dWmTjcTtXY02oFdT,Castle on the Hill,Ed Sheeran,Ed Sheeran,2017,79,261154.0,0.461,0.834,0.471,135.007,English
+5X6TnKT37TaSDkFm0598Uo,Castle on the Hill - Acoustic,Ed Sheeran,Ed Sheeran,2017,55,226227.0,0.563,0.26,0.616,145.561,English
+0afhq8XCExXpqazXczTSve,Galway Girl,Ed Sheeran,Ed Sheeran,2017,79,170827.0,0.624,0.876,0.781,99.943,English
+2RttW7RAu5nOAfq6YFvApB,Happier,Ed Sheeran,Ed Sheeran,2017,77,207520.0,0.522,0.385,0.236,89.792,English
+35QZaWQRkmnAVqBF1TLCxQ,Nancy Mulligan,Ed Sheeran,Ed Sheeran,2017,67,179787.0,0.68,0.852,0.858,101.993,English
+5HDPtsnyb3maFmPL8LLUTG,New Man,Ed Sheeran,Ed Sheeran,2017,62,189280.0,0.78,0.745,0.862,94.026,English
+0tgVpDi06FyKpA1z0VMD4v,Perfect,Ed Sheeran,Ed Sheeran,2017,87,263400.0,0.599,0.448,0.168,95.05,English
+5AJgjETGRZMlONKiKzYCUy,Perfect - Mike Perry Remix,"Ed Sheeran, Mike Perry",Ed Sheeran,2017,39,221333.0,0.732,0.756,0.343,113.98,English
+1bhUWB0zJMIKr9yVPrkEuI,Perfect Duet (Ed Sheeran & Beyoncé),"Ed Sheeran, Beyoncé",Ed Sheeran,2017,70,259550.0,0.587,0.299,0.356,94.992,English
+6TIU9Ehmi6dMzZK73Ym4yj,Save Myself,Ed Sheeran,Ed Sheeran,2017,60,247107.0,0.552,0.29,0.481,78.842,English
+5ULRlgiSPSKTaJN1vU9yso,Shape of You - Acoustic,Ed Sheeran,Ed Sheeran,2017,60,223573.0,0.843,0.4,0.927,100.728,English
+1dVWoeam7D1Zg6hB57pBE7,Shape of You - NOTD Remix,"Ed Sheeran, NOTD",Ed Sheeran,2017,41,190098.0,0.777,0.675,0.696,96.008,English
+2NHSYwGkAvPHzCinY0KwXo,Shape of You - Stormzy Remix,"Ed Sheeran, Stormzy",Ed Sheeran,2017,54,231261.0,0.609,0.674,0.789,127.656,English
+2pJZ1v8HezrAoZ0Fhzby92,What Do I Know?,Ed Sheeran,Ed Sheeran,2017,66,237333.0,0.838,0.492,0.895,115.092,English
+73TXMz1i41sGfOuDg8gH4L,Candle In The Wind - 2018 Version,Ed Sheeran,Ed Sheeran,2018,59,198777.0,0.549,0.449,0.506,76.028,English
+6clKcUAaMHTlSR8MgT3QvS,Happier - Cazzette Remix,"Ed Sheeran, CAZZETTE",Ed Sheeran,2018,23,207491.0,0.712,0.633,0.299,102.985,English
+3a1QSvzb3ypLc1QpXTs9mU,Happier - Kasbo Remix,"Ed Sheeran, Kasbo",Ed Sheeran,2018,32,256800.0,0.56,0.823,0.0733,100.003,English
+7aUgMirBR4cSrAOKIIdrFa,Perfect,"Ed Sheeran, Andrew Rotondo",Ed Sheeran,2018,0,264491.0,0.505,0.147,0.195,95.031,English
+4pO9hlYGV4XxkTU3vdUllK,Perfect / Adagio Cantabile,"Ed Sheeran, Ludwig van Beethoven, Simon Michael",Ed Sheeran,2018,5,292313.0,0.349,0.0701,0.0393,96.363,English
+4vIKzWqtn44umal5jXq4wE,1000 Nights (feat. Meek Mill & A Boogie Wit da Hoodie),"Ed Sheeran, Meek Mill, A Boogie Wit da Hoodie",Ed Sheeran,2019,50,212307.0,0.778,0.589,0.513,98.001,English
+1qf82BwoRe9zdLvyvx7oGP,Antisocial (with Travis Scott) - MK Remix,"Ed Sheeran, Travis Scott, MK",Ed Sheeran,2019,37,179502.0,0.796,0.868,0.586,124.981,English
+6EbduYTr62sSzvl36wWiFM,BLOW (with Chris Stapleton & Bruno Mars),"Ed Sheeran, Chris Stapleton, Bruno Mars",Ed Sheeran,2019,63,209120.0,0.631,0.796,0.596,92.469,English
+7fzqEoX5HCLwmt6aPxf54A,Beautiful People (feat. Khalid) - Danny L Harle Harlecore Remix,"Ed Sheeran, Khalid, Danny L Harle",Ed Sheeran,2019,19,225367.0,0.458,0.93,0.31,148.129,English
+7fvUMiyapMsRRxr07cU8Ef,Beautiful People (feat. Khalid) - Jack Wins Remix,"Ed Sheeran, Khalid, Jack Wins",Ed Sheeran,2019,42,163049.0,0.675,0.919,0.585,124.982,English
+6J7WMB5GII6pEOzy687jhO,Beautiful People (feat. Khalid) - NOTD Remix,"Ed Sheeran, Khalid, NOTD",Ed Sheeran,2019,55,162081.0,0.702,0.794,0.37,103.972,English
+0VsGaRXR5WAzpu51unJTis,Best Part of Me (feat. YEBBA),"Ed Sheeran, Yebba",Ed Sheeran,2019,60,243267.0,0.565,0.243,0.239,81.655,English
+4wuCQX7JvAZLlrcmH4AeZF,Cross Me (feat. Chance the Rapper & PnB Rock),"Ed Sheeran, Chance the Rapper, PnB Rock",Ed Sheeran,2019,59,206187.0,0.746,0.787,0.607,95.005,English
+1Bdptrvb7nQkq8kCw3siE9,Feels (feat. Young Thug & J Hus),"Ed Sheeran, Young Thug, J Hus",Ed Sheeran,2019,49,150787.0,0.665,0.68,0.69,91.667,English
+2Xqm0jHnkvjzrkkVRInzUB,I Don't Care (with Justin Bieber) - Chronixx & Koffee Remix,"Ed Sheeran, Justin Bieber, Chronixx, Koffee",Ed Sheeran,2019,34,218373.0,0.759,0.688,0.812,101.902,English
+1VYj8u5I4L5Xl21zQiQMx7,I Don't Care (with Justin Bieber) - Jonas Blue Remix,"Ed Sheeran, Justin Bieber, Jonas Blue",Ed Sheeran,2019,51,192681.0,0.708,0.872,0.25,124.026,English
+6f807x0ima9a1j3VPbc7VN,I Don't Care (with Justin Bieber) - Loud Luxury Remix,"Ed Sheeran, Justin Bieber, Loud Luxury",Ed Sheeran,2019,46,194754.0,0.748,0.916,0.518,122.036,English
+3FHXUqaUer9o231Je1zxIN,I Don't Want Your Money (feat. H.E.R.),"Ed Sheeran, H.E.R.",Ed Sheeran,2019,51,204507.0,0.468,0.63,0.762,91.419,English
+70HVsEjw9Dszliq5gJPhUz,Love Yourself,"Justin Bieber, Benjamin Levin, Ed Sheeran, Van-Anh Nguyen",Ed Sheeran,2019,12,280493.0,0.329,0.0881,0.224,88.162,English
+2qRN7PWiHRLprw4FpDeI9N,Nothing On You (feat. Paulo Londra & Dave),"Ed Sheeran, Paulo Londra, Dave",Ed Sheeran,2019,55,200733.0,0.747,0.649,0.84,88.011,English
+4u8tbLHI3l273ZpV77d5Iv,Perfect - Acoustic Cover,"Ed Sheeran, Philip De Blue",Ed Sheeran,2019,9,222414.0,0.257,0.254,0.188,174.267,English
+0AtP8EkGPn6SwxKDaUuXec,Remember The Name (feat. Eminem & 50 Cent),"Ed Sheeran, Eminem, 50 Cent",Ed Sheeran,2019,66,207760.0,0.852,0.666,0.726,91.046,English
+464nY32JUuLZupD7oFLxB1,Small Bump - Acoustic Cover,"Ed Sheeran, Dale Burbeck",Ed Sheeran,2019,0,191866.0,0.783,0.303,0.519,119.818,English
+2wKQuZsC47Hw83kkXvP0Hm,Small Bump - Acoustic Cover,"Ed Sheeran, Sam Lunar",Ed Sheeran,2019,0,202500.0,0.692,0.137,0.0551,120.063,English
+2nyTaLu3TTrSS6CAxR3z0b,"Take Me Back To London (Remix) [feat. Stormzy, Jaykae & Aitch]","Ed Sheeran, Jaykae, Aitch, Stormzy",Ed Sheeran,2019,48,232151.0,0.851,0.667,0.596,138.011,English
+1AI7UPw3fgwAFkvAlZWhE0,Take Me Back to London (feat. Stormzy),"Ed Sheeran, Stormzy",Ed Sheeran,2019,64,189733.0,0.885,0.762,0.605,138.058,English
+3oiG5ipBoABpvnVbe8m6xq,Down To Earth - Acoustic Version,Justin Bieber,Justin Bieber,2010,29,243493.0,0.579,0.453,0.228,81.994,English
+01BlGnXpLuC0BjgUxVYZFb,Never Let You Go,Justin Bieber,Justin Bieber,2010,60,264400.0,0.66,0.811,0.675,103.191,English
+7HD4c6Kxii0yB9VZVy9eLq,Never Say Never - Acoustic Version,"Justin Bieber, Jaden",Justin Bieber,2010,27,223000.0,0.802,0.762,0.827,96.904,English
+7pXlRu1d2FY2NuhManEhyT,One Time - Acoustic Version,Justin Bieber,Justin Bieber,2010,29,186267.0,0.763,0.671,0.897,146.023,English
+1tzkJMX3gNjnpcHdLD0pM3,Overboard,"Justin Bieber, Jessica Jarrell",Justin Bieber,2010,59,251187.0,0.479,0.788,0.463,173.963,English
+0kQirFeMMngR2i4cek5PwL,Pray - Acoustic Version,Justin Bieber,Justin Bieber,2010,30,212920.0,0.541,0.895,0.648,163.986,English
+1DyV9obL0pPibOjW5ufg15,Stuck In The Moment,Justin Bieber,Justin Bieber,2010,62,222960.0,0.721,0.698,0.365,89.987,English
+0aPZbnkMoWJaJ5CNVLCj8S,That Should Be Me,Justin Bieber,Justin Bieber,2010,74,232720.0,0.552,0.603,0.231,139.907,English
+1IUtgwxLYzDVd41EgbKUjX,All I Want For Christmas Is You (SuperFestive!) Duet with Mariah Carey,"Justin Bieber, Mariah Carey",Justin Bieber,2011,40,240333.0,0.575,0.911,0.407,150.002,English
+0E4rAAAzRPE8I7tYzNq99p,All I Want Is You,Justin Bieber,Justin Bieber,2011,34,216387.0,0.564,0.823,0.482,149.008,English
+6Zztw1ERHqXAngHE8PfO6N,Christmas Eve,Justin Bieber,Justin Bieber,2011,35,223613.0,0.409,0.57,0.336,128.657,English
+3RH9idbxUAMcUldet2ormp,Christmas Love,Justin Bieber,Justin Bieber,2011,38,206787.0,0.621,0.512,0.372,99.887,English
+0Pd4lsvSDPkcNCxbcz0UeV,Drummer Boy,"Justin Bieber, Busta Rhymes",Justin Bieber,2011,39,225333.0,0.752,0.85,0.491,122.991,English
+5Ea0FNlMDWkraQDlfOPrDv,Fa La La,"Justin Bieber, Boyz II Men",Justin Bieber,2011,45,185560.0,0.658,0.679,0.42,94.489,English
+60lFlh6OL0BKHxGEAoyVp7,Fa La La - A Cappella,"Justin Bieber, Boyz II Men",Justin Bieber,2011,32,175213.0,0.61,0.208,0.686,94.525,English
+0esMJjir6P5YsfQinJANmm,Runaway Love - Kanye West Remix,"Justin Bieber, Raekwon",Justin Bieber,2011,37,287333.0,0.742,0.742,0.819,104.046,English
+60iHtNrA3WoJsXa1dgjGAZ,Silent Night,Justin Bieber,Justin Bieber,2011,29,169080.0,0.263,0.0346,0.171,80.273,English
+0NLaJkNWZARgae0ojQOOvi,Up,"Justin Bieber, Chris Brown",Justin Bieber,2011,42,235627.0,0.633,0.708,0.616,62.997,English
+1LhfwVVVErgDFtb0VOOrbe,As Long As You Love Me - Audien Dubstep Edit,"Justin Bieber, Big Sean, Audien",Justin Bieber,2012,17,245720.0,0.566,0.89,0.585,139.995,English
+5dvqxxOZLvwC1WWSLPnrUk,As Long As You Love Me - Audien Dubstep Mix,"Justin Bieber, Big Sean, Audien",Justin Bieber,2012,17,280027.0,0.573,0.884,0.572,140.016,English
+1kklRdUKH7WRmDwuu10ism,As Long As You Love Me - Audiobot Edit,"Justin Bieber, Audiobot",Justin Bieber,2012,13,238107.0,0.567,0.722,0.386,139.9,English
+6QFCMUUq1T2Vf5sFUXcuQ7,Beauty And A Beat,"Justin Bieber, Nicki Minaj",Justin Bieber,2012,80,227987.0,0.601,0.843,0.534,128.002,English
+0CekEfkSD8hZUBTnY4XeAE,Beauty And A Beat - DJ Laszlo Body Rock Instrumental,Justin Bieber,Justin Bieber,2012,12,451013.0,0.598,0.891,0.689,127.995,English
+1r1yu29R4NkPPfeCZR0Ygy,Beauty And A Beat - Wideboys Radio Mix,"Justin Bieber, Nicki Minaj, Wideboys",Justin Bieber,2012,33,233253.0,0.485,0.841,0.472,128.023,English
+3UGIZ8qcrMTwzLbx6Kttqt,Boyfriend,Justin Bieber,Justin Bieber,2012,75,171333.0,0.717,0.55,0.332,96.976,English
+1pN9xIJIc8ldDe7LYn7L45,Boyfriend - Dada Life Remix,"Justin Bieber, Dada Life",Justin Bieber,2012,19,332253.0,0.692,0.88,0.117,128.011,English
+3EACG6JvUY87blUXJhKDau,Boyfriend - Joe Gauthreaux & Peter Barona Full Vocal Club Mix,"Justin Bieber, Joe Gauthreaux",Justin Bieber,2012,11,418080.0,0.738,0.807,0.444,125.998,English
+2swKe6fgfCnfg5Jz7zCcOi,Boyfriend - Oliver Twizt Club,"Justin Bieber, Oliver Twizt",Justin Bieber,2012,11,267587.0,0.704,0.946,0.516,109.982,English
+55izpTve0grA4yIGg2UKrn,Boyfriend - Vice Radio,"Justin Bieber, Vice, Kemal Golden, SGT. Slick",Justin Bieber,2012,11,188000.0,0.642,0.677,0.272,128.005,English
+3vpXclZrJxC8Zlj7N7OyfN,One Love,Justin Bieber,Justin Bieber,2012,48,234493.0,0.688,0.612,0.228,127.916,English
+0b1L4GuHRY7jLzcMdek3fP,Out Of Town Girl,Justin Bieber,Justin Bieber,2012,44,213560.0,0.594,0.879,0.799,80.994,English
+2Rmuzh89p29BeTIF63Opwo,Right Here,"Justin Bieber, Drake",Justin Bieber,2012,54,204187.0,0.639,0.57,0.728,92.073,English
+4YYrWBHabLZEDMcmr6Vn00,All Around The World - Acoustic Version,Justin Bieber,Justin Bieber,2013,40,156173.0,0.654,0.345,0.717,119.539,English
+1kN9UiyOSRVCrSc49ft0lp,As Long As You Love Me - Acoustic Version,Justin Bieber,Justin Bieber,2013,51,221693.0,0.549,0.307,0.428,135.57,English
+4nTWserD4pdou0yCPeW8Cv,Beauty And A Beat,Justin Bieber,Justin Bieber,2013,47,144693.0,0.689,0.302,0.699,127.634,English
+3ZsOYk34IQMrH4B1PBdofL,Boyfriend - Acoustic Version,Justin Bieber,Justin Bieber,2013,48,187680.0,0.752,0.292,0.621,89.831,English
+30Co9eN7JHPf1i2wEyVSMJ,Nothing Like Us,Justin Bieber,Justin Bieber,2013,55,199800.0,0.546,0.155,0.512,72.331,English
+4JUaBY6fOVvzaqSJVuhrrD,Take You - Acoustic Version,Justin Bieber,Justin Bieber,2013,43,179373.0,0.57,0.341,0.715,125.468,English
+3L7GqCjU0FHXuzhLskcKAL,Yellow Raincoat,Justin Bieber,Justin Bieber,2013,40,224107.0,0.783,0.375,0.742,109.954,English
+3JNEXPTnSxqlxNqhTW61D2,All Bad,Justin Bieber,Justin Bieber,2014,48,182747.0,0.696,0.419,0.353,96.482,English
+6CLVh9sekZ1p2G8Tfhhj8h,All That Matters,Justin Bieber,Justin Bieber,2014,66,191173.0,0.698,0.509,0.143,129.865,English
+0jX97Hk6L8ImeVdTTWXZ2D,Backpack,"Justin Bieber, Lil Wayne",Justin Bieber,2014,47,251480.0,0.552,0.771,0.46,72.566,English
+4VAngYbLewVFpcLR9FpYfR,Bad Day,Justin Bieber,Justin Bieber,2014,50,145680.0,0.676,0.509,0.313,81.981,English
+5cn4RhNZPPjt0onhqUMEfa,Change Me,Justin Bieber,Justin Bieber,2014,47,167320.0,0.407,0.34,0.0775,129.505,English
+3JsydWaf2Ev4ehaLUjj3SY,Confident,"Justin Bieber, Chance the Rapper",Justin Bieber,2014,76,248133.0,0.741,0.565,0.892,134.122,English
+2GCKWEsbb0Xo1oodTOKVi1,Heartbreaker,Justin Bieber,Justin Bieber,2014,59,262840.0,0.568,0.517,0.578,104.441,English
+5qHcOrOMSznBWzR8Xy1WYZ,Memphis,"Justin Bieber, Big Sean",Justin Bieber,2014,49,223867.0,0.642,0.718,0.509,122.973,English
+6pFqCPdvm6C9IHbJrEu8aG,Recovery,Justin Bieber,Justin Bieber,2014,50,182373.0,0.669,0.527,0.238,130.271,English
+3wyrAqvuBzF3iCRzKkiTS5,Swap It Out,Justin Bieber,Justin Bieber,2014,53,240533.0,0.428,0.666,0.219,118.697,English
+1p5M91qghUkzS4gwuMM22B,What's Hatnin',"Justin Bieber, Future",Justin Bieber,2014,46,208533.0,0.556,0.764,0.362,128.37,English
+4kP50JQmyFrl9pLSmnFPZr,All In It,Justin Bieber,Justin Bieber,2015,49,231413.0,0.498,0.701,0.507,97.166,English
+61uyGDPJ06MkxJtHgPmuyO,Company,Justin Bieber,Justin Bieber,2015,74,208120.0,0.561,0.797,0.421,94.893,English
+0SNIAtRCPVVLoGEPcuHSIc,I'll Show You,Justin Bieber,Justin Bieber,2015,61,199947.0,0.401,0.608,0.0761,133.595,English
+4yWCzA44dQyp0SoeM81bUb,Life Is Worth Living,Justin Bieber,Justin Bieber,2015,56,234787.0,0.558,0.296,0.463,76.04,English
+50kpGaPAhYJ3sGmk6vplg0,Love Yourself,Justin Bieber,Justin Bieber,2015,83,233720.0,0.609,0.378,0.515,100.43,English
+7E390nZTMqEbrNC1TmHd42,The Feeling,"Justin Bieber, Halsey",Justin Bieber,2015,58,244907.0,0.523,0.809,0.211,127.12,English
+1m6FkAtWVloxIRHKl7pBDP,We Are,"Justin Bieber, Nas",Justin Bieber,2015,50,202960.0,0.587,0.772,0.661,78.717,English
+7iNIg7XDEaYECfWD5dJ9Va,Friends (with BloodPop®),"Justin Bieber, BloodPop®",Justin Bieber,2017,68,189467.0,0.743,0.735,0.631,104.979,English
+2sPpLRTz0espDbgI21XjlL,All I Want For Christmas Is You (SuperFestive!),"Justin Bieber, Mariah Carey",Justin Bieber,2019,2,239920.0,0.562,0.937,0.437,150.001,English
+5OygG3LJHkBsdSPhwtWfBp,All That Matters - Single Version,Justin Bieber,Justin Bieber,2019,13,191061.0,0.696,0.51,0.157,129.732,English
+3HVWdVOQ0ZA45FuZGSfvns,I Don't Care (with Justin Bieber),"Ed Sheeran & Justin Bieber, Justin Bieber",Justin Bieber,2019,77,219947.0,0.798,0.675,0.842,101.956,English
+712Bg8KjnhJRyOwuc9jM30,Never Say Never - Single Version,"Justin Bieber, Jaden",Justin Bieber,2019,11,227960.0,0.737,0.81,0.652,96.992,English
+1ivsKwbhDLgg548rwzNfYv,One Time,Justin Bieber,Justin Bieber,2019,18,215587.0,0.69,0.856,0.74,145.966,English
+5Z045w5cWLbbC7P6UceQUA,PYD - Single Version,"Justin Bieber, R. Kelly",Justin Bieber,2019,4,317200.0,0.464,0.494,0.456,123.247,English
+5JxrZgtaGqeblxUJN5MJyU,U Smile - Acoustic Album Version,Justin Bieber,Justin Bieber,2019,0,196613.0,0.778,0.55,0.448,112.474,English
+5Py8zRKGkZvgHniVVtvNCN,All Around Me,Justin Bieber,Justin Bieber,2020,56,136907.0,0.53,0.438,0.694,117.148,English
+521Os1SMlxmsoevsqyjNmJ,Changes,Justin Bieber,Justin Bieber,2020,57,135493.0,0.504,0.412,0.616,65.877,English
+2ZlCGeK30BLRNSPC832pNZ,Forever (feat. Post Malone & Clever),"Justin Bieber, Post Malone, Clever",Justin Bieber,2020,64,219933.0,0.824,0.483,0.892,139.98,English
+1LkqHH1SSJdX49ZHfFO2U8,Friends,"Justin Bieber, BloodPop®",Justin Bieber,2020,34,189467.0,0.743,0.735,0.631,104.979,English
+6zGPytJiZmFuyVq7RTNO9G,Get Me,"Justin Bieber, Kehlani",Justin Bieber,2020,43,185419.0,0.824,0.503,0.784,109.397,English
+40qyPyljksBEqlNw5sW37T,Habitual,Justin Bieber,Justin Bieber,2020,57,168200.0,0.761,0.443,0.626,138.995,English
+5u1n1kITHCxxp8twBcZxWy,Holy (feat. Chance The Rapper),"Justin Bieber, Chance the Rapper",Justin Bieber,2020,68,212093.0,0.673,0.704,0.372,86.919,English
+364dI1bYnvamSnBJ8JcNzN,Intentions,"Justin Bieber, Quavo",Justin Bieber,2020,68,212869.0,0.811,0.553,0.86,148.014,English
+4umIPjkehX1r7uhmGvXiSV,Intentions (feat. Quavo),"Justin Bieber, Quavo",Justin Bieber,2020,74,212867.0,0.806,0.546,0.875,147.988,English
+4fKiuIavbsoTRZ6R7xuAyT,Lonely (with benny blanco) - Acoustic,"Justin Bieber, benny blanco",Justin Bieber,2020,43,155188.0,0.365,0.117,0.119,168.744,English
+1PnAx788sAvcI3ZxTlEyX8,Second Emotion (feat. Travis Scott),"Justin Bieber, Travis Scott",Justin Bieber,2020,54,202720.0,0.797,0.777,0.961,141.97,English
+4naF93HCTKXSh8mfPcagcp,That Should Be Me - EP Version,"Justin Bieber, Rascal Flatts",Justin Bieber,2020,20,230787.0,0.468,0.632,0.293,139.96,English
+2hLu8L8SNfCN4yKyPdX0h3,That's What Love Is,Justin Bieber,Justin Bieber,2020,53,165120.0,0.638,0.437,0.75,147.576,English
+18190jS9db6xIkdt6HkgXj,Yummy - Country Remix,"Justin Bieber, Florida Georgia Line",Justin Bieber,2020,33,203698.0,0.637,0.608,0.652,145.809,English
+2FBpJGt00G0h1q0RHuqaGO,Yummy - Summer Walker Remix,"Justin Bieber, Summer Walker",Justin Bieber,2020,47,209213.0,0.654,0.577,0.535,145.867,English
+2wpdYjMbwjpYHaw7JmzrCe,4 Minutes (feat. Justin Timberlake and Timbaland) - Live,Madonna,Madonna,2010,13,280107.0,0.702,0.914,0.409,113.012,English
+7dcE4ULv6c3nUJaBD0CIUT,Borderline - Live,"Madonna, Michael Hutchinson",Madonna,2010,12,225999.0,0.513,0.961,0.397,124.886,English
+6NHAl543gwMaFSZm7OKai4,Candy Shop Medley - Live,Madonna,Madonna,2010,14,225933.0,0.72,0.849,0.617,116.053,English
+1iBCkdBv2XzMDW7BUoqJl0,Give It 2 Me - Live,Madonna,Madonna,2010,14,499987.0,0.686,0.967,0.307,127.016,English
+41VrhXii98ktOtgrH0xx38,She's Not Me - Live,Madonna,Madonna,2010,14,278000.0,0.665,0.804,0.388,119.973,English
+6VZYxPyYDLkhb5rghbBRPV,Spanish Lesson - Live,Madonna,Madonna,2010,10,232258.0,0.762,0.813,0.351,120.009,English
+2Rz4rXhqvlDO3wJpl4YNX8,Vogue 2008 - Live,Madonna,Madonna,2010,19,269464.0,0.761,0.927,0.442,116.17,English
+31cOYBibUIE0A7U9lss52m,You Must Love Me - Live,Madonna,Madonna,2010,9,224800.0,0.182,0.451,0.17,168.095,English
+5XkSlO0o0V83XoU9gmZQdY,Best Friend,Madonna,Madonna,2012,16,199453.0,0.694,0.447,0.536,144.021,English
+5IYWdpFJAeKLggc7B8xtJm,Gang Bang,Madonna,Madonna,2012,27,326040.0,0.822,0.712,0.279,127.006,English
+6AuG1jfMA0t7ATV5jJy32f,Girl Gone Wild - Kim Fai Remix,Madonna,Madonna,2012,6,393560.0,0.649,0.876,0.189,127.997,English
+355sRtoMqiPWUZ12Lg8qSg,Girl Gone Wild - Rebirth Remix,Madonna,Madonna,2012,7,409667.0,0.632,0.886,0.346,128.013,English
+3YyuRlTveNTC32fnID0XW9,Give Me All Your Luvin' - Radio Edit,"Madonna, Nicki Minaj, M.I.A.",Madonna,2012,16,202760.0,0.679,0.896,0.881,144.935,English
+12uxpGafkVpNeJ4MWFRBin,I Don’t Give A,"Madonna, Nicki Minaj",Madonna,2012,27,259173.0,0.825,0.768,0.838,96.974,English
+7H3RtSFdZXgJjGy7CHkA61,I Fucked Up,Madonna,Madonna,2012,16,208147.0,0.724,0.588,0.683,149.902,English
+5DSUE454oiPSIQUgQIhCDp,I’m A Sinner,Madonna,Madonna,2012,19,292400.0,0.716,0.898,0.423,126.492,English
+2eTDsblvuXAXkFFs2CqFaQ,Masterpiece - Kid Capri's Remix,Madonna,Madonna,2012,4,237520.0,0.55,0.631,0.253,173.785,English
+0xKqpa3UaMCrAZZrLkG75d,Turn Up The Radio - R3hab Remix,Madonna,Madonna,2012,18,341840.0,0.737,0.714,0.507,126.984,English
+1GGSGEV3tN9W0L947e0IRQ,Turn Up The Radio - Richard Vission Speakers Blow Remix,Madonna,Madonna,2012,1,375653.0,0.694,0.563,0.256,127.994,English
+5KY96BqBigL83cqvk4vkcl,4 Minutes (feat. Justin Timberlake & Timbaland) - Bob Sinclar Space Funk Mix,"Madonna, Justin Timberlake, Timbaland",Madonna,2013,2,227160.0,0.758,0.948,0.814,127.829,English
+6fzZOQ8BJDlll55QVeyuPt,I’m A Sinner - MDNA World Tour / Live 2012,Madonna,Madonna,2013,22,405013.0,0.52,0.948,0.162,126.493,English
+2zGNakc2L7zlv6XfypLIV2,Like A Prayer - MDNA World Tour / Live 2012,Madonna,Madonna,2013,28,370107.0,0.555,0.955,0.199,114.534,English
+3R4gG3tZqKeXBgy1sXpaa4,Open Your Heart - MDNA World Tour / Live 2012,Madonna,Madonna,2013,24,531907.0,0.25,0.965,0.0564,81.339,English
+1pG9UBPDateu64y8lfHSOk,Virgin Mary (Intro) - MDNA World Tour / Live 2012,Madonna,Madonna,2013,24,346160.0,0.0928,0.781,0.144,88.127,English
+15oWCi7pN74eMBQ1MMO7fg,I'll Be There For You,"Vinod Varma, desmond, Deepak Dev, Madonna, Rafeeq Ahmad",Madonna,2014,19,225280.0,0.7,0.49,0.544,94.954,English
+3Ik6ZVvOgr2Pu5cnI8Gsu0,B**** I'm Madonna,"Madonna, Nicki Minaj",Madonna,2015,10,228853.0,0.733,0.612,0.553,149.999,English
+3IKolYvGUQqtq3bzQomj7D,Bitch I'm Madonna - Fedde Le Grand Remix,"Madonna, Nicki Minaj",Madonna,2015,18,235893.0,0.689,0.938,0.0327,127.982,English
+43pNVfLQQbisPgN6NaREph,Bitch I'm Madonna - Flechette Remix,"Madonna, Nicki Minaj",Madonna,2015,13,201467.0,0.697,0.758,0.363,146.06,English
+5iYwbloEuPWiS7PL3jXc0f,Bitch I'm Madonna - Junior Sanchez Remix,"Madonna, Nicki Minaj",Madonna,2015,7,310387.0,0.812,0.826,0.712,127.998,English
+4dfO19MusEEreFhMNngs3c,Bitch I'm Madonna - Oscar G 305 Dub,"Madonna, Nicki Minaj",Madonna,2015,7,524147.0,0.805,0.716,0.045,125.007,English
+5ioO0oUd7LRWbYYjZLc42f,Body Shop,Madonna,Madonna,2015,28,219400.0,0.782,0.491,0.668,139.915,English
+0YsoprP9lCfw4jkypQLPmy,Borrowed Time,Madonna,Madonna,2015,19,204720.0,0.697,0.655,0.518,126.983,English
+5xlw0eCk6HyDxIPqHovnoY,Ghosttown - DJ Mike Cruz Mix Show Edit,Madonna,Madonna,2015,5,425920.0,0.641,0.84,0.296,128.0,English
+5AMuHsWAaGAZHX4p1KZWwc,Living For Love,Madonna,Madonna,2015,44,218720.0,0.668,0.789,0.394,122.988,English
+5S4dmRaUms8Hn6cI04lC96,Living For Love - Dirty Pop Remix,Madonna,Madonna,2015,12,299080.0,0.644,0.981,0.684,128.0,English
+1ZD3lZP3MuuFlZSbL57lzM,Living For Love - Djemba Djemba Club Mix,Madonna,Madonna,2015,15,347653.0,0.702,0.724,0.14,123.05,English
+1GklDGiRlQsklBZ5G2IKpb,Living For Love - Michael Diamond Remix,Madonna,Madonna,2015,9,294933.0,0.676,0.899,0.665,122.9,English
+0K0geEmr9pS54RZ3RbBhtw,Living For Love - Offer Nissim Dub,Madonna,Madonna,2015,8,432147.0,0.71,0.874,0.231,127.98,English
+2bhDV3mcZQt7mPXMcKWaR1,Living For Love - THRILL Remix,Madonna,Madonna,2015,7,310973.0,0.749,0.742,0.232,125.992,English
+5yfuKMXpU8V8v1u9a4NVAN,Veni Vidi Vici,"Madonna, Nas",Madonna,2015,27,279627.0,0.761,0.851,0.571,140.009,English
+30vA6YzScXfbCdl0fLrQE0,Wash All Over Me,Madonna,Madonna,2015,29,240907.0,0.262,0.404,0.0583,95.112,English
+0mAn7PjIjw4qm4Tf7tEr6Z,Vachalamayi,"Nizar, Madonna",Madonna,2016,0,288027.0,0.373,0.544,0.466,73.459,English
+7D9H5ViwDGm2AqCnPsKCL3,Candy Shop - Live,Madonna,Madonna,2017,22,174040.0,0.843,0.651,0.537,116.004,English
+3VPHyCFuLUq12zKGjBHzuv,Deeper And Deeper - Live,Madonna,Madonna,2017,26,292333.0,0.689,0.887,0.371,119.843,English
+7JhmH9KxzRNH8s1h0I0f8b,Dress You Up / Into The Groove - Live,Madonna,Madonna,2017,24,335813.0,0.673,0.875,0.49,109.993,English
+00DSX5KlpCeYrvx2BSuf7w,Holiday - Live,Madonna,Madonna,2017,27,344227.0,0.793,0.819,0.318,116.014,English
+5VoIzH8MSU3lf2Q1oZXQNl,Living For Love - Live,Madonna,Madonna,2017,25,311013.0,0.642,0.746,0.0531,127.928,English
+2UK5sf4QpfOsJjZnEqmPYb,Ghosttown - Don Diablo Remix,"Madonna, Don Diablo",Madonna,2018,11,288095.0,0.701,0.982,0.196,125.975,English
+41gVXY31RCreR8ANKUnEJQ,"Revolution - Live at Live Aid, John F. Kennedy Stadium, 13th July 1985","Thompson Twins, Steve Stevens, Nile Rodgers, Madonna",Madonna,2018,1,291691.0,0.298,0.982,0.157,121.558,English
+49vSue9CNyfQnAIuX7Tk0f,Bitch I’m Loca,"Madonna, Maluma",Madonna,2019,19,170840.0,0.761,0.864,0.676,175.916,English
+4EoMHVpNZTLVfAIgYzfufZ,Bitch I’m Loca (feat. Maluma),"Madonna, Maluma",Madonna,2019,35,170837.0,0.741,0.863,0.601,175.949,English
+6hHPBnTvgBjmJoUowLa23S,Come Alive,Madonna,Madonna,2019,29,242105.0,0.395,0.681,0.396,171.111,English
+5XXG3vQHuzvuG25BlY6HtV,Crave,"Madonna, Swae Lee",Madonna,2019,21,201653.0,0.729,0.594,0.253,125.986,English
+3DTq6oxUWv20TEKQO9IVF3,Crave (with Swae Lee),"Madonna, Swae Lee",Madonna,2019,37,201641.0,0.728,0.617,0.251,125.987,English
+6idNuGqhLpbUug1VGpzfUc,Crave - Benny Benassi & BB Team Extended Remix,"Madonna, Swae Lee, Benny Benassi, BB Team",Madonna,2019,8,291701.0,0.816,0.537,0.0839,123.978,English
+69XWcyX7nGxkGwlvVDYRKP,Crave - Dan De Leon & Anthony Griego Remix,"Madonna, Swae Lee, Dan De Leon, Anthony Griego",Madonna,2019,4,432381.0,0.481,0.805,0.236,126.018,English
+2pGLefN8foi4k9InaeviZZ,Crave - Thomas Gold Extended Remix,"Madonna, Swae Lee, Thomas Gold",Madonna,2019,9,231173.0,0.749,0.797,0.543,125.979,English
+1pMz7ik4JMGuJ8Gvu4R987,Crave - Tracy Young Dangerous Radio Edit,"Madonna, Swae Lee, Tracy Young",Madonna,2019,20,203698.0,0.696,0.853,0.479,124.007,English
+2R8k9kYuAyWaYYdW3ADimx,Faz Gostoso,"Madonna, Anitta",Madonna,2019,23,245707.0,0.777,0.693,0.643,130.054,English
+2SC14LGDbRWRlyLg9Wupa0,Faz Gostoso (feat. Anitta),"Madonna, Anitta",Madonna,2019,52,245707.0,0.777,0.695,0.652,130.05,English
+0lZl5lBCB5eyc3BDGTteEU,Future,"Madonna, Quavo",Madonna,2019,20,233800.0,0.717,0.849,0.672,79.005,English
+5IQgTY3f8ZeRW8o7cyFMX5,Future (with Quavo),"Madonna, Quavo",Madonna,2019,36,233802.0,0.684,0.858,0.643,158.031,English
+6RwkmsgTmxUK2TziYWqlqL,I Don’t Search I Find,Madonna,Madonna,2019,34,248004.0,0.557,0.711,0.207,122.047,English
+6l4tcQpGKhmPl4WcdhCyy5,I Rise - DJ Irene & The Alliance Remix,"Madonna, DJ Irene, The Alliance",Madonna,2019,6,229936.0,0.595,0.709,0.416,154.979,English
+2uoiprTN31EWoUPxFOIm5E,I Rise - DJLW Remix,"Madonna, DJLW",Madonna,2019,6,276667.0,0.818,0.371,0.409,126.023,English
+24cROVY0BR2UYrkKVFq0Bm,I Rise - Daybreakers Remix,"Madonna, Daybreakers",Madonna,2019,5,324375.0,0.593,0.773,0.231,128.012,English
+60uZtiF51hswjySMG9nvS8,I Rise - Kue Drops The Funk Remix,"Madonna, DJ Kue",Madonna,2019,12,356442.0,0.687,0.914,0.668,124.02,English
+2mVf9OTI3yqVgTftIn1i5A,I Rise - Thomas Gold Remix,"Madonna, Thomas Gold",Madonna,2019,9,197110.0,0.602,0.86,0.769,126.033,English
+05hV6H5obISQKCFcBaEVo8,I Rise - Tracy Young's Pride Dub,"Madonna, Tracy Young",Madonna,2019,6,391875.0,0.752,0.499,0.263,127.984,English
+0blsFHIkQ4HXHpsxam6ukK,I Rise - Tracy Young's Pride Extended Remix,"Madonna, Tracy Young",Madonna,2019,13,391875.0,0.738,0.49,0.372,128.006,English
+0IAkoF1NBgSv4J92L3gYNf,I Rise - Tracy Young's Pride Intro Radio Remix,"Madonna, Tracy Young",Madonna,2019,17,230625.0,0.669,0.786,0.489,128.023,English
+68vWLW3xY35CHvYS2Sn55Q,Killers Who Are Partying,Madonna,Madonna,2019,29,328763.0,0.737,0.447,0.258,99.949,English
+3ENdNnsa0FRsTmJPe1kXLW,Like a Prayer - Acoustic Cover,"Madonna, Erik Himmel",Madonna,2019,5,192545.0,0.674,0.17,0.46,109.99,English
+1wSQQSFbCdvfBxPgd9T35m,Love Song,Madonna,Madonna,2019,12,292800.0,0.771,0.457,0.675,158.556,English
+0WuvPrFjWB65FoLu22oK9b,Medellín - John Christian & DJLW Remix,"Madonna, Maluma, John Christian, DJ Lynnwood",Madonna,2019,15,255484.0,0.786,0.68,0.265,124.058,English
+3Q8M82dAqOrAQfdnGMTnZT,Medellín - LA95 Remix,"Madonna, Maluma, LA95",Madonna,2019,13,329412.0,0.824,0.858,0.524,102.001,English
+6smDf5NmLnprxV8bOcCKxJ,Soltera (feat. Madonna),"Maluma, Madonna",Madonna,2019,35,188187.0,0.658,0.853,0.914,93.463,English
+7gpUC4XLu7iUHRpukoIZ2V,Till Death Do Us Part,Madonna,Madonna,2019,15,318467.0,0.614,0.783,0.977,143.784,English
+3emouQxUnIsMXxSPQ383m9,I Don’t Search I Find - Endor Remix,"Madonna, Endor",Madonna,2020,7,329643.0,0.804,0.597,0.298,128.022,English
+0pk1hxhJLBSZZ5RKBhcwOa,Levitating (feat. Madonna and Missy Elliott) [The Blessed Madonna Remix],"Dua Lipa, Madonna, Missy Elliott, The Blessed Madonna",Madonna,2020,56,250280.0,0.808,0.655,0.56,116.029,English
+5lP1kCqAj1fh9pgJWOKyJa,Complicated,Rihanna,Rihanna,2010,42,257507.0,0.703,0.888,0.341,137.945,English
+3IS0tPKRymmP8GwXeuLNn2,Fading,Rihanna,Rihanna,2010,46,199667.0,0.697,0.742,0.355,88.41,English
+15JINEqzVMv3SvJTAXAKED,Love The Way You Lie,"Eminem, Rihanna",Rihanna,2010,86,263373.0,0.749,0.925,0.641,86.989,English
+4aPRuTsiG7B4owTTF8Dm3U,Love The Way You Lie (Part II) - Pt. 2,"Rihanna, Eminem",Rihanna,2010,58,296227.0,0.486,0.839,0.398,165.948,English
+7zHBoHazERaBmzWBEkuYcZ,Rude Boy - Chew Fu Bumbaclot Fix Extended,Rihanna,Rihanna,2010,9,397240.0,0.725,0.604,0.767,129.968,English
+1IwK0w07urZHtOXTVGRMbL,"Rude Boy - Low Sunday ""Rude Boy"" Radio Edit","Rihanna, Lowsunday, Bart Schoudel",Rihanna,2010,26,202720.0,0.701,0.847,0.961,125.988,English
+7ySUcLPVX7KudhnmNcgY2D,S&M,Rihanna,Rihanna,2010,83,243600.0,0.769,0.684,0.835,127.972,English
+1mjMXiWYKSJ5XmJCC0O9HJ,Skin,Rihanna,Rihanna,2010,57,303733.0,0.638,0.568,0.12,126.989,English
+3amm7BQQgcC0PwhpNIiayb,Stupid In Love - Chew Fu Small Room Fix,"Rihanna, Chew Fu",Rihanna,2010,21,332747.0,0.863,0.691,0.698,117.982,English
+1dsDlAQFRP1Li92v0PQyZA,"What's My Name? - Low Sunday ""Up On It"" Radio","Rihanna, Lowsunday, Ron Haney",Rihanna,2010,10,226947.0,0.429,0.867,0.734,113.245,English
+2holReRruSgsAE4xaYg55K,Birthday Cake - Album Version (Edited),Rihanna,Rihanna,2011,30,78200.0,0.662,0.831,0.398,160.03,English
+0zHWyyGnXh32EoBfnY3z5n,California King Bed - The Bimbo Jones Club,Rihanna,Rihanna,2011,10,368933.0,0.782,0.764,0.562,124.998,English
+0fYw1uEl0BSOYWeYpHMkNg,California King Bed - The Bimbo Jones Dub,Rihanna,Rihanna,2011,7,365067.0,0.832,0.824,0.792,127.971,English
+3bjTJd4MZNq6nTete0Yp3E,California King Bed - The Bimbo Jones Radio,Rihanna,Rihanna,2011,15,193347.0,0.65,0.936,0.447,124.933,English
+5A0Swrynpx7ALauNv08nBe,Drunk On Love,Rihanna,Rihanna,2011,45,212187.0,0.655,0.873,0.153,100.391,English
+5CegsKtrwkX9HKb2YU5FOm,Roc Me Out,Rihanna,Rihanna,2011,41,209267.0,0.565,0.826,0.377,174.058,English
+6s24Ohx6X8okxZN3S2I8rC,S&M - Dave AudeClub Dub,"Rihanna, Dave Audé",Rihanna,2011,10,389053.0,0.764,0.897,0.435,129.001,English
+4oeZ7YlcGfWhd8cn8xTdVX,S&M - Joe Bermudez Chico Dub,Rihanna,Rihanna,2011,9,317240.0,0.734,0.36,0.81,128.01,English
+6cRqGdVhKXMq6jVmEvgEG2,We Found Love - Cahill Club,"Rihanna, Calvin Harris, Cahill",Rihanna,2011,24,389587.0,0.638,0.9,0.551,127.96,English
+0xPBtwxfqIFQG2QTZjoKkH,We Found Love - Cahill Dub,"Rihanna, Calvin Harris, Cahill",Rihanna,2011,14,358240.0,0.732,0.879,0.21,127.987,English
+5WQQIDU3HRaMyPkob8mpFb,Where Have You Been,Rihanna,Rihanna,2011,76,242680.0,0.719,0.847,0.444,127.963,English
+3Yt9lRtS5V4nbJnwcgFgvC,You Da One,Rihanna,Rihanna,2011,76,200013.0,0.702,0.715,0.863,127.05,English
+2n7vmdWROhbZaah6CqmF4s,You Da One - Almighty Radio,"Rihanna, Almighty Associates",Rihanna,2011,15,225960.0,0.594,0.94,0.809,129.955,English
+37GWkoyeKQtLxCIdqrC4Ga,You Da One - Dave Aude Club,"Rihanna, Dave Audé, Dave Dwiggins, Christian Dwiggins",Rihanna,2011,17,476920.0,0.58,0.881,0.548,128.008,English
+2utwurTLZYQbQ5MOZfKSqG,You Da One - Gregor Salto Amsterdam Club,"Rihanna, Gregor Salto",Rihanna,2011,7,319267.0,0.588,0.977,0.349,126.96,English
+4Ttoj0AwIGFELMLHiRRlkp,You Da One - Gregor Salto Amsterdam Dub,"Rihanna, Gregor Salto",Rihanna,2011,7,306133.0,0.848,0.972,0.193,127.009,English
+4F19XbqqKLxYwJfavqGmKS,You Da One - Gregor Salto Drum Dub,"Rihanna, Gregor Salto",Rihanna,2011,8,272573.0,0.584,0.91,0.324,95.576,English
+1TCgJIaasQiJPCvKE5mOX8,Diamonds - Dave Aude 100 Edit,"Rihanna, Dave Audé, Kemal Golden",Rihanna,2012,32,218027.0,0.643,0.815,0.323,99.993,English
+0brevRGa7ZTMpKp7tqWqLR,Diamonds - Dave Aude 100 Extended,"Rihanna, Dave Audé, Kemal Golden",Rihanna,2012,27,303533.0,0.722,0.629,0.372,99.996,English
+5VlyxtjCKSk2ETp1D3W0GX,Diamonds - The Bimbo Jones Vocal Edit,"Rihanna, Lee Dagger, Marc Jackson Burrows",Rihanna,2012,45,194400.0,0.608,0.913,0.67,124.899,English
+44fouNXjaqIoI6PVgiGQqw,Fool In Love,Rihanna,Rihanna,2012,40,255853.0,0.44,0.685,0.0433,111.835,English
+3NsVe4VhqzB2M0R282HJJB,Get It Over With,Rihanna,Rihanna,2012,38,211893.0,0.419,0.465,0.251,79.75,English
+6jLGCgYpIqGJ1WI4x4hBXY,Lost In Paradise,Rihanna,Rihanna,2012,35,215413.0,0.479,0.779,0.307,75.961,English
+7I5iWxgkVGe4M9msr9BMp9,Love Without Tragedy / Mother Mary,Rihanna,Rihanna,2012,39,418867.0,0.542,0.66,0.154,127.891,English
+0qJWmTaT1qvCq0brgx8k2P,Nobody's Business,"Rihanna, Chris Brown",Rihanna,2012,63,216293.0,0.741,0.6,0.515,109.233,English
+76VtA90NKurNqaQpV126Ue,Pour It Up,Rihanna,Rihanna,2012,70,161200.0,0.785,0.478,0.39,134.002,English
+6XJ2PVp2Vs9G2j5B2Cbbnb,Princess of China - Radio Edit,"Coldplay, Rihanna",Rihanna,2012,49,217575.0,0.402,0.7,0.314,85.025,English
+4NyhLhrCkSMsBnA63a6hZD,Red Lipstick - Album Version (Edited),Rihanna,Rihanna,2012,11,217440.0,0.515,0.699,0.306,139.96,English
+28OX5qT45GZBuu8CNKBOj6,Right Now,"Rihanna, David Guetta",Rihanna,2012,51,181627.0,0.668,0.64,0.259,130.004,English
+2jubJDJlUK7xz5ClvU10Ug,Where Have You Been - Hardwell Club Mix,"Rihanna, Hardwell",Rihanna,2012,31,394213.0,0.76,0.916,0.232,128.014,English
+19f9jLCf7yDO9fsmuKGRMo,Where Have You Been - Papercha$er Remix,"Rihanna, Papercha$Er",Rihanna,2012,25,395520.0,0.756,0.75,0.485,128.007,English
+0Qv6D0PaNKZHepRct8kbyX,Where Have You Been - The Calvin Harris Extended Remix,Rihanna,Rihanna,2012,33,361040.0,0.727,0.885,0.49,127.994,English
+0fK0MWM9AJWMktsQIbOoFf,Where Have You Been - Vice Instrumental,"Rihanna, Vice, Kemal Golden",Rihanna,2012,11,336533.0,0.674,0.711,0.224,128.006,English
+3lEr8KdqDZXCHcQAbD04H5,Right Now - Dyro Club Mix,"Rihanna, David Guetta, Dyro",Rihanna,2013,22,245160.0,0.595,0.83,0.463,130.014,English
+04K8W38h68G3gk81qdjREq,Right Now - Dyro Instrumental,"Rihanna, David Guetta, Dyro",Rihanna,2013,10,245333.0,0.613,0.82,0.317,130.012,English
+1CVyTJZkL9JcGkvNIRRyUZ,Right Now - Dyro Radio Edit,"Rihanna, David Guetta, Dyro",Rihanna,2013,39,185787.0,0.533,0.744,0.447,130.04,English
+2R4wFHAcO1yYAaqHQIAB2r,Right Now - Justin Prime Instrumental,"Rihanna, David Guetta, Justin Prime",Rihanna,2013,8,300560.0,0.75,0.867,0.325,130.0,English
+3x5yaXyJJd1QQGBhX87Imh,Right Now - Ralphi Rosario Dub,"Rihanna, David Guetta, Ralphi Rosario",Rihanna,2013,9,453200.0,0.675,0.879,0.244,129.997,English
+38OpLYY9YolyDPZxYX1VRo,Right Now - Ralphi Rosario Mix,"Rihanna, David Guetta, Ralphi Rosario",Rihanna,2013,16,462413.0,0.746,0.881,0.186,130.006,English
+5mNUkOMSTdXcmNWwCfpqQO,Right Now - Ralphi Rosario Tough Mix,"Rihanna, David Guetta, Ralphi Rosario",Rihanna,2013,11,447933.0,0.702,0.837,0.117,129.997,English
+4vS2ika5wE2tFmYZs6HN3N,Right Now - Sick Individuals Instrumental,"Rihanna, David Guetta, Sick Individuals",Rihanna,2013,8,332880.0,0.571,0.994,0.22,127.996,English
+7eajfh1Eoehp7kSTjvjeJx,Take a Bow - Seamus Haji & Paul Emanuel Club Mix,Rihanna,Rihanna,2013,1,383987.0,0.647,0.923,0.435,139.999,English
+7jsGkY16RvcwmIJ16pP4gK,What Now - Firebeatz Remix,"Rihanna, Firebeatz",Rihanna,2013,23,303760.0,0.589,0.917,0.115,128.03,English
+1EUFZXJlMswyeTyqhWJcGH,What Now - Guy Scheiman Dub,"Rihanna, Guy Scheiman",Rihanna,2013,7,424693.0,0.683,0.945,0.324,130.047,English
+08J8lqLLs8JRQ1iGBSHr98,What Now - Guy Scheiman Mixshow Edit,"Rihanna, Guy Scheiman",Rihanna,2013,9,269573.0,0.607,0.935,0.386,129.993,English
+0bHA8LApeZHv7ZlhVUWg8X,American Oxygen,Rihanna,Rihanna,2015,49,320161.0,0.391,0.745,0.483,78.205,English
+0NTMtAO2BV4tnGvw9EgBVq,Bitch Better Have My Money,Rihanna,Rihanna,2015,77,219306.0,0.781,0.728,0.395,102.99,English
+4mCf3vQf7z0Yseo0RxAi3V,Desperado,Rihanna,Rihanna,2016,71,186467.0,0.685,0.61,0.323,94.384,English
+5LJz7kmFhLqB53tmVWxig5,Goodnight Gotham,Rihanna,Rihanna,2016,52,88493.0,0.418,0.672,0.353,82.134,English
+6K4Co1NQyOnoFEJMkZHkln,James Joint,Rihanna,Rihanna,2016,69,72080.0,0.399,0.203,0.405,134.202,English
+0UHB9METy4VCXNgkcGqHqS,Kiss It Better,Rihanna,Rihanna,2016,81,253080.0,0.619,0.806,0.877,95.0,English
+62tnsScYuep18LnQiQqHmX,Kiss It Better - KAYTRANADA Edition,Rihanna,Rihanna,2016,51,325307.0,0.854,0.498,0.343,108.049,English
+5oO3drDxtziYU2H1X23ZIp,Love On The Brain,Rihanna,Rihanna,2016,86,224000.0,0.509,0.637,0.378,172.006,English
+4BHiVkMrTWTGmQT3Frdcjs,Needed Me - Cosmic Dawn Club Mix,Rihanna,Rihanna,2016,29,321347.0,0.742,0.665,0.78,124.98,English
+1jXFpyE2QB6YWDVo3xy00R,Needed Me - W&W Remix,Rihanna,Rihanna,2016,26,205120.0,0.496,0.709,0.237,140.185,English
+4UTizOdGljPIIbXtoXycAd,Pose,Rihanna,Rihanna,2016,53,144227.0,0.685,0.852,0.77,145.918,English
+6RtzmszGXs32TRhv5zTKNM,Same Ol' Mistakes,Rihanna,Rihanna,2016,64,397093.0,0.44,0.803,0.501,151.777,English
+7BiELrM90hRxpozaIXbsLw,Sex With Me,Rihanna,Rihanna,2016,73,206400.0,0.58,0.532,0.39,112.049,English
+3HQcsqRjRdruUjkbDSgmVF,Woo,Rihanna,Rihanna,2016,75,235587.0,0.42,0.466,0.185,115.004,English
+4l92XvEkDAwCSlN0pgHdUk,Work - Bad Royale Remix,"Rihanna, Drake, Bad Royale",Rihanna,2016,33,221507.0,0.603,0.915,0.739,99.889,English
+71eacS0crGmcFbjQ7nIOgy,Work - R3hab Extended Instrumental,"Rihanna, Drake, R3HAB",Rihanna,2016,16,239200.0,0.709,0.738,0.109,100.014,English
+3CP32FhNTfoHTbAxYc3nJn,Work - R3hab Extended Remix,"Rihanna, Drake, R3HAB",Rihanna,2016,26,239200.0,0.729,0.694,0.327,100.001,English
+7eDYNlBwRMeFOZHOZ95dZ1,"Yeah, I Said It",Rihanna,Rihanna,2016,66,133080.0,0.509,0.38,0.249,127.88,English
+6sDIx3jRwWrh7vHflBvhv1,Consideration - Mangal Suvarnan Remix,"Rihanna, SZA, Mangal Suvarnan",Rihanna,2017,28,206333.0,0.669,0.659,0.186,127.987,English
+508ncDMV4yDozahZrpX7Q4,Sex With Me - John-Blake Remix,Rihanna,Rihanna,2017,33,151320.0,0.507,0.873,0.429,125.163,English
+70XFyvKWO3lvz6HJiDfqNb,Sex With Me - MK Radio Edit Remix,Rihanna,Rihanna,2017,22,243613.0,0.759,0.833,0.564,125.028,English
+0Au0bujdxnhUrAZ6tPH231,Shut Up And Drive,Rihanna,Rihanna,2018,23,212280.0,0.735,0.826,0.74,132.964,English
+0XaVVYry0IullxMsP2yEWg,Diamonds - Acoustic Cover,"Rihanna, Milli Davis",Rihanna,2019,15,289778.0,0.482,0.173,0.122,176.035,English
+2bT3RlrcoSjZtb2Si9yPZE,FourFiveSeconds - Acoustic Cover,"Rihanna, Kanye West, Paul McCartney, Kim Russell",Rihanna,2019,0,213802.0,0.707,0.404,0.962,199.991,English
+3J98FL9YI8cqveMxzOCFsI,FourFiveSeconds - Acoustic Cover,"Rihanna, Kenny Bland",Rihanna,2019,1,258980.0,0.64,0.226,0.162,95.0,English
+5J5uyhoBZxJwmjy2Zg6DgF,Antes de las Seis,Shakira,Shakira,2010,57,174533.0,0.75,0.46,0.201,130.078,English
+0ld6B6pg2bPH2x7Ykmxuqt,Ay Haiti! - Dub Mad Rmx By Carlos Jean,"Alejandro Sanz, Aleks Syntek, Bebe, Belinda, Carlos Jean, Daddy Jean, David Otero, Enrique Iglesias, Estopa, Hombres G, Juanes, Kun Agüero, La Mala, La Oreja de Van Gogh, Macaco, Marta Sánchez, Merce, Miguel Bosé, Najwa, OBK, Sandra Carrasco, Shakira, Wally Lopez",Shakira,2010,6,424773.0,0.766,0.784,0.382,126.026,English
+0QOxHyFZ8sSpXyzdyAty6I,Ay Haiti! - Jelly Rmx Extended,"Alejandro Sanz, Aleks Syntek, Bebe, Belinda, Carlos Jean, Daddy Jean, David Otero, Enrique Iglesias, Estopa, Hombres G, Juanes, Kun Agüero, La Mala, La Oreja de Van Gogh, Macaco, Marta Sánchez, Merce, Miguel Bosé, Najwa, OBK, Sandra Carrasco, Shakira, Wally Lopez",Shakira,2010,7,466933.0,0.828,0.515,0.238,125.008,English
+58haa2vmqz7tCG7FFDrLWZ,Devoción,Shakira,Shakira,2010,38,209573.0,0.507,0.934,0.222,94.008,English
+6fufW0yhOYcNHvAaUwgpS1,Gordita (feat. Residente Calle 13),"Shakira, Calle 13",Shakira,2010,58,204987.0,0.743,0.813,0.819,91.996,English
+7kHU3Re5YQd45PLwGRbGvE,Islands,Shakira,Shakira,2010,32,162893.0,0.778,0.76,0.686,134.098,English
+6YMPu36VGIknb8Ey1ohW3j,Loca (feat. Dizzee Rascal),"Shakira, Dizzee Rascal",Shakira,2010,59,193160.0,0.8,0.874,0.85,112.003,English
+2Sk7RnSVAQGcTovlJQ5FD1,Loca (feat. Dizzee Rascal) - Freemasons Radio Edit,"Shakira, Dizzee Rascal, Freemasons",Shakira,2010,33,181400.0,0.785,0.943,0.654,125.044,English
+5mqbIuIagl2q2HZqTiLSfS,Mariposas,Shakira,Shakira,2010,38,227293.0,0.777,0.774,0.638,119.949,English
+19t0Z7qsoV6A1CGJVYRnjm,Rabiosa (feat. El Cata),"Shakira, El Cata",Shakira,2010,61,170387.0,0.827,0.832,0.737,133.01,English
+2Xh7dyCHCErCv3PmdVEGw4,Rabiosa (feat. Pitbull),"Shakira, Pitbull",Shakira,2010,69,170600.0,0.834,0.823,0.763,133.039,English
+1DJxR9NMQ14fv1WK0pHodt,Sale el Sol,Shakira,Shakira,2010,57,200133.0,0.698,0.686,0.257,119.006,English
+0W8nDs4H2cqxxAgszNMYO3,Waka Waka (Esto es Africa) (feat. Freshlyground),"Shakira, Freshlyground",Shakira,2010,60,202653.0,0.427,0.867,0.753,190.732,English
+63Tl9k1sH8tznn3bqoMuyF,Waka Waka (This Time for Africa) - K-Mix,Shakira,Shakira,2010,62,183947.0,0.71,0.871,0.829,126.957,English
+1wa0pdphTi9qtdWE1Uy71a,Hips Don't Lie - Live Version,Shakira,Shakira,2011,35,414293.0,0.603,0.984,0.273,99.969,English
+5QSBmhDBqeMyNY3xC2Sy9J,Inevitable - Live Version,Shakira,Shakira,2011,32,215520.0,0.492,0.745,0.203,92.109,English
+0MOXq3Fg8y3HtFGT1qLH40,Je l'aime à mourir - Live from Paris,Shakira,Shakira,2011,47,230453.0,0.287,0.579,0.22,142.612,English
+4Qev3Ry0icPS1knC4vQD2A,Las De La Intuición - Live Version,Shakira,Shakira,2011,31,175893.0,0.647,0.874,0.613,129.993,English
+0BG6blpGefYdl4yXjYprkH,Loca - Live Version,Shakira,Shakira,2011,32,186907.0,0.65,0.958,0.693,112.026,English
+1GBe2Gnd29NfbbHfn30xPM,Nothing Else Matters/Despedida Medley (Live From Paris) - Live Version,Shakira,Shakira,2011,35,286920.0,0.533,0.74,0.0907,148.076,English
+3x92Xlv9tkjYiv2UIZ45Qp,Ojos Así - Live Version,Shakira,Shakira,2011,34,270680.0,0.584,0.906,0.209,130.079,English
+67g3Wn5bMFDV4qGICl4u6J,"Te lo agradezco, pero no (feat. Shakira)","Alejandro Sanz, Shakira",Shakira,2011,53,277453.0,0.762,0.699,0.72,149.919,English
+4u4IGu2h8uiMp0agG53KOy,Underneath Your Clothes - Live Version,Shakira,Shakira,2011,30,241707.0,0.241,0.816,0.279,165.937,English
+0jZnmcFRgsNGfOZZJ0nOoc,Waka Waka (This Time For Africa) - Live Version,Shakira,Shakira,2011,33,285773.0,0.521,0.976,0.418,126.955,English
+5K8gG4afcllua0tibmacrL,"Whenever, Wherever - Live Version",Shakira,Shakira,2011,30,314760.0,0.526,0.963,0.389,110.018,English
+3sUX2FwGMjovSi00z0Gos8,Antologia - Live Version,Shakira,Shakira,2013,32,253853.0,0.352,0.752,0.455,199.832,English
+2ugvCtWk0CHsGTD4AORShE,Blanca Mujer (feat. Shakira),"Draco Rosa, Shakira",Shakira,2013,34,242573.0,0.316,0.312,0.375,81.68,English
+4XkajNf3Z2zDW5WcTjmPLh,Boig per Tu,Shakira,Shakira,2014,31,224427.0,0.619,0.602,0.305,94.0,English
+7o1Pm9jpH0wFpN5g793Lnq,Can't Remember to Forget You (feat. Rihanna),"Shakira, Rihanna",Shakira,2014,74,206867.0,0.694,0.81,0.824,137.968,English
+3yNVRe7CmqPYE0RkWWqry6,Can't Remember to Forget You (feat. Rihanna) - Fedde Le Grand Remix,"Shakira, Rihanna, Fedde Le Grand, Robin M. Christopher",Shakira,2014,44,313904.0,0.668,0.8,0.552,130.011,English
+0dUHP7KmAPrcU7n7O4m5ZT,Chasing Shadows,Shakira,Shakira,2014,29,211400.0,0.718,0.754,0.406,115.013,English
+60UKV4dNRqbHvAhhtkna78,Dare (La La La) - Chuckie Remix,"Shakira, Chuckie",Shakira,2014,17,260200.0,0.852,0.792,0.273,128.05,English
+02JvW8kKq1raXL6bZZTbaE,Dare (La La La) - Chus & Ceballos Brazil Fiesta Remix,"Shakira, Chus L. Esteban, Jose Ceballos",Shakira,2014,17,285001.0,0.718,0.945,0.44,128.01,English
+6FtnnIxBSt7hu0XiNFJ8Uv,Dare (La La La) - Dirtyloud Remix,"Shakira, Marcus Vinicius Campos, Eduardo Nascimento",Shakira,2014,26,286762.0,0.741,0.781,0.364,128.004,English
+1eIk4CkooTRycHSDfaShLC,Empire,Shakira,Shakira,2014,45,239333.0,0.541,0.628,0.364,80.027,English
+0hJn7v5Z0Qe93D5PeCgQTU,Good Stuff,"Ragheb Alama, Shakira",Shakira,2014,22,236958.0,0.686,0.856,0.505,99.968,English
+0F6thtSISbps8VCdF6dhSk,La La La,Shakira,Shakira,2014,49,186333.0,0.799,0.748,0.617,128.021,English
+2A17TySL9lcoRTA28w9yfB,La La La (Brazil 2014) (feat. Carlinhos Brown),"Shakira, Carlinhos Brown",Shakira,2014,61,197680.0,0.783,0.806,0.576,127.98,English
+4vFTcJ34p2EKLvycdFLJ5w,Loca por Ti,Shakira,Shakira,2014,34,221747.0,0.455,0.61,0.359,187.924,English
+7vvqns9A9v9CuC8MlUDPnC,Medicine (feat. Blake Shelton),"Shakira, Blake Shelton",Shakira,2014,32,198107.0,0.653,0.88,0.457,124.96,English
+1CGn6PCvMZDeruZZg13BoR,Spotlight,Shakira,Shakira,2014,31,203267.0,0.442,0.872,0.627,167.096,English
+5uwVQwuN25nVPHnn064mmg,Sy El Sayed,Shakira,Shakira,2014,16,315573.0,0.699,0.911,0.812,107.969,English
+6LsYSp8cjEysnQwzQy9Pbf,That Way,Shakira,Shakira,2014,26,188627.0,0.652,0.221,0.485,130.026,English
+50btaj2PPnm1vaxU7AnBfz,Underneath Your Clothes,Shakira,Shakira,2014,11,224067.0,0.616,0.597,0.362,165.508,English
+27w1b6BqVy6ygGH2xC57ym,You Don't Care About Me,Shakira,Shakira,2014,33,221533.0,0.82,0.583,0.811,123.997,English
+4wxDSMeP9g0rowFneTeaDB,Hips Don't Lie - R&B Remix,"Shakira, Wyclef Jean, Duplesis, Omar Alfano, L. Parker, Guadalupe, Rolson",Shakira,2015,6,239440.0,0.564,0.87,0.575,100.066,English
+3YmA3gZqlXl0MkwhkVKxRy,Mi Verdad (feat. Shakira),"Maná, Shakira",Shakira,2015,68,272576.0,0.857,0.561,0.76,99.989,English
+4w7PMpZcBL9zPUaAtb1tNm,"Whenever, Wherever","Shakira, Tim Mitchell",Shakira,2015,6,198280.0,0.776,0.837,0.849,107.641,English
+0vLpsYMkgq8Dysx8pIdVkK,La Bicicleta - Versión Pop,"Carlos Vives, Shakira",Shakira,2016,28,235048.0,0.624,0.817,0.444,176.061,English
+7zcDKECc3YKma2fKErzwey,La Bicicleta - Versión Vallenato,"Carlos Vives, Shakira",Shakira,2016,33,233829.0,0.573,0.95,0.616,179.95,English
+1N3dZ7TTWO6VcD4Y3hHYLZ,Try Everything,Shakira,Shakira,2016,69,196853.0,0.705,0.609,0.476,115.474,English
+5Qn56ssVeZJfNwDCme7Eo0,Amarillo,Shakira,Shakira,2017,53,219640.0,0.833,0.78,0.93,130.926,English
+6mICuAdrwEjh6Y6lroV2Kg,Chantaje (feat. Maluma),"Shakira, Maluma",Shakira,2017,78,195840.0,0.852,0.773,0.907,102.034,English
+23bdFaePepmoGrsFY4h3S0,Chantaje (feat. Maluma) - John-Blake Remix,"Shakira, Maluma",Shakira,2017,31,196000.0,0.82,0.711,0.218,99.995,English
+46HdsiK0uR26B2dY9QPzda,Deja vu,"Prince Royce, Shakira",Shakira,2017,69,196480.0,0.732,0.801,0.824,123.981,English
+0Gx4VrHzS7pZOEAGrmXXBH,La Bicicleta,"Carlos Vives, Shakira",Shakira,2017,74,229510.0,0.745,0.944,0.951,179.991,English
+70lnL3QaSOIIyMa2X9aVRL,Perro Fiel (feat. Nicky Jam),"Shakira, Nicky Jam",Shakira,2017,69,195213.0,0.75,0.76,0.893,183.817,English
+6aD7POJCN2ncC4Lg3qXUCW,She Wolf,Shakira,Shakira,2017,22,188867.0,0.865,0.694,0.865,121.996,English
+5VD3oQilL00HfIEW6ICSQq,Toneladas,Shakira,Shakira,2017,43,191587.0,0.771,0.225,0.267,129.907,English
+0kM7Geaz7x7r17CPONjpOU,What We Said (feat. MAGIC!) - Comme moi English Version,"Shakira, MAGIC!",Shakira,2017,37,179480.0,0.664,0.894,0.605,191.966,English
+6MFVCPU3QN3YqMjJz4mtFe,When a Woman,Shakira,Shakira,2017,39,198107.0,0.661,0.775,0.691,90.48,English
+114xlNyBqwTIkOdrU8LajN,"Y, ¿Si Fuera Ella? - + Es +","Pablo Alborán, David Bisbal, Antonio Carmona, Jesse & Joy, Juanes, Malú, Vanesa Martín, India Martinez, Antonio Orozco, Niña Pastori, Laura Pausini, Abel Pintos, Rozalén, Shakira, Tommy Torres, Manuel Carrasco, Pablo López",Shakira,2017,67,250000.0,0.348,0.536,0.199,150.586,English
+5RuOkk30REYonV9Gks71Jo,Di Sini Untukmu,"Denada, Shakira",Shakira,2018,0,233667.0,0.24,0.362,0.191,179.608,English
+7klcjsUjOT35E862g1BlSC,La tortura,"Shakira, Alejandro Sanz",Shakira,2018,50,213107.0,0.741,0.779,0.834,100.001,English
+2mL5iXm6eMJIsbiWhqXrMc,Antologia - El Dorado World Tour Live,Shakira,Shakira,2019,36,243000.0,0.484,0.797,0.411,99.956,English
+00WhZxJjmFz42OqzGnkoBD,Chantaje (feat. Maluma) - El Dorado World Tour Live,"Shakira, Maluma",Shakira,2019,37,210787.0,0.675,0.905,0.804,102.077,English
+2gGkICuxRvHImRmfJZ3q6t,Hips Don't Lie - Acoustic Cover,"Shakira, Danny Darling",Shakira,2019,1,143721.0,0.598,0.242,0.447,100.024,English
+2MvAVCemROwiNpznvgRBHH,Hips Don't Lie - El Dorado World Tour Live,Shakira,Shakira,2019,36,382880.0,0.587,0.965,0.453,99.996,English
+5uYSNqjYAuBrY0Roq3iCnJ,La La La (Brasil 2014)/Waka Waka (This Time for Africa) Medley - El Dorado World Tour Live,Shakira,Shakira,2019,34,447493.0,0.539,0.938,0.403,127.052,English
+2yezLHbV731G2XD0T5SdH4,La Tortura (feat. Alejandro Sanz) - El Dorado World Tour Live,"Shakira, Alejandro Sanz",Shakira,2019,32,217840.0,0.625,0.937,0.641,100.04,English
+4vAgeM69bVMDFc8NZeJNxc,Me Enamoré - El Dorado World Tour Live,Shakira,Shakira,2019,30,171693.0,0.678,0.931,0.797,104.006,English
+5YLtMey9oPxdo0wecwyv21,She Wolf - El Dorado World Tour Live,Shakira,Shakira,2019,33,340880.0,0.609,0.957,0.525,122.049,English
+6zBDzQR4ajFdhy5bXyfc1V,Toneladas - El Dorado World Tour Live,Shakira,Shakira,2019,25,110360.0,0.316,0.634,0.494,129.427,English
+3K3mgxxzWSVuFIKYs9tqjZ,Try Everything (From “Zootopia”) - Acoustic Cover,"Shakira, Norman Coolin",Shakira,2019,6,209172.0,0.617,0.273,0.283,104.984,English
+2cxOb6wbXhs7CZFjzXn075,Tú - El Dorado World Tour Live,Shakira,Shakira,2019,28,197467.0,0.355,0.628,0.177,89.712,English
+38vg4YTwMjVji9vcTRCB13,Waka Waka (This Time for Africa) - Acoustic Cover,"Shakira, Freshlyground, Kenny Bern",Shakira,2019,8,226804.0,0.716,0.312,0.664,99.984,English
+2YQiigTlftjV5jY6po4ZkP,"Whenever, Wherever - El Dorado World Tour Live",Shakira,Shakira,2019,33,381467.0,0.628,0.889,0.21,110.983,English
+1zLBsSVxETQOfINOLYvT5m,GIRL LIKE ME,"Black Eyed Peas, Shakira",Shakira,2020,67,222523.0,0.965,0.485,0.312,124.025,English
+4B46HvJMaZj3UfogZo6ZyX,GIRL LIKE ME - twocolors extended,"Black Eyed Peas, Shakira, twocolors",Shakira,2020,27,251613.0,0.807,0.784,0.514,124.02,English
+727DZ6qsujnLdNNLooqqZT,Tutu - Remix,"Camilo, Shakira, Pedro Capó",Shakira,2020,52,165821.0,0.728,0.802,0.866,77.01,English
+3vOaZY6jN94VrI6vzm7IIl,Breathe me,Sia,Sia,2010,20,271613.0,0.55,0.627,0.244,120.011,English
+1vv2owN12FAwGDwHcsnphg,Clap Your Hands,Sia,Sia,2010,47,238467.0,0.699,0.87,0.778,120.033,English
+6lbtppJnmaRiocGb5O4HPh,Clap Your Hands - Fred Falke Mix,"Sia, Fred Falke",Sia,2010,14,428867.0,0.567,0.865,0.382,126.085,English
+3wQnlBbQkE01Ld7shV1ndh,Clap Your Hands - Radio Mix Edit,"Sia, Richard Stannard, Ash Howes",Sia,2010,14,218573.0,0.612,0.816,0.79,120.047,English
+2FJbI3eMCaEmvNFpcmDLys,Cloud,Sia,Sia,2010,23,223387.0,0.521,0.681,0.456,107.007,English
+3R2FxfQsTs5Ei2twCe339s,I'm In Here,Sia,Sia,2010,47,221320.0,0.564,0.784,0.324,147.82,English
+1iTb1k4DgjJh7qWFQE1VmB,I'm In Here - Piano/Vocal Version,Sia,Sia,2010,30,227000.0,0.368,0.23,0.186,134.515,English
+4xM7mAg7SZ0no4XanZsOux,Never Gonna Leave Me,Sia,Sia,2010,26,213640.0,0.581,0.856,0.438,164.939,English
+36oi8wCHpjvFJKePIRj9Uo,Oh Father,Sia,Sia,2010,24,269667.0,0.722,0.544,0.377,122.002,English
+6hFfcBZz36QEIHh3BukdS0,Stop Trying,Sia,Sia,2010,28,160427.0,0.502,0.797,0.917,199.979,English
+3YmGYGEvtVYxOH0cjNKf2I,The Co-Dependent,Sia,Sia,2010,23,175413.0,0.648,0.757,0.916,124.936,English
+4W62BliXdCXOSW6Ec9GWbO,Under the Milky Way,Sia,Sia,2010,26,214893.0,0.5,0.591,0.405,140.902,English
+7hiBhOh4s8G0xmGYBAjyuw,Beautiful Pain,"Eminem, Sia",Sia,2013,61,265025.0,0.685,0.815,0.4,165.369,English
+1CXs4Rf5a5hY6YLWITRjK6,Buttons - Chris Lake Vocal Remix,Sia,Sia,2013,0,258733.0,0.819,0.826,0.429,128.008,English
+3UPMp4yspqPw7bCWMcrODs,Buttons - Jimmy Valance Vocal Remix,Sia,Sia,2013,4,337147.0,0.463,0.855,0.57,132.016,English
+6mDJFWZEgG0gwpsORNl1Dp,The Girl You Lost to C*caine - Sander van Doorn Remix,Sia,Sia,2013,3,386960.0,0.857,0.732,0.0588,127.133,English
+28AdzGJcWZzHLr0cqePCax,The Girl You Lost to C*caine - Stonebridge Remix,Sia,Sia,2013,3,171707.0,0.604,0.963,0.367,127.183,English
+3ekBL4JNTCkgi3jOguPVkx,Chandelier - Cutmore Club Remix,"Sia, Richard Cutmore",Sia,2014,23,308427.0,0.662,0.681,0.592,119.988,English
+1YJb3CJWx8sVcpkzdU1hMT,Chandelier - Dev Hynes Remix,"Sia, Devonté Hynes",Sia,2014,17,223707.0,0.344,0.506,0.0563,173.776,English
+6dWrvmUw835xslfJoAVpSB,Chandelier - Hector Fonseca Remix,"Sia, Hector Fonseca",Sia,2014,24,386733.0,0.668,0.903,0.284,128.065,English
+3GUx2J0y5P7i0k3PZQ8Q2a,Chandelier - Liam Keegan Remix,"Sia, Liam Keegan",Sia,2014,15,315760.0,0.735,0.838,0.268,121.994,English
+6owPYVYrCbL3ZyB5KTLzQz,Chandelier - Plastic Plates Remix,"Sia, Felix Bloxsom",Sia,2014,25,267187.0,0.726,0.797,0.954,98.022,English
+5k6nO1xvzgfktS4Ay9iQrC,Moonquake Lake,"Sia, Beck",Sia,2014,36,173280.0,0.629,0.877,0.891,102.019,English
+6x0v6SaLC9E4XY39efEeCs,You're Never Fully Dressed Without a Smile (2014 Film Version),Sia,Sia,2014,56,190373.0,0.499,0.963,0.459,100.509,English
+3XTqub7e2gR4U0MUpEXdn7,Alive - AFSHeeN Remix,"Sia, AFSHEEN, Josh Cumbee, Andrew Gould",Sia,2015,18,196360.0,0.4,0.808,0.18,179.885,English
+1oVqgRSw0ZalZmBJp61Act,Alive - Boehm Remix,"Sia, Boehm",Sia,2015,18,230347.0,0.607,0.672,0.245,100.019,English
+1EMrEhzIJIABusoL5cTBBx,Alive - Maya Jane Coles Remix,"Sia, Maya Jane Coles",Sia,2015,21,307933.0,0.687,0.807,0.234,110.004,English
+0bNXS0vHYE3CojZdX56HyM,Alive - Plastic Plates Remix,"Sia, Plastic Plates",Sia,2015,18,298600.0,0.798,0.592,0.592,105.026,English
+7zE6pyXLjUCOy8PG0UL5SZ,Big Girls Cry,Sia,Sia,2015,48,210613.0,0.469,0.592,0.0938,161.996,English
+2g6V8u3EoMA1TAPHtwrRHc,Big Girls Cry - Bleachers Remix,"Sia, Bleachers",Sia,2015,24,244920.0,0.607,0.662,0.5,162.018,English
+5lc1Zsv8OIwL7bUga3aQit,Big Girls Cry - French Horn Rebellion Remix,"Sia, French Horn Rebellion",Sia,2015,9,281640.0,0.795,0.649,0.641,100.002,English
+5liVPqPHIjt27dwj7YvEt3,Big Girls Cry - Gilligan Moss Remix,"Sia, Gilligan Moss",Sia,2015,13,263040.0,0.583,0.679,0.69,81.012,English
+4GZzpAzdKLnl55kRdKElhN,Big Girls Cry - Odesza Remix,"Sia, ODESZA",Sia,2015,35,261627.0,0.527,0.762,0.313,90.019,English
+1ekIdjqCTPne3uGck10INw,Big Girls Cry - Penguin Prison Remix,"Sia, Penguin Prison",Sia,2015,6,237707.0,0.7,0.823,0.383,109.995,English
+7syfbyXzuBfRNWi2OC2UzG,Big Girls Cry - Wawa Extended Remix,"Sia, Wawa",Sia,2015,16,388107.0,0.726,0.777,0.526,124.994,English
+3rQ0mHb3F9cMo86DLZphUE,Burn the Pages,Sia,Sia,2015,35,195147.0,0.507,0.811,0.459,180.081,English
+519aJoW3Jb4wxPeTvigKXu,Cellophane,Sia,Sia,2015,32,265587.0,0.42,0.42,0.339,110.07,English
+067Zyh0CDMzfAC9Miazlsm,Chandelier - Four Tet Remix,"Sia, Four Tet",Sia,2015,31,270533.0,0.519,0.654,0.352,174.114,English
+22yTrQldM6Pu8CONxbFVpS,Chandelier - Plastic Plates Remix,"Sia, Felix Bloxsom, Plastic Plates",Sia,2015,30,263387.0,0.606,0.795,0.96,196.018,English
+5S9lfZu1YF8xKkgSsqL2Bd,Elastic Heart,Sia,Sia,2015,66,257200.0,0.421,0.791,0.499,130.075,English
+5a0rAlkZXGXaWhGxCwughT,Elastic Heart - Blood Diamonds Remix,"Sia, Blood Diamonds",Sia,2015,28,307427.0,0.73,0.513,0.237,129.966,English
+46oIfXJku1yI8L1THhv3Wv,Elastic Heart - Clams Casino Remix,"Sia, Clams Casino",Sia,2015,29,319067.0,0.584,0.498,0.099,129.937,English
+4PaDZum4saMnuiaEjDFNYD,Elastic Heart - Evian Christ Remix,Sia,Sia,2015,16,227253.0,0.299,0.378,0.0393,85.853,English
+4Lxhln08hUJiBKvs3BkM5y,Elastic Heart - Kid Arkade Extended Mix,Sia,Sia,2015,17,323813.0,0.778,0.869,0.673,127.99,English
+0LLXRGqQbQfESM4Mj3kxQo,Elastic Heart - Wideboys Heart Club Mix,Sia,Sia,2015,18,347067.0,0.689,0.885,0.766,124.98,English
+6sMnVgvZjlwEUsIHMYzMIp,Fair Game,Sia,Sia,2015,33,231520.0,0.519,0.408,0.27,131.516,English
+2akkzRZ5HADuMZ03TlyxSR,Fire Meet Gasoline,Sia,Sia,2015,47,241493.0,0.418,0.764,0.33,175.669,English
+3cgPG0D0NcWcqFngPwYX2h,Hostage,Sia,Sia,2015,34,176000.0,0.639,0.711,0.659,143.899,English
+0cUYHAciIIom2n04j9p5qj,Straight for the Knife,Sia,Sia,2015,34,211213.0,0.444,0.497,0.151,124.382,English
+1D9QqNCGwgKJVVct8fcBpx,Alive - Live from The Village,Sia,Sia,2016,37,264173.0,0.278,0.338,0.228,183.415,English
+4OLVK3kktkdLPp8dDgoCtb,Angel By The Wings,Sia,Sia,2016,63,319200.0,0.234,0.529,0.161,207.821,English
+6MowG7MRVgPfGlCMsXKMJ2,Bird Set Free,Sia,Sia,2016,63,252440.0,0.438,0.805,0.31,150.174,English
+2CZX6RHW9EYFhhTANVsF5A,Chandelier - Live from The Village,Sia,Sia,2016,50,237333.0,0.448,0.336,0.372,81.568,English
+2ONIJ40u0Attbm3miIIpNO,Cheap Thrills (feat. Sean Paul),"Sia, Sean Paul",Sia,2016,70,224493.0,0.592,0.788,0.755,89.949,English
+43nCsZO5kXQQViaxi6Fw19,Cheap Thrills (feat. Sean Paul) - Le Youth Remix,"Sia, Sean Paul, Le Youth",Sia,2016,35,219333.0,0.753,0.862,0.534,119.992,English
+5iQGPkqM7s8id4H7gPWgsd,Cheap Thrills - Cyril Hahn Remix,"Sia, Cyril Hahn",Sia,2016,12,285973.0,0.634,0.953,0.565,126.015,English
+0uZz6ssncJZVCq1cdUtbhZ,Cheap Thrills - Hex Cougar Remix,"Sia, Hex Cougar",Sia,2016,26,229693.0,0.628,0.724,0.304,95.004,English
+1A8DpCIimQB9bOunU43ezj,"Cheap Thrills - John ""J-C"" Carr Remix","Sia, John ""J-C"" Carr",Sia,2016,23,316027.0,0.747,0.838,0.811,128.002,English
+1s6jiCaKd4V6dWMyXh6x6g,Cheap Thrills - Le Youth Remix,"Sia, Sean Paul",Sia,2016,8,213747.0,0.755,0.826,0.559,120.001,English
+3SWnuM9ARV4t9lEuhDYVi5,Cheap Thrills - Nomero Remix,"Sia, Nomero",Sia,2016,16,251773.0,0.694,0.669,0.171,90.027,English
+42dRQDJEb6dhf8YvnJlPEg,Cheap Thrills - RAC Remix,"Sia, RAC",Sia,2016,19,249400.0,0.663,0.706,0.321,89.987,English
+1DgxaJjcFWFtF4qLzikCwF,Cheap Thrills - Sted-E & Hybrid Heights Remix,"Sia, Edward Alcivar (Sted-E), Carlos Rosillo (Hybrid Heights)",Sia,2016,15,335440.0,0.838,0.714,0.588,118.993,English
+59iNA6gwthoTJ6IgpBGGHW,Cheap Thrills Remix (feat. Nicky Jam),"Sia, Nicky Jam",Sia,2016,45,212160.0,0.534,0.749,0.671,179.975,English
+0wHRZwbNWH2TcSBIhyMT1i,Elastic Heart - Live from The Village,Sia,Sia,2016,44,266720.0,0.409,0.375,0.209,128.912,English
+7LNAzNyUgpZklrVCVwg70i,Footprints,Sia,Sia,2016,44,193133.0,0.557,0.759,0.187,92.986,English
+5DET60fn3RK36r6qc934tb,Jesus Wept,Sia,Sia,2016,38,329373.0,0.282,0.283,0.0876,112.366,English
+73Mfgc0HTZeNCoNrDI46sJ,Move Your Body,Sia,Sia,2016,55,247213.0,0.617,0.842,0.36,127.955,English
+6LUOMjoORvAkdhBYvESO46,Move Your Body - Alan Walker Remix,"Sia, Alan Walker",Sia,2016,65,217907.0,0.636,0.789,0.4,128.028,English
+1ssmjAYSU5PbmsjLq5yrNH,Never Give Up,Sia,Sia,2016,65,221987.0,0.568,0.936,0.605,91.009,English
+1CGFyZ5fSRo0DhIJOLdHVM,One Million Bullets,Sia,Sia,2016,44,252067.0,0.365,0.717,0.204,171.827,English
+557plwaLgfVUz4YNGyiv7l,Only You,Sia,Sia,2016,0,201195.0,0.67,0.842,0.58,140.024,English
+3VyxvhpCUNVTvPO2B46lsa,Satisfied (feat. Miguel & Queen Latifah),"Sia, Miguel, Queen Latifah",Sia,2016,41,318387.0,0.582,0.549,0.284,123.664,English
+0Aa8l5u2F86qQ6rfa06cM1,Space Between - Live from The Village,Sia,Sia,2016,30,336080.0,0.278,0.269,0.147,139.41,English
+4YUfY5mexUui2Lo9y5agMf,Sweet Design,Sia,Sia,2016,39,145600.0,0.779,0.934,0.896,103.982,English
+6eoaMsh8ZyfkPMgltL2x3d,The Greatest,"Sia, Kendrick Lamar",Sia,2016,20,203693.0,0.666,0.711,0.72,191.994,English
+7xHWNBFm6ObGEQPaUxHuKO,The Greatest (feat. Kendrick Lamar),"Sia, Kendrick Lamar",Sia,2016,67,210227.0,0.668,0.725,0.729,191.944,English
+7ivABTpeNoRN2ZL9ruPksW,The Greatest (feat. Kendrick Lamar) - KDA Remix,"Sia, Kendrick Lamar, KDA",Sia,2016,28,221093.0,0.882,0.775,0.968,122.025,English
+3zIqOgooI83sDqwSfo0aOH,Unforgettable,Sia,Sia,2016,43,197947.0,0.193,0.246,0.0795,85.248,English
+1yvMUkIOTeUNtNWlWRgANS,Unstoppable,Sia,Sia,2016,79,217747.0,0.468,0.779,0.26,173.799,English
+4MimNwTHc0BrlyIX3dXPR3,Unstoppable (feat. Pusha T & Olodum) - Perfect Isn't Pretty Mix - Ariel Rechtshaid Version,"Sia, Pusha T, Olodum",Sia,2016,35,225640.0,0.542,0.516,0.172,79.18,English
+7dW84mWkdWE5a6lFWxJCBG,'tis the damn season,Taylor Swift,Taylor Swift,2020,72,229840.0,0.575,0.434,0.348,145.916,English
+2N9PobilcLo7Kfew432vvf,...Ready For It? - BloodPop® Remix,"Taylor Swift, BloodPop®",Taylor Swift,2020,13,189509.0,0.582,0.835,0.496,160.09,English
+2RjGu3Qtl4RBLXmvv5KUq3,Back To December / Apologize / You're Not Sorry - Live,Taylor Swift,Taylor Swift,2020,10,363827.0,0.377,0.512,0.157,142.018,English
+6rzRAkxCYc5Gukz6Rm16gS,Change,Taylor Swift,Taylor Swift,2020,1,281053.0,0.543,0.763,0.234,96.006,English
+2ziekbazMdLS2Gtdo78RID,Christmas Tree Farm - Recorded Live at the 2019 iHeartRadio Jingle Ball,Taylor Swift,Taylor Swift,2020,35,253866.0,0.512,0.736,0.527,133.953,English
+3fGnrtrtL1IHSX9t4DKOYf,Cornelia Street - Live From Paris,Taylor Swift,Taylor Swift,2020,63,296013.0,0.502,0.462,0.304,97.085,English
+3oF7Or7T35yhQbGxbCGvRX,Death By A Thousand Cuts - Live From Paris,Taylor Swift,Taylor Swift,2020,58,199067.0,0.584,0.655,0.604,91.844,English
+663baWmck0CEu9zSqmNpcH,Delicate,Taylor Swift,Taylor Swift,2020,10,232253.0,0.749,0.405,0.0509,95.044,English
+5B1cQUexIZFwybwNM6XJlR,Delicate - Seeb Remix,"Taylor Swift, Seeb",Taylor Swift,2020,8,173266.0,0.68,0.821,0.571,105.986,English
+3P07N06D2JAAkESIpiOvT4,End Game,"Taylor Swift, Ed Sheeran, Future",Taylor Swift,2020,17,244827.0,0.649,0.589,0.149,159.073,English
+0Dr8ZERSBTOlvMlJOESQmI,Everything Has Changed - Remix,"Taylor Swift, Ed Sheeran",Taylor Swift,2020,5,246752.0,0.679,0.605,0.671,80.008,English
+42tHzFEs8hlmrfdORIRPu3,Fearless,Taylor Swift,Taylor Swift,2020,3,242973.0,0.603,0.718,0.429,100.163,English
+3RtKwLEhGC1hsEi2AptHnQ,Forever & Always,Taylor Swift,Taylor Swift,2020,1,226293.0,0.607,0.829,0.521,128.055,English
+6UhKekMbJOIN6NdkdMmf9t,Gorgeous,Taylor Swift,Taylor Swift,2020,18,209680.0,0.797,0.538,0.458,92.01,English
+0Hg0YDzEZoAJB3bawfarUI,I Knew You Were Trouble.,Taylor Swift,Taylor Swift,2020,11,219720.0,0.536,0.464,0.665,77.318,English
+4DCH4VSHfYL01aUzY60yHG,Love Story,Taylor Swift,Taylor Swift,2020,12,236267.0,0.618,0.742,0.307,118.982,English
+3RNDw7yywLNyawDKV99hTx,Love Story - Digital Dog Remix,"Taylor Swift, Digital Dog",Taylor Swift,2020,47,358573.0,0.729,0.637,0.508,128.017,English
+03hvkF9Th4CZIPoio6FCRn,Love Story - Live From Clear Channel Stripped 2008,Taylor Swift,Taylor Swift,2020,17,221028.0,0.741,0.444,0.512,119.006,English
+5lA0yK8S5tP3xoaRMCp4Ug,Love Story - Pop Mix,"Taylor Swift, Nathan Chapman",Taylor Swift,2020,37,233653.0,0.718,0.755,0.49,119.003,English
+6ONsOskPONM6DpMcDjNfrF,Lover (feat. Shawn Mendes) - Remix,"Taylor Swift, Shawn Mendes",Taylor Swift,2020,30,218693.0,0.445,0.612,0.407,205.256,English
+4lD3RXyvHpJsM3BhIEC4aA,Lover - Live From Paris,Taylor Swift,Taylor Swift,2020,52,229733.0,0.277,0.605,0.479,68.541,English
+5fOV54t6mMYv3H9CsnvU81,ME! - Live From Paris,Taylor Swift,Taylor Swift,2020,50,213027.0,0.545,0.935,0.552,91.014,English
+3zMRhKYE7Pltf859UKQVel,Mean,Taylor Swift,Taylor Swift,2020,5,238693.0,0.576,0.754,0.79,163.886,English
+37enMB7tcsUq4CkibOC3Bx,Mean - Live,Taylor Swift,Taylor Swift,2020,3,247373.0,0.43,0.897,0.565,163.672,English
+3Z4ufR4UitP4UBYN6bNQI7,Mine - Live,Taylor Swift,Taylor Swift,2020,1,260280.0,0.5,0.869,0.478,120.989,English
+2slqvGLwzZZYsT4K4Y1GBC,Only The Young - Featured in Miss Americana,Taylor Swift,Taylor Swift,2020,65,157507.0,0.56,0.78,0.602,93.516,English
+0l38ly4kJOwq4IwWrESRvG,Our Song,Taylor Swift,Taylor Swift,2020,20,203440.0,0.545,0.663,0.565,178.013,English
+0gRiCwObisyKplpwtxPpEU,Ours - Live From Denver/Atlanta / 2011,Taylor Swift,Taylor Swift,2020,0,246973.0,0.4,0.358,0.245,78.903,English
+2zbVATcYiggJSWeSZkDFgd,Out Of The Woods,Taylor Swift,Taylor Swift,2020,3,235800.0,0.553,0.841,0.339,91.999,English
+2JH2oziHRcxEFUHgfZNm2S,Shake It Off,Taylor Swift,Taylor Swift,2020,29,219200.0,0.647,0.8,0.942,160.078,English
+2fgiBCtbWo8pijF6M7pN1i,The Archer - Live From Paris,Taylor Swift,Taylor Swift,2020,54,210960.0,0.473,0.54,0.0995,125.022,English
+51cUw8AeWmlu1mtoZNRmgk,The Best Day,Taylor Swift,Taylor Swift,2020,2,246307.0,0.668,0.448,0.386,126.066,English
+1r8BCTfJuKqKJhzB6o1NJh,The Last Time,"Taylor Swift, Gary Lightbody",Taylor Swift,2020,9,299013.0,0.51,0.445,0.135,93.999,English
+7FKbTRXXIWVFQmPH8zGfU0,The Man - Live From Paris,Taylor Swift,Taylor Swift,2020,52,219386.0,0.343,0.864,0.714,90.905,English
+0KSFLSy3MVekgXsTAmNtgX,The Story Of Us - Live,Taylor Swift,Taylor Swift,2020,1,291520.0,0.413,0.911,0.429,139.806,English
+5fPxmGVGDPAZuEyGfSCjHn,Untouchable - Live From Clear Channel Stripped 2008,Taylor Swift,Taylor Swift,2020,1,222959.0,0.731,0.184,0.331,102.404,English
+6j6FyCqLBgxiy9rz6ZD6By,You Belong With Me,Taylor Swift,Taylor Swift,2020,14,232120.0,0.687,0.745,0.435,129.965,English
+36a08nLG1xazGaaVKK0vv7,You Need To Calm Down - Live From Paris,Taylor Swift,Taylor Swift,2020,50,203960.0,0.595,0.832,0.742,85.01,English
+4VbErhGDMTnvPAnt5z70DL,You're Not Sorry - CSI Remix,Taylor Swift,Taylor Swift,2020,37,262440.0,0.601,0.744,0.484,133.95,English
+4MGexoZc12lqE0hYkq9YYx,august - the long pond studio sessions,Taylor Swift,Taylor Swift,2020,58,260000.0,0.554,0.663,0.545,89.977,English
+5kI4eCXXzyuIUXjQra0Cxi,betty,Taylor Swift,Taylor Swift,2020,76,294521.0,0.593,0.377,0.502,95.939,English
+4GS68CE8nKLIKjjapiSm2I,betty - Live from the 2020 Academy of Country Music Awards,Taylor Swift,Taylor Swift,2020,46,312139.0,0.452,0.441,0.497,88.668,English
+1mh5dObNoOvCfHmXnhvDEK,betty - the long pond studio sessions,Taylor Swift,Taylor Swift,2020,55,290040.0,0.538,0.316,0.518,95.68,English
+2hmafYGj1CXYKIYcMnX4lj,cardigan - cabin in candlelight version,Taylor Swift,Taylor Swift,2020,58,228000.0,0.652,0.237,0.367,129.976,English
+3EPgWM1zfTSzEc0z4AwWTM,cardigan - the long pond studio sessions,Taylor Swift,Taylor Swift,2020,59,230680.0,0.395,0.234,0.247,86.478,English
+0sY6ZUTh4yoctD8VIXz339,champagne problems,Taylor Swift,Taylor Swift,2020,80,244000.0,0.462,0.24,0.32,171.319,English
+35rdVq36LMHQX0Suw9a6tK,closure,Taylor Swift,Taylor Swift,2020,64,180653.0,0.689,0.704,0.92,151.884,English
+3k7ne7VmH43ZPWxPdvPUgR,coney island (feat. The National),"Taylor Swift, The National",Taylor Swift,2020,66,275320.0,0.537,0.537,0.292,107.895,English
+1XjHRolIXL2M1EEOUsGGR4,cowboy like me,Taylor Swift,Taylor Swift,2020,70,275040.0,0.604,0.517,0.511,127.967,English
+08fa9LFcFBTcilB3iq2e2A,epiphany,Taylor Swift,Taylor Swift,2020,68,289749.0,0.354,0.267,0.113,94.219,English
+4yyKppX85ZkmlGOC2toBZA,epiphany - the long pond studio sessions,Taylor Swift,Taylor Swift,2020,54,274880.0,0.524,0.2,0.113,93.87,English
+3O5osWf1rSoKMwe6E9ZaXP,evermore (feat. Bon Iver),"Taylor Swift, Bon Iver",Taylor Swift,2020,67,304107.0,0.39,0.27,0.32,125.177,English
+1MFRapRpkXLhgMplU0CM76,exile,"Taylor Swift, Bon Iver",Taylor Swift,2020,55,285640.0,0.31,0.374,0.16,75.938,English
+4pvb0WLRcMtbPGmtejJJ6y,exile (feat. Bon Iver),"Taylor Swift, Bon Iver",Taylor Swift,2020,81,285634.0,0.298,0.38,0.152,75.602,English
+7bFqfMKnKsZJH9FytUXg3E,exile (feat. Bon Iver) - the long pond studio sessions,"Taylor Swift, Bon Iver",Taylor Swift,2020,61,279893.0,0.359,0.305,0.108,151.956,English
+5BK0uqwY9DNfZ630STAEaq,gold rush,Taylor Swift,Taylor Swift,2020,72,185320.0,0.512,0.462,0.353,112.05,English
+2NmsngXHeC1GQ9wWrzhOMf,illicit affairs,Taylor Swift,Taylor Swift,2020,81,190898.0,0.559,0.31,0.46,119.845,English
+560uQyz3p5G9WdnMX39xc6,illicit affairs - the long pond studio sessions,Taylor Swift,Taylor Swift,2020,57,183720.0,0.489,0.235,0.435,117.699,English
+2o2sgVJIgFXk8GQjWTgI6U,long story short,Taylor Swift,Taylor Swift,2020,66,215920.0,0.546,0.73,0.573,157.895,English
+2QDyYdZyhlP2fp79KZX8Bi,mad woman,Taylor Swift,Taylor Swift,2020,70,237258.0,0.592,0.699,0.506,141.916,English
+12ntTeqEeTg7GAVpe8Mhpl,marjorie,Taylor Swift,Taylor Swift,2020,73,257773.0,0.535,0.561,0.287,96.103,English
+0ZNU020wNYvgW84iljPkPP,mirrorball,Taylor Swift,Taylor Swift,2020,77,208978.0,0.553,0.413,0.379,110.107,English
+2yceD2hx5HhOLgkm1CITCi,mirrorball - the long pond studio sessions,Taylor Swift,Taylor Swift,2020,57,237373.0,0.509,0.386,0.109,109.993,English
+1MgV7FIyNxIG7WzMRJV5HC,my tears ricochet,Taylor Swift,Taylor Swift,2020,80,255894.0,0.456,0.263,0.111,129.86,English
+5mdNyCS7ttVcAyVYOIFEjs,my tears ricochet - the long pond studio sessions,Taylor Swift,Taylor Swift,2020,59,295173.0,0.531,0.172,0.168,129.007,English
+3RaT22zZsxVYxxKR7TAaYF,"no body, no crime (feat. HAIM)","Taylor Swift, HAIM",Taylor Swift,2020,69,215627.0,0.546,0.613,0.535,79.015,English
+7MbT4I8qGntX4fMdqMQgke,peace,Taylor Swift,Taylor Swift,2020,70,234000.0,0.647,0.272,0.339,150.044,English
+4YHHz3VIXgNDGdoL9xC1tx,peace - the long pond studio sessions,Taylor Swift,Taylor Swift,2020,55,214373.0,0.619,0.344,0.513,149.897,English
+6KJqZcs9XDgVck7Lg9QOTC,seven,Taylor Swift,Taylor Swift,2020,74,208907.0,0.596,0.488,0.415,94.926,English
+4cOWq0cVsKjxaQpRMbDoH1,seven - the long pond studio sessions,Taylor Swift,Taylor Swift,2020,55,208987.0,0.694,0.449,0.363,94.963,English
+08J4bMHbILkwSIhbtrcvjN,the 1 - the long pond studio sessions,Taylor Swift,Taylor Swift,2020,58,219893.0,0.708,0.25,0.156,139.803,English
+65YnIFKuwUCLIqMHAP8TAm,the lakes,Taylor Swift,Taylor Swift,2020,50,211813.0,0.313,0.258,0.268,179.947,English
+6mqyTq948oap5AkyTsd6XF,the lakes - the long pond studio sessions,Taylor Swift,Taylor Swift,2020,57,199733.0,0.606,0.221,0.112,89.844,English
+28tIMaewZuGR8urkvFhQyA,the last great american dynasty - the long pond studio sessions,Taylor Swift,Taylor Swift,2020,56,232347.0,0.64,0.618,0.614,147.948,English
+7kt9e9LFSpN1zQtYEl19o1,this is me trying,Taylor Swift,Taylor Swift,2020,78,195097.0,0.515,0.476,0.412,135.886,English
+0PurA4JVJ8YQgSVopY8fn6,tolerate it,Taylor Swift,Taylor Swift,2020,78,245440.0,0.316,0.361,0.221,74.952,English
+0lx2cLdOt3piJbcaXIV74f,willow,Taylor Swift,Taylor Swift,2020,81,214707.0,0.392,0.574,0.529,81.112,English
+2NnrAdjE9cPdMklonMBuAv,willow - dancing witch version (Elvira remix),"Taylor Swift, ELVIRA",Taylor Swift,2020,60,184819.0,0.429,0.567,0.67,83.922,English
+0U0etHtpARihOUUY8Akc7y,willow - lonely witch version,Taylor Swift,Taylor Swift,2020,54,214653.0,0.41,0.381,0.557,80.855,English
+5XkJj6sV2XLMaURdmdXgNx,willow - moonlit witch version,Taylor Swift,Taylor Swift,2020,49,208867.0,0.36,0.643,0.535,81.551,English
+3mHO1J6kfiArjBo1zhLFGP,Coming Down,The Weeknd,The Weeknd,2011,75,295435.0,0.694,0.649,0.344,120.973,English
+3weHnt82LuCTMa2AnZFM78,Echoes Of Silence,The Weeknd,The Weeknd,2011,52,239995.0,0.356,0.201,0.18,130.688,English
+2r7BPog74oaTG5shNYiUnV,House Of Balloons / Glass Table Girls,The Weeknd,The Weeknd,2011,77,407316.0,0.662,0.511,0.228,88.989,English
+3QWENKFYGEgp3itgTnrgq9,Initiation,The Weeknd,The Weeknd,2011,51,260730.0,0.644,0.691,0.718,139.953,English
+2yBz1hupoOBncorzuKcJ2z,Loft Music,The Weeknd,The Weeknd,2011,59,363057.0,0.257,0.443,0.112,77.528,English
+5JpSjNcjuP8L9QrYmv3xcn,Lonely Star,The Weeknd,The Weeknd,2011,56,349033.0,0.483,0.621,0.172,158.001,English
+6pG3yiKNsX03ZFTFWdOasv,Next,The Weeknd,The Weeknd,2011,54,361688.0,0.674,0.671,0.509,112.051,English
+37zSTGaP8bfBDGpJnUmSDl,Same Old Song,"The Weeknd, Juicy J",The Weeknd,2011,52,312059.0,0.795,0.562,0.408,109.963,English
+5SF1kcOiOmtZFUIQNGC4TC,The Birds Pt. 1,The Weeknd,The Weeknd,2011,56,214516.0,0.56,0.586,0.171,127.873,English
+2yYDijitHN6psA2tH0ndXs,The Birds Pt. 2,The Weeknd,The Weeknd,2011,56,350584.0,0.278,0.564,0.177,78.639,English
+0JGoOLSl8A80mSPBL7ya9U,The Fall,The Weeknd,The Weeknd,2011,51,345251.0,0.425,0.782,0.41,150.092,English
+4jBfUB4kQJCWOrjGLQqhO0,The Morning,The Weeknd,The Weeknd,2011,73,314110.0,0.682,0.51,0.191,120.097,English
+53qYItjefG5SUf62428dIw,The Zone,"The Weeknd, Drake",The Weeknd,2011,60,418057.0,0.654,0.383,0.268,139.95,English
+0l1p13Fbujayv894H0hfpS,Thursday,The Weeknd,The Weeknd,2011,52,320004.0,0.26,0.491,0.207,179.327,English
+4Yw8TyBm9J8cpy2guHUYog,What You Need,The Weeknd,The Weeknd,2011,73,206421.0,0.638,0.335,0.0608,133.853,English
+00aqkszH1FdUiJJWvX6iEl,Wicked Games,The Weeknd,The Weeknd,2011,71,325305.0,0.606,0.57,0.258,114.033,English
+0kXHpsg9SmpRqsQ4wQvQsK,Till Dawn (Here Comes The Sun),The Weeknd,The Weeknd,2012,54,319531.0,0.711,0.551,0.572,99.992,English
+3D7izPzeEcz7lBhcCZJccl,Belong To The World,The Weeknd,The Weeknd,2013,51,307173.0,0.501,0.858,0.361,121.018,English
+50YZQsqoTXoPHd1YmZyBID,Devil May Cry - From “The Hunger Games: Catching Fire” Soundtrack,The Weeknd,The Weeknd,2013,42,323760.0,0.496,0.53,0.188,97.913,English
+6x0ex5urwhqB3AYLREVRUd,"Elastic Heart - From ""The Hunger Games: Catching Fire"" Soundtrack","Sia, The Weeknd, Diplo",The Weeknd,2013,55,257987.0,0.419,0.764,0.474,130.121,English
+3kgqHVqfiabABjaFi9Tnhn,Live For,"The Weeknd, Drake",The Weeknd,2013,53,222667.0,0.626,0.68,0.227,75.978,English
+3WKYPmiPpJas9j5Aari5iK,Love In The Sky,The Weeknd,The Weeknd,2013,54,267920.0,0.644,0.736,0.347,115.032,English
+0ei3uNcwJOiUocuks1vWcb,Pretty,The Weeknd,The Weeknd,2013,55,375400.0,0.58,0.685,0.331,125.968,English
+5oAOK7xCJD8hzp9PuxjULL,Tears In The Rain,The Weeknd,The Weeknd,2013,55,444653.0,0.655,0.636,0.185,160.01,English
+6V9TlCdwLeQes4FX5zxz3f,Wanderlust,The Weeknd,The Weeknd,2013,54,306773.0,0.637,0.652,0.0725,115.924,English
+1dHxMfxIxRjA406CGC8pWH,Wanderlust - Clean Bandit Remix,The Weeknd,The Weeknd,2014,25,196182.0,0.797,0.813,0.443,126.99,English
+5WsCmd32VvISX0RrTUZgc8,Wanderlust - Pharrell Remix,The Weeknd,The Weeknd,2014,43,305693.0,0.744,0.598,0.479,116.007,English
+6CC7OQNB05sVjlmATgT7Ln,Wanderlust - Steve Pitron & Max Sanna Radio Edit,The Weeknd,The Weeknd,2014,26,227805.0,0.604,0.893,0.616,122.994,English
+0wzPHTgOtFIDhk2rD3Au4x,Angel,The Weeknd,The Weeknd,2015,62,377347.0,0.626,0.583,0.335,127.966,English
+3H3qBumaYj67PT3aMEBvAP,As You Are,The Weeknd,The Weeknd,2015,66,340493.0,0.377,0.329,0.0528,173.663,English
+22SXyL6pUjwIvGWvgGjLov,Can't Feel My Face - Martin Garrix Remix,"The Weeknd, Martin Garrix",The Weeknd,2015,52,252933.0,0.608,0.722,0.121,128.009,English
+6J7PIkhtHwmFjPLq0SyuPj,Dark Times,"The Weeknd, Ed Sheeran",The Weeknd,2015,62,260640.0,0.501,0.403,0.27,132.608,English
+25KybV9BOUlvcnv7nN3Pyo,In The Night,The Weeknd,The Weeknd,2015,75,235653.0,0.505,0.68,0.539,168.022,English
+1bAvtmTl0F9loyz9AwPwp7,Losers,"The Weeknd, Labrinth",The Weeknd,2015,61,281147.0,0.666,0.485,0.287,91.007,English
+27NV2KxoQ8WuLMqlTDI61F,Often - Kygo Remix,"The Weeknd, Kygo",The Weeknd,2015,65,234400.0,0.523,0.491,0.408,80.156,English
+1gZADNt16Oh23jWyMYRk4p,Prisoner,"The Weeknd, Lana Del Rey",The Weeknd,2015,66,274960.0,0.551,0.405,0.341,135.017,English
+6C6fHTuFUxVtJpBOOaMvJr,Shameless,The Weeknd,The Weeknd,2015,65,253507.0,0.603,0.563,0.234,100.06,English
+6SNUuxeg0NWXSEkFirAkAM,The Hills - RL Grime Remix,"The Weeknd, RL Grime",The Weeknd,2015,50,271067.0,0.572,0.897,0.438,139.996,English
+7iTloMifzZo9ZNZKEe4V2V,The Hills - Remix,"The Weeknd, Eminem",The Weeknd,2015,58,263693.0,0.46,0.628,0.354,111.156,English
+42bUsj5M2olT2wRMRaro9g,The Hills - Remix,"The Weeknd, Nicki Minaj",The Weeknd,2015,52,242453.0,0.399,0.598,0.193,106.33,English
+0NWqNXBJTpXbkI5rPWNy3p,All I Know,"The Weeknd, Future",The Weeknd,2016,63,321027.0,0.467,0.417,0.171,120.021,English
+5Xc38KnItdnTikZNpNivo8,Die For You - Instrumental,The Weeknd,The Weeknd,2016,25,259367.0,0.701,0.274,0.327,134.036,English
+4LR9G3Vr27KaqrNm9aymBq,Die For You - Sped Up,"The Weeknd, xxtristanxo, Speed Radio",The Weeknd,2016,63,223441.0,0.556,0.543,0.431,77.787,English
+4oeaIftdpT3JuZLcCkKmVE,False Alarm,The Weeknd,The Weeknd,2016,68,220307.0,0.517,0.677,0.192,173.978,English
+3dhjNA0jGA8vHBQ1VdD6vV,I Feel It Coming,"The Weeknd, Daft Punk",The Weeknd,2016,80,269187.0,0.773,0.819,0.585,92.987,English
+27BgDmciSjoxTG0almHTpZ,Love To Lay,The Weeknd,The Weeknd,2016,61,223293.0,0.711,0.807,0.698,116.971,English
+4F7A0DXBrmUAkp32uenhZt,Party Monster,The Weeknd,The Weeknd,2016,80,249213.0,0.573,0.63,0.218,77.525,English
+4h90qkbnW1Qq6pBhoPvwko,Sidewalks,"The Weeknd, Kendrick Lamar",The Weeknd,2016,72,231360.0,0.542,0.72,0.623,149.828,English
+7MXVkk9YMctZqd1Srtv4MB,Starboy,"The Weeknd, Daft Punk",The Weeknd,2016,91,230453.0,0.679,0.587,0.486,186.003,English
+6LJFgCd9wU2VptHEwz2Wl3,Starboy - Kygo Remix,"The Weeknd, Daft Punk, Kygo",The Weeknd,2016,52,244720.0,0.752,0.606,0.409,93.024,English
+5gDWsRxpJ2lZAffh5p7K0w,Stargirl Interlude,"The Weeknd, Lana Del Rey",The Weeknd,2016,86,111627.0,0.715,0.47,0.426,89.965,English
+7F1LWA9sIlTorHUo4amGqk,Reminder - Remix,"The Weeknd, A$AP Rocky, Young Thug",The Weeknd,2017,49,221968.0,0.751,0.654,0.527,160.035,English
+4rJKRx0NtEN0mQQrFLXYWY,Starboy (feat. Daft Punk),"The Weeknd, Daft Punk",The Weeknd,2017,19,227827.0,0.784,0.583,0.474,93.055,English
+5PTfZsGlsDDPH8i3PdQnXJ,Call Out My Name - A Cappella,The Weeknd,The Weeknd,2018,56,224747.0,0.397,0.339,0.459,135.089,English
+6QdnKD1zwEgyOWtkrdzlOF,Hurt You,"The Weeknd, Gesaffelstein",The Weeknd,2018,72,230027.0,0.476,0.718,0.361,183.932,English
+1cKHdTo9u0ZymJdPGSh6nq,I Was Never There,"The Weeknd, Gesaffelstein",The Weeknd,2018,85,241067.0,0.323,0.737,0.155,113.26,English
+77UjLW8j5UAGAGVGhR5oUK,Pray For Me (with Kendrick Lamar),"The Weeknd, Kendrick Lamar",The Weeknd,2018,69,211440.0,0.735,0.677,0.188,100.584,English
+2p8IUWQDrpjuFltbdgLOag,After Hours,The Weeknd,The Weeknd,2020,83,361027.0,0.664,0.572,0.143,108.959,English
+3WAXILvmHFoyVHnK0kDK1S,After Hours - The Blaze Remix,"The Weeknd, The Blaze",The Weeknd,2020,47,238128.0,0.605,0.536,0.28,109.016,English
+6b5P51m8xx2XA6U7sdNZ5E,Alone Again,The Weeknd,The Weeknd,2020,66,250053.0,0.218,0.652,0.0599,65.375,English
+0VjIjW4GlUZAMYd2vXMi3b,Blinding Lights,The Weeknd,The Weeknd,2020,91,200040.0,0.514,0.73,0.334,171.005,English
+7MXgrcOQAJ5VwSNUL0lDd3,Blinding Lights (with ROSALÍA) - Remix,"The Weeknd, ROSALÍA",The Weeknd,2020,56,216123.0,0.49,0.694,0.249,170.903,English
+5932dbzLjkEdE7T8BGPL50,Blinding Lights - Chromatics Remix,"The Weeknd, Chromatics, Johnny Jewel",The Weeknd,2020,42,261239.0,0.62,0.648,0.728,171.064,English
+68kQQv6idXUcXIf1n59Y3i,Blinding Lights - Major Lazer Remix,"The Weeknd, Major Lazer",The Weeknd,2020,44,197961.0,0.682,0.725,0.679,112.24,English
+1sOW4PuG5X3Ie3EXUhAopJ,Escape From LA,The Weeknd,The Weeknd,2020,67,355960.0,0.404,0.524,0.168,145.74,English
+3orEOtd8CPL8GFlpRpKuoE,Faith,The Weeknd,The Weeknd,2020,68,283227.0,0.375,0.605,0.128,175.946,English
+6kWxIqQDsKFYCJGbU4AjCX,Hardest To Love,The Weeknd,The Weeknd,2020,66,211400.0,0.467,0.608,0.108,80.957,English
+6bnF93Rx87YqUBLSgjiMU8,Heartless,The Weeknd,The Weeknd,2020,82,198267.0,0.537,0.746,0.252,170.062,English
+7wcoSs40brhyS3htaaDkgD,Heartless - Remix,"The Weeknd, Lil Uzi Vert",The Weeknd,2020,45,200127.0,0.545,0.774,0.281,170.031,English
+13s4YFYQEnHLJEcdZvLuol,Heartless - Vapor Wave Remix,"The Weeknd, Lil Uzi Vert, DaHeala",The Weeknd,2020,38,165354.0,0.523,0.73,0.17,75.038,English
+1SySkCqhEG6Z68o2n07Bsr,In Your Eyes (feat. Kenny G) - Remix,"The Weeknd, Kenny G",The Weeknd,2020,49,256551.0,0.606,0.786,0.525,99.969,English
+0UnTaVkntyh3vqvLEvbpQx,In Your Eyes (with Doja Cat) - Remix,"The Weeknd, Doja Cat",The Weeknd,2020,63,237912.0,0.679,0.731,0.727,99.984,English
+3IIrjqKclPmhyD3BmPxnoX,In Your eyes (Remix),"The Weeknd, Doja Cat",The Weeknd,2020,23,236880.0,0.675,0.726,0.731,100.002,English
+5SGEPm9ge10bD4j3ec9UHV,Missed You - Bonus Track,The Weeknd,The Weeknd,2020,61,144540.0,0.689,0.374,0.321,151.98,English
+5QO79kh1waicV47BqGRL3g,Save Your Tears,The Weeknd,The Weeknd,2020,87,215627.0,0.68,0.826,0.644,118.051,English
+1oFAF1hdPOickyHgbuRjyX,Save Your Tears (Remix) (with Ariana Grande) - Bonus Track,"The Weeknd, Ariana Grande",The Weeknd,2020,82,191014.0,0.65,0.825,0.593,118.091,English
+0e5Cykguk6797AaVUjJI92,Save Your Tears - OPN Remix,"The Weeknd, Oneohtrix Point Never",The Weeknd,2020,37,220803.0,0.68,0.842,0.804,118.015,English
+4BGZF4oLbTL0pWm7C18pbv,Scared To Live,The Weeknd,The Weeknd,2020,65,191307.0,0.504,0.498,0.196,87.221,English
+2MGK1j9rfiTkffb6I7L98w,Scared To Live - SNL Live,The Weeknd,The Weeknd,2020,36,217834.0,0.458,0.642,0.215,87.921,English
+3WlbeuhfRSqU7ylK2Ui5U7,Snowchild,The Weeknd,The Weeknd,2020,64,247187.0,0.55,0.611,0.243,148.062,English

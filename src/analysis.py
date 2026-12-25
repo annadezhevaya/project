@@ -1,86 +1,82 @@
+import os
 from load_data import load_data
 
-def count_tracks(records: list[dict]) -> int:
-    return len(records)
+
+def count_artists(record: dict) -> int:
+    parts = record["artist_name"].split(",")
+    return len(parts)
+
 
 def average_popularity(records: list[dict]) -> float:
-    total = 0.0
-    count = 0
+    total = 0
     for rec in records:
-        total += float(rec["popularity"])
-        count += 1
-    return round(total / count, 2)
+        total += int(rec["popularity"])
+    return total / len(records)
 
-def average_by_artist(records: list[dict]) -> dict:
+
+def average_by_column(records: list[dict], column: str) -> dict:
     total = {}
     count = {}
     for rec in records:
-        artist = rec["selected_artist"]
-        total[artist] = total.get(artist, 0.0) + float(rec["popularity"])
-        count[artist] = count.get(artist, 0) + 1
-    return {a: round(total[a] / count[a], 2) for a in total}
+        key = rec[column]
+        total[key] = total.get(key, 0) + int(rec["popularity"])
+        count[key] = count.get(key, 0) + 1
+    return {key: total[key] / count[key] for key in total}
+
 
 def best_artist(records: list[dict]) -> str:
-    averages = average_by_artist(records)
+    averages = average_by_column(records, "main_artist")
     return max(averages, key=averages.get)
 
-def average_by_year(records: list[dict]) -> dict:
-    total = {}
-    count = {}
-    for rec in records:
-        year = int(rec["year"])
-        total[year] = total.get(year, 0.0) + float(rec["popularity"])
-        count[year] = count.get(year, 0) + 1
-    return {y: round(total[y] / count[y], 2) for y in total}
 
-def track_type(rec: dict) -> str:
-    artists = rec["artist_name"].split(", ")
-    if len(artists) == 1:
-        return "Соло"
-    else:
-        return "Коллаборация"
-    
-def average_by_type(records: list[dict]) -> dict:
-    total = {}
-    count = {}
+def split_solo_collab(records: list[dict]) -> tuple:
+    solo = []
+    collabs = []
     for rec in records:
-        kind = track_type(rec)
-        total[kind] = total.get(kind, 0.0) + float(rec["popularity"])
-        count[kind] = count.get(kind, 0) + 1
-    return {k: round(total[k] / count[k], 2) for k in total}
+        if count_artists(rec) == 1:
+            solo.append(rec)
+        else:
+            collabs.append(rec)
+    return solo, collabs
 
-def average_artist_count(records: list[dict]) -> float:
+
+def average_artists(records: list[dict]) -> float:
     total = 0
-    count = 0
     for rec in records:
-        artists = rec["artist_name"].split(", ")
-        total += len(artists)
-        count += 1
-    return round(total / count, 2)
+        total += count_artists(rec)
+    return total / len(records)
 
-def format_report(records):
-    text = "Анализ музыкальных треков\n\n"
-    text += f"Количество треков: {count_tracks(records)}\n"
-    text += f"Средняя популярность: {average_popularity(records)}\n"
-    text += "\nПопулярность по артистам:\n"
-    averages = average_by_artist(records)
-    for artist in averages:
-        text += f"{artist}: {averages[artist]}\n"
-    text += f"\nЛидер по популярности: {best_artist(records)}\n"
-    text += "\nПопулярность по годам:\n"
-    years = average_by_year(records)
+
+def format_report(records: list[dict]) -> str:
+    artist = best_artist(records)
+    artist_value = average_by_column(records, "main_artist")[artist]
+    years = average_by_column(records, "year")
+    solo, collabs = split_solo_collab(records)
+
+    lines = []
+    lines.append("Строк в файле: " + str(len(records)))
+    lines.append("Средняя популярность: " + str(round(average_popularity(records), 1)))
+    lines.append("Самый популярный артист: " + artist)
+    lines.append("Его средняя популярность: " + str(round(artist_value, 1)))
     for year in sorted(years):
-        text += f"{year}: {years[year]}\n"
-    text += "\nПопулярность по типам треков:\n"
-    types = average_by_type(records)
-    for kind in types:
-        text += f"{kind}: {types[kind]}\n"
-    text += f"\nСреднее количество исполнителей: {average_artist_count(records)}\n"
-    return text
+        lines.append("Популярность в " + year + " году: " + str(round(years[year], 1)))
+    lines.append("Соло, треков: " + str(len(solo)))
+    lines.append("Соло, популярность: " + str(round(average_popularity(solo), 1)))
+    lines.append("Коллаборации, треков: " + str(len(collabs)))
+    lines.append("Коллаборации, популярность: " + str(round(average_popularity(collabs), 1)))
+    lines.append("Среднее число артистов в треке: " + str(round(average_artists(records), 2)))
+    return "\n".join(lines) + "\n"
 
-records = load_data()
-report = format_report(records)
-print(report)
 
-with open("results/answers.txt", "w", encoding="utf-8") as out:
-    out.write(report)
+def main():
+    records = load_data()
+    report = format_report(records)
+    print(report)
+
+    os.makedirs("results", exist_ok=True)
+    with open("results/answers.txt", "w", encoding="utf-8") as file:
+        file.write(report)
+
+
+if __name__ == "__main__":
+    main()

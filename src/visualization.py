@@ -25,7 +25,7 @@ ax.set_xlabel("Год выпуска")
 ax.set_ylabel("Популярность, баллы")
 ax.grid()
 
-fig.savefig(charts / "01_popularity_by_year.png", dpi=160, bbox_inches="tight")
+fig.savefig(charts / "01_popularity_by_year.png", dpi=160)
 plt.show()
 
 
@@ -33,7 +33,7 @@ total = {}
 count = {}
 
 for rec in records:
-    artist = rec["selected_artist"]
+    artist = rec["main_artist"]
     total[artist] = total.get(artist, 0.0) + float(rec["popularity"])
     count[artist] = count.get(artist, 0) + 1
 
@@ -48,7 +48,7 @@ ax.set_ylabel("Популярность, баллы")
 ax.bar_label(bars)
 ax.set_ylim(0, 100)
 
-fig.savefig(charts / "02_popularity_by_artist.png", dpi=160, bbox_inches="tight")
+fig.savefig(charts / "02_popularity_by_artist.png", dpi=160)
 plt.show()
 
 
@@ -62,7 +62,7 @@ ax.set_xlabel("Популярность, баллы")
 ax.set_ylabel("Количество треков")
 ax.set_xlim(0, 100)
 
-fig.savefig(charts / "03_popularity_histogram.png", dpi=160, bbox_inches="tight")
+fig.savefig(charts / "03_popularity_histogram.png", dpi=160)
 plt.show()
 
 
@@ -79,5 +79,5 @@ ax.set_xlabel("Длительность, мин")
 ax.set_ylabel("Популярность, баллы")
 ax.grid()
 
-fig.savefig(charts / "04_duration_popularity.png", dpi=160, bbox_inches="tight")
+fig.savefig(charts / "04_duration_popularity.png", dpi=160)
 plt.show()
