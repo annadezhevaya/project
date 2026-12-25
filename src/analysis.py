@@ -24,6 +24,31 @@ def best_artist(records: list[dict]) -> str:
     averages = average_by_artist(records)
     return max(averages, key=averages.get)
 
+def average_by_year(records: list[dict]) -> dict:
+    total = {}
+    count = {}
+    for rec in records:
+        year = int(rec["year"])
+        total[year] = total.get(year, 0.0) + float(rec["popularity"])
+        count[year] = count.get(year, 0) + 1
+    return {y: round(total[y] / count[y], 2) for y in total}
+
+def track_type(rec: dict) -> str:
+    artists = rec["artist_name"].split(", ")
+    if len(artists) == 1:
+        return "Соло"
+    else:
+        return "Коллаборация"
+    
+def average_by_type(records: list[dict]) -> dict:
+    total = {}
+    count = {}
+    for rec in records:
+        kind = track_type(rec)
+        total[kind] = total.get(kind, 0.0) + float(rec["popularity"])
+        count[kind] = count.get(kind, 0) + 1
+    return {k: round(total[k] / count[k], 2) for k in total}
+
 records = load_data()
 
 print("Количество треков:", count_tracks(records))
@@ -37,3 +62,16 @@ for artist in averages:
     print(artist, averages[artist])
 
 print("Самый популярный артист:", best_artist(records))
+print("\nПопулярность по годам:")
+
+years = average_by_year(records)
+
+for year in sorted(years):
+    print(year, years[year])
+
+print("\nПопулярность по типам треков:")
+
+types = average_by_type(records)
+
+for kind in types:
+    print(kind, types[kind])
